@@ -14,6 +14,10 @@ Conditions (--conditions):
   secondary, ours:
     i8g00, g00       offset-shifted RTN grids (quant_grids.py)
     gptq-g00, mnr-g00  GPTQ / MNR on grid g00 with wikitext-2 calibration and S9 tuning
+  IFEval lottery (docs/ifeval_lottery_preregistration.md), team shifted grids shift_NN (quant_grids.py):
+    s00..s15, i8s00..i8s15     RTN on the INT4 / INT8 shifted grids
+    gptq-s00.., mnr-s00..      GPTQ / MNR on the INT4 shifted grids, with the gptq_w4 / mnr_w4 recipe
+                               (IFEval development calibration and notes)
 Every condition starts from the BF16 weights. Output: results/<run>/scores.jsonl rows
 {cond, item_id, margin, label_mass}; resumable per condition. --with-notes also scores
 data/ifeval/notes.jsonl (add-on).
@@ -209,9 +213,10 @@ def main():
                 from quant_methods import Calibrated
                 team = kind.startswith("team_")
                 method = kind.replace("team_", "")
-                key = kind
+                dev_recipe = team or parse_grid(arg)[2] == "s"  # team shifted grids use the team recipe
+                key = (method, dev_recipe)
                 if key not in ctxs:
-                    if team:
+                    if dev_recipe:
                         calib_ids, calib_items = dev_calibration(judge, d, args.calib_samples)
                         tuning = dev_tuning(judge, d, args.tune_problems, 8) if method == "mnr" else None
                         ctxs[key] = Calibrated(judge, method, calib_ids=calib_ids, tuning=tuning,

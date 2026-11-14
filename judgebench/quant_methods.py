@@ -25,7 +25,7 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
-from quant_grids import GROUP, grid_params, parse_grid, target_linears
+from quant_grids import GROUP, grid_params, parse_grid, target_linears, team_deltas, team_shift_params
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_CALIB = "/home/019111677/datasets/wikitext/wikitext-2-raw-v1/train.jsonl"
@@ -310,8 +310,9 @@ def capture_inputs(model, calib):
     return caught
 
 
-def gptq_pass(model, calib_inputs, bits, g, grads=None, k=262144, percdamp=0.01, team=False):
-    """Quantize every decoder Linear in place with GPTQ on grid (bits, g).
+def gptq_pass(model, calib_inputs, bits, g, grads=None, k=262144, percdamp=0.01, team=False, deltas=None):
+    """Quantize every decoder Linear in place with GPTQ on grid (bits, g), or on a team shifted grid
+    when deltas (Linear name -> per-group offsets, quant_grids.team_deltas) is given.
 
     With grads (mnr), also returns flip candidates per direction, tagged with the Linear's index
     in target_linears order. Returns (stats, candidates, modules).
@@ -346,7 +347,8 @@ def gptq_pass(model, calib_inputs, bits, g, grads=None, k=262144, percdamp=0.01,
                     if team:
                         Q, s, off = gptq_team(W0, H[n], bits, percdamp)
                     else:
-                        s, off = grid_params(m.weight.data, g, bits)
+                        s, off = (grid_params(m.weight.data, g, bits) if deltas is None
+                                  else team_shift_params(m.weight.data, deltas[names[id(m)]], bits))
                         Q = gptq_quantize(W0, H[n], s, off, levels, percdamp)
                 except RuntimeError as e:
                     raise RuntimeError(f"{names[id(m)]}: {e}") from e
@@ -447,10 +449,14 @@ class Calibrated:
     def quantize(self, judge, grid, team_bits=None):
         """Quantize judge.model (holding BF16 weights) in place on grid, or with q-judge's own GPTQ grid
         at team_bits (grid ignored); returns stats."""
-        bits, g = (team_bits, None) if team_bits else parse_grid(grid)
+        bits, g, kind = (team_bits, None, None) if team_bits else parse_grid(grid)
+        deltas = None
+        if kind == "s":  # team shifted grid shift_<g>
+            lin = target_linears(judge.model)
+            deltas = dict(zip((n for n, _ in lin), team_deltas([tuple(m.weight.shape) for _, m in lin], g)))
         grads = self.grads if self.method == "mnr" else None
         stats, cands, modules = gptq_pass(judge.model, self.inputs, bits, g, grads, self.k,
-                                          team=bool(team_bits))
+                                          team=bool(team_bits), deltas=deltas)
         if self.method == "mnr":
             stats.update(neutralize(judge, self.tuning, self.ne_bf16, cands, modules))
         return stats
@@ -484,6 +490,26 @@ def self_test():
             assert torch.allclose(old, Q.view(-1)[idx].cpu())
         print(f"[self-test] grid g{g:02d}: output error GPTQ {e_gptq:.1f} vs RTN {e_rtn:.1f}; "
               f"{len(c[1][2])}+{len(c[-1][2])} flip candidates ok")
+    from quant_grids import team_deltas
+    for bits in (4, 8):
+        qmax = 2 ** bits - 1
+        delta = team_deltas([tuple(W.shape)], 3)[0]
+        # q-judge core/grids.py shifted(), written out independently
+        Wg = W.float().view(out_f, -1, GROUP)
+        lo = Wg.amin(-1, keepdim=True)
+        sc = ((Wg.amax(-1, keepdim=True) - lo) / qmax).clamp(min=1e-8)
+        base = lo + delta.to(dev).view_as(lo) * sc
+        ref = (base + torch.clamp(torch.round((Wg - base) / sc), 0, qmax) * sc).view_as(W)
+        Rs, err = fake_quant(W, None, bits, delta)
+        assert torch.allclose(Rs.float(), ref, atol=1e-5) and err <= 0.5 + 1e-4, err
+        s, off = team_shift_params(W, delta, bits)
+        Q = gptq_quantize(W, H, s, off, qmax + 1)
+        code = (Q - off.expand(-1, -1, GROUP).reshape(out_f, in_f)) / s.expand(-1, -1, GROUP).reshape(out_f, in_f)
+        assert torch.allclose(code, code.round(), atol=1e-2) and code.min() > -1e-2 and code.max() < qmax + 1e-2
+        e_g, e_r = float(((Q - W) @ X.T).norm()), float(((Rs - W) @ X.T).norm())
+        assert e_g < e_r, (bits, e_g, e_r)
+        print(f"[self-test] team shifted grid w{bits} (s03): matches q-judge formula, max err/s {err:.3f}; "
+              f"output error GPTQ {e_g:.1f} vs RTN {e_r:.1f} ok")
     for bits in (4, 8):
         Qt, st, ot = gptq_team(W, H, bits)
         code = (Qt - ot.expand(-1, -1, GROUP).reshape(out_f, in_f)) / st.expand(-1, -1, GROUP).reshape(out_f, in_f)
