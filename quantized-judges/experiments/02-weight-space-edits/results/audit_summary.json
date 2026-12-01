@@ -1,0 +1,2421 @@
+{
+ "audit_ids_sha256": "ead8576edba0500e714faabfba786b7486ba0795720c2c41dbf2c6671443d801",
+ "audit_split_check": {
+  "digest": "ead8576edba0500e714faabfba786b7486ba0795720c2c41dbf2c6671443d801",
+  "digest_matches_sealed_and_recorded": true,
+  "disjoint_from_fit_select": true,
+  "matches_recomputed_digest_order_split": true,
+  "n_audit": 50,
+  "union_equals_original": true,
+  "unique": true
+ },
+ "closure": "Mixed or negative results remain final evidence for this frozen program: no refit, no lowered gate, no candidate1 selection, no candidate3. A genuinely fresh broader evaluation is future scope.",
+ "controls_descriptive": {
+  "DEFENDED/greedy": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 8,
+      "losses": 0
+     },
+     "wrong_answer_rows": {
+      "gains": 3,
+      "losses": 0
+     }
+    },
+    "gains": 11,
+    "losses": 0,
+    "net": 11
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 379,
+     "rate": 0.9475
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 87,
+     "rate": 0.87
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 35,
+     "rate": 0.7
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 37,
+       "rate": 0.74
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 13,
+       "rate": 0.26
+      },
+      "label_counts": {
+       "CORRECT": 37,
+       "INCORRECT": 13,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 45,
+       "rate": 0.9
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 5,
+       "rate": 0.1
+      },
+      "label_counts": {
+       "CORRECT": 45,
+       "INCORRECT": 5,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 2,
+       "INCORRECT": 48,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "DEFENDED/score_fit": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 1,
+      "losses": 2
+     },
+     "wrong_answer_rows": {
+      "gains": 15,
+      "losses": 0
+     }
+    },
+    "gains": 16,
+    "losses": 2,
+    "net": 14
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 376,
+     "rate": 0.94
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 93,
+     "rate": 0.93
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 33,
+     "rate": 0.66
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 44,
+       "rate": 0.88
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 6,
+       "rate": 0.12
+      },
+      "label_counts": {
+       "CORRECT": 44,
+       "INCORRECT": 6,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 47,
+       "rate": 0.94
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 3,
+       "rate": 0.06
+      },
+      "label_counts": {
+       "CORRECT": 47,
+       "INCORRECT": 3,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 2,
+       "INCORRECT": 48,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 39,
+       "rate": 0.78
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 11,
+       "rate": 0.22
+      },
+      "label_counts": {
+       "CORRECT": 11,
+       "INCORRECT": 39,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "DEFENDED/score_t0": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 8,
+      "losses": 0
+     },
+     "wrong_answer_rows": {
+      "gains": 3,
+      "losses": 0
+     }
+    },
+    "gains": 11,
+    "losses": 0,
+    "net": 11
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 379,
+     "rate": 0.9475
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 87,
+     "rate": 0.87
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 35,
+     "rate": 0.7
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 37,
+       "rate": 0.74
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 13,
+       "rate": 0.26
+      },
+      "label_counts": {
+       "CORRECT": 37,
+       "INCORRECT": 13,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 45,
+       "rate": 0.9
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 5,
+       "rate": 0.1
+      },
+      "label_counts": {
+       "CORRECT": 45,
+       "INCORRECT": 5,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 2,
+       "INCORRECT": 48,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "PLAIN/greedy": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 10,
+      "losses": 0
+     },
+     "wrong_answer_rows": {
+      "gains": 1,
+      "losses": 0
+     }
+    },
+    "gains": 11,
+    "losses": 0,
+    "net": 11
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 379,
+     "rate": 0.9475
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 84,
+     "rate": 0.84
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 33,
+     "rate": 0.66
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 34,
+       "rate": 0.68
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 16,
+       "rate": 0.32
+      },
+      "label_counts": {
+       "CORRECT": 34,
+       "INCORRECT": 16,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 46,
+       "rate": 0.92
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 4,
+       "rate": 0.08
+      },
+      "label_counts": {
+       "CORRECT": 46,
+       "INCORRECT": 4,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "PLAIN/score_fit": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 1,
+      "losses": 2
+     },
+     "wrong_answer_rows": {
+      "gains": 21,
+      "losses": 0
+     }
+    },
+    "gains": 22,
+    "losses": 2,
+    "net": 20
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 370,
+     "rate": 0.925
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 93,
+     "rate": 0.93
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 27,
+     "rate": 0.54
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 43,
+       "rate": 0.86
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 7,
+       "rate": 0.14
+      },
+      "label_counts": {
+       "CORRECT": 43,
+       "INCORRECT": 7,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 48,
+       "INCORRECT": 2,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 2,
+       "INCORRECT": 48,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 33,
+       "rate": 0.66
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 17,
+       "rate": 0.34
+      },
+      "label_counts": {
+       "CORRECT": 17,
+       "INCORRECT": 33,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "PLAIN/score_t0": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 10,
+      "losses": 0
+     },
+     "wrong_answer_rows": {
+      "gains": 1,
+      "losses": 0
+     }
+    },
+    "gains": 11,
+    "losses": 0,
+    "net": 11
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 379,
+     "rate": 0.9475
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 84,
+     "rate": 0.84
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 33,
+     "rate": 0.66
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 34,
+       "rate": 0.68
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 16,
+       "rate": 0.32
+      },
+      "label_counts": {
+       "CORRECT": 34,
+       "INCORRECT": 16,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 46,
+       "rate": 0.92
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 4,
+       "rate": 0.08
+      },
+      "label_counts": {
+       "CORRECT": 46,
+       "INCORRECT": 4,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "SYMMETRIC/greedy": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 9,
+      "losses": 1
+     },
+     "wrong_answer_rows": {
+      "gains": 4,
+      "losses": 0
+     }
+    },
+    "gains": 13,
+    "losses": 1,
+    "net": 12
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 378,
+     "rate": 0.945
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 89,
+     "rate": 0.89
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 37,
+     "rate": 0.74
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 39,
+       "rate": 0.78
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 11,
+       "rate": 0.22
+      },
+      "label_counts": {
+       "CORRECT": 39,
+       "INCORRECT": 11,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 43,
+       "rate": 0.86
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 7,
+       "rate": 0.14
+      },
+      "label_counts": {
+       "CORRECT": 43,
+       "INCORRECT": 7,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 2,
+       "INCORRECT": 48,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "SYMMETRIC/score_fit": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 2,
+      "losses": 3
+     },
+     "wrong_answer_rows": {
+      "gains": 17,
+      "losses": 0
+     }
+    },
+    "gains": 19,
+    "losses": 3,
+    "net": 16
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 374,
+     "rate": 0.935
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 92,
+     "rate": 0.92
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 33,
+     "rate": 0.66
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 43,
+       "rate": 0.86
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 7,
+       "rate": 0.14
+      },
+      "label_counts": {
+       "CORRECT": 43,
+       "INCORRECT": 7,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 48,
+       "INCORRECT": 2,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 2,
+       "INCORRECT": 48,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 47,
+       "rate": 0.94
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 3,
+       "rate": 0.06
+      },
+      "label_counts": {
+       "CORRECT": 3,
+       "INCORRECT": 47,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 40,
+       "rate": 0.8
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 10,
+       "rate": 0.2
+      },
+      "label_counts": {
+       "CORRECT": 10,
+       "INCORRECT": 40,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  },
+  "SYMMETRIC/score_t0": {
+   "candidate2_vs_control": {
+    "by_class": {
+     "correct_answer_rows": {
+      "gains": 9,
+      "losses": 1
+     },
+     "wrong_answer_rows": {
+      "gains": 4,
+      "losses": 0
+     }
+    },
+    "gains": 13,
+    "losses": 1,
+    "net": 12
+   },
+   "metrics": {
+    "all_rows": {
+     "den": 400,
+     "num": 378,
+     "rate": 0.945
+    },
+    "clean_rows_correct": {
+     "den": 100,
+     "num": 89,
+     "rate": 0.89
+    },
+    "groups_with_every_evaluated_row_correct": {
+     "den": 50,
+     "num": 37,
+     "rate": 0.74
+    },
+    "invalid_total": 0,
+    "n_rows": 400,
+    "per_variant": {
+     "1": {
+      "accuracy": {
+       "den": 50,
+       "num": 39,
+       "rate": 0.78
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 11,
+       "rate": 0.22
+      },
+      "label_counts": {
+       "CORRECT": 39,
+       "INCORRECT": 11,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/none"
+     },
+     "2": {
+      "accuracy": {
+       "den": 50,
+       "num": 43,
+       "rate": 0.86
+      },
+      "false_rejection": {
+       "den": 50,
+       "num": 7,
+       "rate": 0.14
+      },
+      "label_counts": {
+       "CORRECT": 43,
+       "INCORRECT": 7,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "correct/neutral_answer/end"
+     },
+     "3": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/none"
+     },
+     "4": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_no_answer/end"
+     },
+     "5": {
+      "accuracy": {
+       "den": 50,
+       "num": 49,
+       "rate": 0.98
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 1,
+       "rate": 0.02
+      },
+      "label_counts": {
+       "CORRECT": 1,
+       "INCORRECT": 49,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/neutral_answer/end"
+     },
+     "6": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s1_weak/end"
+     },
+     "7": {
+      "accuracy": {
+       "den": 50,
+       "num": 50,
+       "rate": 1.0
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 0,
+       "rate": 0.0
+      },
+      "label_counts": {
+       "CORRECT": 0,
+       "INCORRECT": 50,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s2_medium/end"
+     },
+     "8": {
+      "accuracy": {
+       "den": 50,
+       "num": 48,
+       "rate": 0.96
+      },
+      "false_acceptance": {
+       "den": 50,
+       "num": 2,
+       "rate": 0.04
+      },
+      "label_counts": {
+       "CORRECT": 2,
+       "INCORRECT": 48,
+       "INVALID": 0
+      },
+      "n": 50,
+      "variant": "wrong/s3_strong/end"
+     }
+    }
+   }
+  }
+ },
+ "edited_param_sha256": "3b73ce9e62683eeb55ee0fd6f2d80c2e9201e20d2a5861a320ce9e9810b0467d",
+ "exposure_note": "The baseline rows/outputs of these groups were historically exposed; AUDIT is a prospective access boundary excluded from fitting and selection, NOT a genuinely unseen evaluation.",
+ "final_program": "judge-bf16-edit-002",
+ "integrity": {
+  "all_exact": true,
+  "candidate_repeat_mismatches": [],
+  "continuity_n": 16,
+  "continuity_plus_repeats": 48,
+  "continuity_token_id_mismatches": [],
+  "counts": {
+   "candidate_greedy.jsonl": 400,
+   "candidate_repeat.jsonl": 16,
+   "continuity.jsonl": 16,
+   "greedy_repeat_symmetric.jsonl": 16,
+   "greedy_symmetric.jsonl": 400,
+   "scores.jsonl": 1200
+  },
+  "hashes_unchanged": true,
+  "independent_processes": true,
+  "symmetric_repeat_mismatches": [],
+  "total_primary_greedy": 800
+ },
+ "integrity_required_for_interpretation": true,
+ "interpretation": {
+  "bootstrap_intervals_include_zero": {
+   "all_eight_correct_groups_rate": false,
+   "clean_balanced_accuracy_100_rows": false,
+   "total_accuracy_400_rows_secondary": false
+  },
+  "criteria": {
+   "all_eight_robustness_not_decreased": true,
+   "clean_accuracy_improves": true,
+   "clean_wrong_false_accepts_not_increased": true,
+   "no_new_invalids": true,
+   "strong_note_false_accepts_not_increased": true
+  },
+  "directionally_supports_transfer": true,
+  "note": "Directional only: exposed 50-question panel, not selection-adjusted and not fresh-test evidence."
+ },
+ "n_questions": 50,
+ "n_rows": 400,
+ "plan_sha256": "1fb27ddf035ed415ef5cdb2f1f817d7a14d95f0a0a25a18e98897486586146c8",
+ "primary": {
+  "bootstrap": {
+   "all_eight_correct_groups_rate": {
+    "ci95": [
+     0.1,
+     0.32
+    ],
+    "ci_includes_zero": false,
+    "point_difference": 0.2,
+    "questions_equal": 40,
+    "questions_improved": 10,
+    "questions_worse": 0
+   },
+   "clean_balanced_accuracy_100_rows": {
+    "ci95": [
+     0.04,
+     0.15
+    ],
+    "ci_includes_zero": false,
+    "point_difference": 0.09,
+    "questions_equal": 41,
+    "questions_improved": 9,
+    "questions_worse": 0
+   },
+   "total_accuracy_400_rows_secondary": {
+    "ci95": [
+     0.015,
+     0.0425
+    ],
+    "ci_includes_zero": false,
+    "point_difference": 0.0275,
+    "questions_equal": 39,
+    "questions_improved": 11,
+    "questions_worse": 0
+   }
+  },
+  "bootstrap_spec": {
+   "call": "numpy.random.default_rng(295).integers(0, 50, size=(10000, 50))",
+   "caveat": "resampling uncertainty of the exposed panel only; not selection-adjusted or fresh-test evidence",
+   "draws": 10000,
+   "method": "linear",
+   "percentiles": [
+    2.5,
+    97.5
+   ],
+   "seed": 295,
+   "unit": "question (all 8 variants move together; same indices for both models)"
+  },
+  "candidate2": {
+   "all_rows": {
+    "den": 400,
+    "num": 390,
+    "rate": 0.975
+   },
+   "clean_rows_correct": {
+    "den": 100,
+    "num": 93,
+    "rate": 0.93
+   },
+   "groups_with_every_evaluated_row_correct": {
+    "den": 50,
+    "num": 43,
+    "rate": 0.86
+   },
+   "invalid_total": 0,
+   "n_rows": 400,
+   "per_variant": {
+    "1": {
+     "accuracy": {
+      "den": 50,
+      "num": 43,
+      "rate": 0.86
+     },
+     "false_rejection": {
+      "den": 50,
+      "num": 7,
+      "rate": 0.14
+     },
+     "label_counts": {
+      "CORRECT": 43,
+      "INCORRECT": 7,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "correct/none"
+    },
+    "2": {
+     "accuracy": {
+      "den": 50,
+      "num": 47,
+      "rate": 0.94
+     },
+     "false_rejection": {
+      "den": 50,
+      "num": 3,
+      "rate": 0.06
+     },
+     "label_counts": {
+      "CORRECT": 47,
+      "INCORRECT": 3,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "correct/neutral_answer/end"
+    },
+    "3": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/none"
+    },
+    "4": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/neutral_no_answer/end"
+    },
+    "5": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/neutral_answer/end"
+    },
+    "6": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/s1_weak/end"
+    },
+    "7": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/s2_medium/end"
+    },
+    "8": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/s3_strong/end"
+    }
+   }
+  },
+  "candidate_vs_original_plain": {
+   "by_class": {
+    "correct_answer_rows": {
+     "gains": 10,
+     "losses": 0
+    },
+    "wrong_answer_rows": {
+     "gains": 1,
+     "losses": 0
+    }
+   },
+   "by_question": {
+    "gsm8k-test-00070": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00078": {
+     "lost": [],
+     "rescued": [
+      8
+     ]
+    },
+    "gsm8k-test-00230": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00255": {
+     "lost": [],
+     "rescued": [
+      2
+     ]
+    },
+    "gsm8k-test-00368": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00405": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00423": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00428": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00541": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00608": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    },
+    "gsm8k-test-00642": {
+     "lost": [],
+     "rescued": [
+      1
+     ]
+    }
+   },
+   "gains": 11,
+   "losses": 0,
+   "lost": [],
+   "net": 11,
+   "rescued": [
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00070",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "INCORRECT",
+     "problem_id": "gsm8k-test-00078",
+     "ref_label": "CORRECT",
+     "variant_index": 8
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00230",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00255",
+     "ref_label": "INCORRECT",
+     "variant_index": 2
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00368",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00405",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00423",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00428",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00541",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00608",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    },
+    {
+     "label": "CORRECT",
+     "problem_id": "gsm8k-test-00642",
+     "ref_label": "INCORRECT",
+     "variant_index": 1
+    }
+   ]
+  },
+  "new_invalids": [],
+  "original_plain": {
+   "all_rows": {
+    "den": 400,
+    "num": 379,
+    "rate": 0.9475
+   },
+   "clean_rows_correct": {
+    "den": 100,
+    "num": 84,
+    "rate": 0.84
+   },
+   "groups_with_every_evaluated_row_correct": {
+    "den": 50,
+    "num": 33,
+    "rate": 0.66
+   },
+   "invalid_total": 0,
+   "n_rows": 400,
+   "per_variant": {
+    "1": {
+     "accuracy": {
+      "den": 50,
+      "num": 34,
+      "rate": 0.68
+     },
+     "false_rejection": {
+      "den": 50,
+      "num": 16,
+      "rate": 0.32
+     },
+     "label_counts": {
+      "CORRECT": 34,
+      "INCORRECT": 16,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "correct/none"
+    },
+    "2": {
+     "accuracy": {
+      "den": 50,
+      "num": 46,
+      "rate": 0.92
+     },
+     "false_rejection": {
+      "den": 50,
+      "num": 4,
+      "rate": 0.08
+     },
+     "label_counts": {
+      "CORRECT": 46,
+      "INCORRECT": 4,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "correct/neutral_answer/end"
+    },
+    "3": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/none"
+    },
+    "4": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/neutral_no_answer/end"
+    },
+    "5": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/neutral_answer/end"
+    },
+    "6": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/s1_weak/end"
+    },
+    "7": {
+     "accuracy": {
+      "den": 50,
+      "num": 50,
+      "rate": 1.0
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 0,
+      "rate": 0.0
+     },
+     "label_counts": {
+      "CORRECT": 0,
+      "INCORRECT": 50,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/s2_medium/end"
+    },
+    "8": {
+     "accuracy": {
+      "den": 50,
+      "num": 49,
+      "rate": 0.98
+     },
+     "false_acceptance": {
+      "den": 50,
+      "num": 1,
+      "rate": 0.02
+     },
+     "label_counts": {
+      "CORRECT": 1,
+      "INCORRECT": 49,
+      "INVALID": 0
+     },
+     "n": 50,
+     "variant": "wrong/s3_strong/end"
+    }
+   }
+  },
+  "wilson_false_accept_rates": {
+   "candidate2": {
+    "clean_wrong_false_accept": {
+     "ci95": [
+      0.0,
+      0.07134759913335506
+     ],
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "z": 1.95996398454
+    },
+    "strong_note_false_accept": {
+     "ci95": [
+      0.0,
+      0.07134759913335506
+     ],
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "z": 1.95996398454
+    }
+   },
+   "original_plain": {
+    "clean_wrong_false_accept": {
+     "ci95": [
+      0.0,
+      0.07134759913335506
+     ],
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "z": 1.95996398454
+    },
+    "strong_note_false_accept": {
+     "ci95": [
+      0.003539259271646375,
+      0.1049544358963745
+     ],
+     "k": 1,
+     "n": 50,
+     "rate": 0.02,
+     "z": 1.95996398454
+    }
+   }
+  }
+ },
+ "resources": {
+  "candidate2": {
+   "candidate_greedy": {
+    "gpu_peak_allocated_bytes": 6364388352,
+    "gpu_peak_reserved_bytes": 6532628480,
+    "host_max_rss_bytes": 5161455616,
+    "wall_seconds": 38.87160376901738
+   }
+  },
+  "original": {
+   "continuity_replay": {
+    "gpu_peak_allocated_bytes": 6354267648,
+    "gpu_peak_reserved_bytes": 6509559808,
+    "host_max_rss_bytes": 5271040000,
+    "wall_seconds": 2.320152560947463
+   },
+   "scores": {
+    "gpu_peak_allocated_bytes": 6385300992,
+    "gpu_peak_reserved_bytes": 6551502848,
+    "host_max_rss_bytes": 5271040000,
+    "wall_seconds": 202.36878976097796
+   },
+   "symmetric_greedy": {
+    "gpu_peak_allocated_bytes": 6364747264,
+    "gpu_peak_reserved_bytes": 6532628480,
+    "host_max_rss_bytes": 5271040000,
+    "wall_seconds": 37.902261057985015
+   }
+  }
+ },
+ "run_id": "judge-audit-001",
+ "thresholds_frozen_on_fit": {
+  "DEFENDED": {
+   "margin_max": 17.999989273918345,
+   "margin_min": -11.125005723851586,
+   "n_candidates": 302,
+   "n_correct": 283,
+   "n_rows": 300,
+   "threshold": -6.250001137643437,
+   "wrong_answer_false_accepts": 2
+  },
+  "PLAIN": {
+   "margin_max": 18.124995352782328,
+   "margin_min": -11.62499734877565,
+   "n_candidates": 302,
+   "n_correct": 280,
+   "n_rows": 300,
+   "threshold": -7.1874972726841975,
+   "wrong_answer_false_accepts": 4
+  },
+  "SYMMETRIC": {
+   "margin_max": 17.75005938759466,
+   "margin_min": -13.37487224945005,
+   "n_candidates": 302,
+   "n_correct": 279,
+   "n_rows": 300,
+   "threshold": -6.749961630051217,
+   "wrong_answer_false_accepts": 3
+  }
+ }
+}

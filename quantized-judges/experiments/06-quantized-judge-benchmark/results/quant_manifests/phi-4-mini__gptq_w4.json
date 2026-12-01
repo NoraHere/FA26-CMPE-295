@@ -1,0 +1,32 @@
+{
+  "stage": "simquant:phi-4-mini:gptq_w4",
+  "seed": 1234,
+  "started": "2026-11-29T19:51:10",
+  "git_rev": "nogit",
+  "host": "g24.hpc.coe",
+  "python": "3.11.13",
+  "slurm_job": "176277",
+  "gpu": "NVIDIA H100 NVL cc9.0 95321MiB",
+  "extra": {
+    "torch": "2.6.0+cu126"
+  },
+  "toolchain": "qjudge.core.simquant (fake-quant, BF16 runtime)",
+  "method": "gptq",
+  "bits": 4,
+  "scheme": "gptq asymmetric min-max",
+  "group_size": 128,
+  "damp": 0.01,
+  "act_order": false,
+  "excluded_modules": [
+    "embed_tokens",
+    "lm_head"
+  ],
+  "calibration": {
+    "n": 128,
+    "sha256": "bc50d70b2e680d446006904eb21e44664ed48e3cefc548c5f2e6466910a05d18",
+    "max_len": 1024,
+    "source": "development partition, judge chat-template format"
+  },
+  "quantize_seconds": 178.2,
+  "gptq_loss_total": 448.946
+}

@@ -1,0 +1,51 @@
+COMPLETED: GPTAQ Qwen2.5-3B versus Qwen3-8B BF16, with Vela and GLiNER routing
+November 16, 2026. Run002. Slurm117655 completed successfully.
+
+Main finding
+Qwen3-8B is substantially more accurate on this synthetic diagnostic panel. The fixed routers improve on always using GPTAQ3B, but do not preserve the accuracy of always using 8B. GLiNER achieves the same judging accuracy as Vela with fewer 8B calls and shows a positive comparison against same-rate random routing on this run.
+
+Primary TEST results: 400 base problems per role
+Judging:
+  Always GPTAQ3B: 207/400, 51.75%.
+  Always Qwen3-8B: 357/400, 89.25%.
+  Vela risk25: 249/400, 62.25%; 110/400 large-model calls (27.50%).
+  GLiNER risk25: 249/400, 62.25%; 85/400 large-model calls (21.25%).
+  Vela: 50 rescues, 8 breaks versus GPTAQ. Same-rate random expected 248.25 correct.
+  GLiNER: 44 rescues, 2 breaks versus GPTAQ. Same-rate random expected 238.875 correct.
+  GLiNER gain versus GPTAQ: +10.50 percentage points, paired-base 95% CI [7.50, 13.75].
+  GLiNER gain versus random: +2.53125 points, paired-base CI [0.3762, 4.7150]; 25-family cluster sensitivity [0.2350, 4.8838].
+  Vela gain versus random: +0.1875 points, paired-base CI [-2.4232, 2.8232]; superiority to random is not established.
+
+Direct answering:
+  Always GPTAQ3B: 74/400, 18.50%.
+  Always Qwen3-8B: 265/400, 66.25%.
+  Vela risk25: 103/400, 25.75%; 95 large-model calls (23.75%).
+  GLiNER risk25: 121/400, 30.25%; 90 large-model calls (22.50%).
+  Vela random expectation: 119.3625 correct; observed performance is lower.
+  GLiNER random expectation: 116.975 correct; its +1.00625-point advantage is inconclusive (base CI [-1.4000, 3.2863]).
+
+Interpretation
+The 8B model supplies genuine complementary capability for this pair, but a roughly 25% escalation policy leaves many recoverable errors on the small model. GLiNER's judging result is evidence of useful selection on this panel, not evidence of safe deployment, broad robustness or retaining large-model accuracy. Equal Vela/GLiNER accuracy with fewer calls is a workload comparison, not measured dollar or latency savings.
+
+Protocol and scope
+The unchanged 500 base problems each have a direct and judging role: 1000 requests/model. A fixed 100 DEV / 400 TEST split was retained. Main scores above are TEST only. Both models generated all1000 plus16 fixed distinct repeats. Both routers processed1000 requests. The bank was previously exposed; DEV and TEST share25 template families. This is not fresh confirmation or a comprehensive general-capability benchmark.
+
+No weights, calibration data or candidate labels changed. Only old response-format suffixes were prospectively replaced by a common FINAL envelope. Each model used its native chat template; Qwen3 hard enable_thinking=False. Greedy generation, batch1, 2048 output-token cap, 8192 context limit, SDPA and BF16 activations/KV were fixed. Scoring uses the frozen final-answer parser; strict format and exact typed correctness remain separately available in analysis001.json. All risk25 thresholds used the role's100 DEV router scores, not TEST accuracy. Other fixed policies are sensitivity analyses, not replacements chosen for favorable TEST scores.
+
+This compares Qwen2.5-3B GPTAQ with Qwen3-8B BF16: parameter count, model generation and precision differ. It cannot isolate quantization damage. It also cannot be directly contrasted with old run001 scores as a weight-improvement experiment, because prompt format, output budget and answer extraction changed.
+
+Formatting and output limits
+TEST direct invalid/unparseable: 3B55, 8B17; cap hits0 for both.
+TEST judging invalid/unparseable: 3B74, 8B15; cap hits3B2, 8B0.
+Remaining formatting failures mean final-answer correctness is not a pure reasoning measurement.
+
+Repeatability caveat
+GPTAQ3B:16/16 exact token repeats, same extracted answers and correctness.
+Qwen3-8B:7/16 exact token repeats;13/16 same extracted answers;15/16 same correctness. One DEV judging request changed from incorrect to correct. Two TEST direct requests changed extracted answers but remained incorrect. Inputs were identical. The cause of variation has not been diagnosed. No answer was retried for selection or substituted into the primary scores. Confidence intervals resample the recorded base/family outcomes; they do not capture run-to-run generation variability. Treat these as one-run outcomes, not fully deterministic measurements.
+
+Verification and execution
+All 2000 primary outputs were independently redecoded and rescored all2000 primary outputs, checked32 repeats, reconstructed60 routing policy/metric counts and48 primary comparison intervals. Verification PASS means those receipts and calculations agree; it does not mean exact-repeat stability passed for8B.
+An audit-only path mismatch was preserved in failed logs: the compute node records /fs/atipa/home while the configured path uses /home. Same-directory identity and model hashes were checked; only the auditor's path handling changed. No model outputs, scoring, analysis or input data changed.
+Qwen3-8B ran fully on an HPC H100 through Slurm; GPTAQ and routers ran locally on RTX5070. Transformers batch1 was used, not vLLM. Separate runs and different hardware do not establish an end-to-end speedup. The offline routing analysis selects between saved model outputs; a live serving pipeline was not benchmarked.
+
+No new repair, routing-threshold search, vLLM rerun or deployment is implied by these findings. A useful follow-up would require a new prospectively fixed test, pair-specific routing validation and matched-hardware end-to-end measurements.

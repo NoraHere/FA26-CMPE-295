@@ -1,0 +1,72 @@
+{
+  "bf16_route_cpu": {
+    "decision_flips_vs_native": 0,
+    "margin_error": {
+      "max_abs": 0.0625,
+      "mean_signed": 6.135471204188481e-05,
+      "n": 1528,
+      "n_nonzero": 2,
+      "q50_abs": 0.0,
+      "q90_abs": 0.0,
+      "q99_abs": 0.0,
+      "rms": 0.0017876123513917014
+    },
+    "minus_logit_error": {
+      "max_abs": 0.0,
+      "mean_signed": 0.0,
+      "n": 1528,
+      "n_nonzero": 0,
+      "q50_abs": 0.0,
+      "q90_abs": 0.0,
+      "q99_abs": 0.0,
+      "rms": 0.0
+    },
+    "note": "CPU BF16 matmul/accumulation may legitimately differ from the CUDA route; reported, never used for acceptance",
+    "plus_logit_error": {
+      "max_abs": 0.0625,
+      "mean_signed": 6.135471204188481e-05,
+      "n": 1528,
+      "n_nonzero": 2,
+      "q50_abs": 0.0,
+      "q90_abs": 0.0,
+      "q99_abs": 0.0,
+      "rms": 0.0017876123513917014
+    }
+  },
+  "kind": "reconstruction_report",
+  "n": 1528,
+  "native_original_dev_counts_at_margin_gt_0": {
+    "constants_equal_these_counts": true,
+    "eligibility_constants_fp_fn": [
+      143,
+      85
+    ],
+    "fn": 85,
+    "fp": 143,
+    "known_negative": 198,
+    "known_positive": 1330
+  },
+  "nonlinearity_note": "RMSNorm is nonlinear and BF16 GEMM/residual/norm/head rounding matters: only saved/reloaded NATIVE scores decide eligibility.",
+  "run_id": "process-edit-001",
+  "smooth_fp64_raw": {
+    "decision_flips_vs_native": 2,
+    "margin_error": {
+      "max_abs": 0.053148002059514976,
+      "mean_signed": 0.000424216225962178,
+      "n": 1528,
+      "n_nonzero": 1528,
+      "q50_abs": 0.010331003370527059,
+      "q90_abs": 0.023929717955531313,
+      "q99_abs": 0.034883643886631066,
+      "rms": 0.014715183487486492
+    },
+    "note": "raw f(h) is NOT the native margin; the offset-corrected surrogate M_i = m_i + (f(h_i + D x_i) - f(h_i)) is exact at D = 0 only"
+  },
+  "threshold_comparator_for_display": {
+    "exact_ba": "941/1463",
+    "fn": 405,
+    "fp": 81,
+    "tau": 1.21875
+  },
+  "zero_update_identity_exact": true
+}

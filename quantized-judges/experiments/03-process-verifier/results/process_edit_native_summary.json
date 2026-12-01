@@ -1,0 +1,827 @@
+{
+  "artifacts": [
+    {
+      "actual_norm": 0.5841266876685951,
+      "aliases": [
+        "agent-a050"
+      ],
+      "artifact_sha256": "3608c875481ba800413212df864c8d5570e87d114c502100c37a6ba6d1315e4d",
+      "fn": 90,
+      "fp": 139,
+      "metrics": {
+        "balanced_step_accuracy": 0.6151553125237336,
+        "eligibility": {
+          "criteria": {
+            "ba_strictly_above_941_over_1463": false,
+            "fn_at_most_85": false,
+            "fp_at_most_143": true
+          },
+          "eligible": false,
+          "exact_ba": "32399/52668",
+          "fn": 90,
+          "fp": 139
+        },
+        "exact_ba": "32399/52668",
+        "false_negative": 90,
+        "false_positive": 139,
+        "fn": 90,
+        "fp": 139,
+        "groups": 200,
+        "groups_with_errors": 139,
+        "headroom": true,
+        "known_negative": 198,
+        "known_positive": 1330,
+        "metric_note": "known-label prefixes only, not official ProcessBench F1 or full post-error trajectory correctness",
+        "raw_step_accuracy": 0.850130890052356,
+        "subsets": {
+          "olympiadbench": {
+            "balanced_step_accuracy": 0.617394817280922,
+            "false_negative": 49,
+            "false_positive": 83,
+            "groups": 100,
+            "known_negative": 117,
+            "known_positive": 878,
+            "raw_step_accuracy": 0.8673366834170855,
+            "trajectories": 175,
+            "true_negative": 34,
+            "true_positive": 829
+          },
+          "omnimath": {
+            "balanced_step_accuracy": 0.6089670053534361,
+            "false_negative": 41,
+            "false_positive": 56,
+            "groups": 100,
+            "known_negative": 81,
+            "known_positive": 452,
+            "raw_step_accuracy": 0.8180112570356473,
+            "trajectories": 108,
+            "true_negative": 25,
+            "true_positive": 411
+          }
+        },
+        "trajectories": 283,
+        "true_negative": 59,
+        "true_positive": 1240,
+        "truncated_first_error": {
+          "n": 198,
+          "rate": 0.18181818181818182,
+          "successes": 36
+        },
+        "truncated_metric_macro_mean": 0.5144385026737968,
+        "wholly_correct_no_false_flag": {
+          "n": 85,
+          "rate": 0.8470588235294118,
+          "successes": 72
+        },
+        "wrong_known_steps": 229
+      },
+      "prediction_diagnostics": {
+        "agent-a050": {
+          "linearized": {
+            "max_abs": 0.06975628477648987,
+            "mean_signed": 0.00010630948944928948,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.013532139829917855,
+            "q90_abs": 0.033074592171078214,
+            "q99_abs": 0.05059478044228231,
+            "rms": 0.0200980004911413,
+            "sign_disagreements": 2
+          },
+          "nonlinear": {
+            "max_abs": 0.0697706017030102,
+            "mean_signed": 0.00010939072155603235,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.013538751431159901,
+            "q90_abs": 0.033075470014980006,
+            "q99_abs": 0.050598130623235434,
+            "rms": 0.020097964597326212,
+            "sign_disagreements": 2
+          }
+        }
+      },
+      "status": "materialized",
+      "valid": true,
+      "validation": {
+        "derived_manifest_sha256": "9d84f0aee720f9358293b8e0c6aa6f95709ec6332e624c7bd68a5ca77ef3b5ad",
+        "development_run_sha256": "29852d842566c439fa85e02785bac6109ad223df80e2a085d0d0e751bf95ac66",
+        "receipt_sha256": "3c0ab4cacedf21daf4cf3a0081561fdde05a73bdb4921ec3c56f0c455b150465",
+        "run_files": {
+          "development_primary.jsonl": "6e9c07cb5baad3f08f7b487bec7224ac0fb467609ee4dc8d7d340e5f6d85aaa9",
+          "development_repeat.jsonl": "7a0e51a780c73362545e2a2d7eec2e1f624a6af0b31a4b03899e0d4dbf2c82f4",
+          "observed_x.safetensors": "df3861ada3c1650bafea8b1d84fb2098cf81d1f9ce00a9e551f11606fc7ada39"
+        },
+        "validation_sha256": "caadc0b0978abe1c2972144d30a391510b2847b69e5cb0f4ed91ad64abba834d"
+      }
+    },
+    {
+      "actual_norm": 1.167496727565362,
+      "aliases": [
+        "control-a100"
+      ],
+      "artifact_sha256": "7d3fc940a75f8942e529ec53bcc4a874761a0cf2077dd080ecf4fab26b292a3b",
+      "fn": 169,
+      "fp": 94,
+      "metrics": {
+        "balanced_step_accuracy": 0.6990924280397964,
+        "eligibility": {
+          "criteria": {
+            "ba_strictly_above_941_over_1463": true,
+            "fn_at_most_85": false,
+            "fp_at_most_143": true
+          },
+          "eligible": false,
+          "exact_ba": "184099/263340",
+          "fn": 169,
+          "fp": 94
+        },
+        "exact_ba": "184099/263340",
+        "false_negative": 169,
+        "false_positive": 94,
+        "fn": 169,
+        "fp": 94,
+        "groups": 200,
+        "groups_with_errors": 137,
+        "headroom": true,
+        "known_negative": 198,
+        "known_positive": 1330,
+        "metric_note": "known-label prefixes only, not official ProcessBench F1 or full post-error trajectory correctness",
+        "raw_step_accuracy": 0.8278795811518325,
+        "subsets": {
+          "olympiadbench": {
+            "balanced_step_accuracy": 0.7091486089208184,
+            "false_negative": 98,
+            "false_positive": 55,
+            "groups": 100,
+            "known_negative": 117,
+            "known_positive": 878,
+            "raw_step_accuracy": 0.8462311557788945,
+            "trajectories": 175,
+            "true_negative": 62,
+            "true_positive": 780
+          },
+          "omnimath": {
+            "balanced_step_accuracy": 0.6807194362504096,
+            "false_negative": 71,
+            "false_positive": 39,
+            "groups": 100,
+            "known_negative": 81,
+            "known_positive": 452,
+            "raw_step_accuracy": 0.7936210131332082,
+            "trajectories": 108,
+            "true_negative": 42,
+            "true_positive": 381
+          }
+        },
+        "trajectories": 283,
+        "true_negative": 104,
+        "true_positive": 1161,
+        "truncated_first_error": {
+          "n": 198,
+          "rate": 0.24242424242424243,
+          "successes": 48
+        },
+        "truncated_metric_macro_mean": 0.4800356506238859,
+        "wholly_correct_no_false_flag": {
+          "n": 85,
+          "rate": 0.7176470588235294,
+          "successes": 61
+        },
+        "wrong_known_steps": 263
+      },
+      "prediction_diagnostics": {
+        "control-a100": {
+          "linearized": {
+            "max_abs": 0.06729199276532327,
+            "mean_signed": 0.0005057732385652947,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.013364676874852544,
+            "q90_abs": 0.03467645435490073,
+            "q99_abs": 0.050916032970904336,
+            "rms": 0.020531821767311376,
+            "sign_disagreements": 8
+          },
+          "nonlinear": {
+            "max_abs": 0.06743391684506772,
+            "mean_signed": 0.00047924754113430607,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.013324509054670836,
+            "q90_abs": 0.03472242961599214,
+            "q99_abs": 0.05090369413294392,
+            "rms": 0.020532028466845577,
+            "sign_disagreements": 8
+          }
+        }
+      },
+      "status": "materialized",
+      "valid": true,
+      "validation": {
+        "derived_manifest_sha256": "5852f88f275b0d03f314ed7adb5505ca9aa1ead327cdc04a1f4de0e6a6545a90",
+        "development_run_sha256": "4e20a79f9d5f362391de36db526bd7b4ea3a0b5a78ceccd1947169c4dc0e99d3",
+        "receipt_sha256": "0a6de716a490cb117e4499d480c6a77cc917eac61c0e161743e41f2b7cbb00ff",
+        "run_files": {
+          "development_primary.jsonl": "c42829f3cf76b104d8cccdfae72ebfe01a0f6bbbf06854fa7e16f93b17d2fa73",
+          "development_repeat.jsonl": "99b62adf9e995a1127ce73a4fa899263aadbe4c88195b3c229234ce7197abd12",
+          "observed_x.safetensors": "c8114d7fdab124be898412975622952bf06b2aff3c67d15c6f132f7274ea9af7"
+        },
+        "validation_sha256": "924b362dde495b5f32322dace6bf8a2ce8a5855a7f443f371657aa31d9bb7fa6"
+      }
+    },
+    {
+      "actual_norm": 0.5903721512782183,
+      "aliases": [
+        "control-a050"
+      ],
+      "artifact_sha256": "9ebe59eaabda047b76da396a9b9c8cad38e2f007547e81b601c7aa6b574c07ca",
+      "fn": 111,
+      "fp": 129,
+      "metrics": {
+        "balanced_step_accuracy": 0.6325131009341536,
+        "eligibility": {
+          "criteria": {
+            "ba_strictly_above_941_over_1463": false,
+            "fn_at_most_85": false,
+            "fp_at_most_143": true
+          },
+          "eligible": false,
+          "exact_ba": "27761/43890",
+          "fn": 111,
+          "fp": 129
+        },
+        "exact_ba": "27761/43890",
+        "false_negative": 111,
+        "false_positive": 129,
+        "fn": 111,
+        "fp": 129,
+        "groups": 200,
+        "groups_with_errors": 140,
+        "headroom": true,
+        "known_negative": 198,
+        "known_positive": 1330,
+        "metric_note": "known-label prefixes only, not official ProcessBench F1 or full post-error trajectory correctness",
+        "raw_step_accuracy": 0.8429319371727748,
+        "subsets": {
+          "olympiadbench": {
+            "balanced_step_accuracy": 0.6350631777738839,
+            "false_negative": 63,
+            "false_positive": 77,
+            "groups": 100,
+            "known_negative": 117,
+            "known_positive": 878,
+            "raw_step_accuracy": 0.8592964824120602,
+            "trajectories": 175,
+            "true_negative": 40,
+            "true_positive": 815
+          },
+          "omnimath": {
+            "balanced_step_accuracy": 0.625915000546269,
+            "false_negative": 48,
+            "false_positive": 52,
+            "groups": 100,
+            "known_negative": 81,
+            "known_positive": 452,
+            "raw_step_accuracy": 0.8123827392120075,
+            "trajectories": 108,
+            "true_negative": 29,
+            "true_positive": 404
+          }
+        },
+        "trajectories": 283,
+        "true_negative": 69,
+        "true_positive": 1219,
+        "truncated_first_error": {
+          "n": 198,
+          "rate": 0.18686868686868688,
+          "successes": 37
+        },
+        "truncated_metric_macro_mean": 0.4993166963755199,
+        "wholly_correct_no_false_flag": {
+          "n": 85,
+          "rate": 0.8117647058823529,
+          "successes": 69
+        },
+        "wrong_known_steps": 240
+      },
+      "prediction_diagnostics": {
+        "control-a050": {
+          "linearized": {
+            "max_abs": 0.06637918106669805,
+            "mean_signed": -0.000572793734856226,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.01426054548181499,
+            "q90_abs": 0.033288955551605555,
+            "q99_abs": 0.050226635688932944,
+            "rms": 0.02042256368282403,
+            "sign_disagreements": 4
+          },
+          "nonlinear": {
+            "max_abs": 0.06642644549550081,
+            "mean_signed": -0.0005745044611335518,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.014264145941043638,
+            "q90_abs": 0.033280311930870284,
+            "q99_abs": 0.05021184175300551,
+            "rms": 0.020422358152985237,
+            "sign_disagreements": 4
+          }
+        }
+      },
+      "status": "materialized",
+      "valid": true,
+      "validation": {
+        "derived_manifest_sha256": "e693a55d6b2d48c2fe8a251f732938eaab9e1e79c407dc6c9be37cbb4d684058",
+        "development_run_sha256": "1be59e8ea26a83aa32af4dee5a5d943f1a465101e5145f1530d0f89b22f18e47",
+        "receipt_sha256": "7b6b77843d04bbd0fb57b0942dfd1efe7114b77e4db343ef907417447e554a9c",
+        "run_files": {
+          "development_primary.jsonl": "72246ae081d1b5b2f641e820a442119cf5f7cb60d23c07a8b289f2181a16e6a4",
+          "development_repeat.jsonl": "ca99ea4bf4e809d4dba4223bcd6c2a5c00d97409be6cca0ce23e71d220ce2d5c",
+          "observed_x.safetensors": "5b01cd2071a55398c780a4a496c56774e8ebb35d22963dc88d1040a9cbb994d2"
+        },
+        "validation_sha256": "bd12a8a3f0163ac07846920e635b14d4fc1f143b69b5f6f786e1b103f728e078"
+      }
+    },
+    {
+      "actual_norm": 0.2904602840218594,
+      "aliases": [
+        "agent-a025"
+      ],
+      "artifact_sha256": "c7c1c7b2d341d20bf421c37630eb6a0409fa3682159a7c40f01a261b85bccf91",
+      "fn": 86,
+      "fp": 140,
+      "metrics": {
+        "balanced_step_accuracy": 0.6141338193969773,
+        "eligibility": {
+          "criteria": {
+            "ba_strictly_above_941_over_1463": false,
+            "fn_at_most_85": false,
+            "fp_at_most_143": true
+          },
+          "eligible": false,
+          "exact_ba": "80863/131670",
+          "fn": 86,
+          "fp": 140
+        },
+        "exact_ba": "80863/131670",
+        "false_negative": 86,
+        "false_positive": 140,
+        "fn": 86,
+        "fp": 140,
+        "groups": 200,
+        "groups_with_errors": 137,
+        "headroom": true,
+        "known_negative": 198,
+        "known_positive": 1330,
+        "metric_note": "known-label prefixes only, not official ProcessBench F1 or full post-error trajectory correctness",
+        "raw_step_accuracy": 0.8520942408376964,
+        "subsets": {
+          "olympiadbench": {
+            "balanced_step_accuracy": 0.614260265171427,
+            "false_negative": 47,
+            "false_positive": 84,
+            "groups": 100,
+            "known_negative": 117,
+            "known_positive": 878,
+            "raw_step_accuracy": 0.8683417085427135,
+            "trajectories": 175,
+            "true_negative": 33,
+            "true_positive": 831
+          },
+          "omnimath": {
+            "balanced_step_accuracy": 0.611179394733967,
+            "false_negative": 39,
+            "false_positive": 56,
+            "groups": 100,
+            "known_negative": 81,
+            "known_positive": 452,
+            "raw_step_accuracy": 0.8217636022514071,
+            "trajectories": 108,
+            "true_negative": 25,
+            "true_positive": 413
+          }
+        },
+        "trajectories": 283,
+        "true_negative": 58,
+        "true_positive": 1244,
+        "truncated_first_error": {
+          "n": 198,
+          "rate": 0.18181818181818182,
+          "successes": 36
+        },
+        "truncated_metric_macro_mean": 0.5203208556149732,
+        "wholly_correct_no_false_flag": {
+          "n": 85,
+          "rate": 0.8588235294117647,
+          "successes": 73
+        },
+        "wrong_known_steps": 226
+      },
+      "prediction_diagnostics": {
+        "agent-a025": {
+          "linearized": {
+            "max_abs": 0.08059049906818228,
+            "mean_signed": -0.00021034380359742487,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.013492054958785582,
+            "q90_abs": 0.033241204050027236,
+            "q99_abs": 0.05149866803701366,
+            "rms": 0.020185042567026468,
+            "sign_disagreements": 3
+          },
+          "nonlinear": {
+            "max_abs": 0.08058269591055067,
+            "mean_signed": -0.0002105461378387427,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.01349191231218727,
+            "q90_abs": 0.03324069240140055,
+            "q99_abs": 0.05149854699711893,
+            "rms": 0.020185021651450034,
+            "sign_disagreements": 3
+          }
+        }
+      },
+      "status": "materialized",
+      "valid": true,
+      "validation": {
+        "derived_manifest_sha256": "a9747de18c9eccda55a832c46855cfd63838f86e2afa1e3b1f7b3d676ad93993",
+        "development_run_sha256": "84e9f210716aabac39acf22a072458a0b5b3d4b9d2596c962fbebacc9d9ef6e1",
+        "receipt_sha256": "3dda3743e7db1013a5bc6efac25ababfc065170a01e9e3da45209c440a0a5854",
+        "run_files": {
+          "development_primary.jsonl": "25b5054cdb9b5e89fababbb045ab9745634562f9672df28c0087c4d54bea31a7",
+          "development_repeat.jsonl": "5f009fd4c78e1c42022084e678e641611b5e5c8a6445b9343a3d742d35ce5974",
+          "observed_x.safetensors": "2ad16cb6d02819fb0ce488a0ad5c792c27b3d7813b949ad0343abb19cda12177"
+        },
+        "validation_sha256": "112d0f230c4674d3019182c0ed9f8b5f5c39dac88e5e86e14cf91a87889d1a6d"
+      }
+    },
+    {
+      "actual_norm": 0.30012881067440356,
+      "aliases": [
+        "control-a025"
+      ],
+      "artifact_sha256": "d7c8153cf4593834f939430855de9c55560d37241d4ff73f6193fac34b4ff7d9",
+      "fn": 88,
+      "fp": 141,
+      "metrics": {
+        "balanced_step_accuracy": 0.6108566871724767,
+        "eligibility": {
+          "criteria": {
+            "ba_strictly_above_941_over_1463": false,
+            "fn_at_most_85": false,
+            "fp_at_most_143": true
+          },
+          "eligible": false,
+          "exact_ba": "53621/87780",
+          "fn": 88,
+          "fp": 141
+        },
+        "exact_ba": "53621/87780",
+        "false_negative": 88,
+        "false_positive": 141,
+        "fn": 88,
+        "fp": 141,
+        "groups": 200,
+        "groups_with_errors": 138,
+        "headroom": true,
+        "known_negative": 198,
+        "known_positive": 1330,
+        "metric_note": "known-label prefixes only, not official ProcessBench F1 or full post-error trajectory correctness",
+        "raw_step_accuracy": 0.850130890052356,
+        "subsets": {
+          "olympiadbench": {
+            "balanced_step_accuracy": 0.6131213130074178,
+            "false_negative": 49,
+            "false_positive": 84,
+            "groups": 100,
+            "known_negative": 117,
+            "known_positive": 878,
+            "raw_step_accuracy": 0.8663316582914573,
+            "trajectories": 175,
+            "true_negative": 33,
+            "true_positive": 829
+          },
+          "omnimath": {
+            "balanced_step_accuracy": 0.6050065552277941,
+            "false_negative": 39,
+            "false_positive": 57,
+            "groups": 100,
+            "known_negative": 81,
+            "known_positive": 452,
+            "raw_step_accuracy": 0.8198874296435272,
+            "trajectories": 108,
+            "true_negative": 24,
+            "true_positive": 413
+          }
+        },
+        "trajectories": 283,
+        "true_negative": 57,
+        "true_positive": 1242,
+        "truncated_first_error": {
+          "n": 198,
+          "rate": 0.17676767676767677,
+          "successes": 35
+        },
+        "truncated_metric_macro_mean": 0.5177956030897207,
+        "wholly_correct_no_false_flag": {
+          "n": 85,
+          "rate": 0.8588235294117647,
+          "successes": 73
+        },
+        "wrong_known_steps": 229
+      },
+      "prediction_diagnostics": {
+        "control-a025": {
+          "linearized": {
+            "max_abs": 0.08258532902894578,
+            "mean_signed": 0.0005202625900369277,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.013369519956232034,
+            "q90_abs": 0.031467517274390386,
+            "q99_abs": 0.04918319982272858,
+            "rms": 0.019254512978522542,
+            "sign_disagreements": 4
+          },
+          "nonlinear": {
+            "max_abs": 0.08258353160539356,
+            "mean_signed": 0.0005200535739241886,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.013369169603120845,
+            "q90_abs": 0.031468381460958296,
+            "q99_abs": 0.04918386137730504,
+            "rms": 0.01925444330547532,
+            "sign_disagreements": 4
+          }
+        }
+      },
+      "status": "materialized",
+      "valid": true,
+      "validation": {
+        "derived_manifest_sha256": "f07c3474bdba002c43ef12c6eab4cdad36f8a758eb573179523aa822aa867c30",
+        "development_run_sha256": "bf2a295c2268e9dc226accf2b76e902090b02ba83e974ebd32da2523d2d5f5eb",
+        "receipt_sha256": "7a5834458a40cec65159854146ba430a4bf435329ec49cf1c104f48c08fd09bd",
+        "run_files": {
+          "development_primary.jsonl": "6318fc993fcda96ace6e05f71dcd8b9c387ef893411f8dbd1be66a0067b02497",
+          "development_repeat.jsonl": "c0534f4652ba8c5b364692486690bed8a7fb859cbbe0c208922cc15df1ade89f",
+          "observed_x.safetensors": "06d3bbed4a9dbed08aba171cfa9e50ea81be70530e87c0bdc8daab8ce9d89501"
+        },
+        "validation_sha256": "daede6c45c53a2d1619669c5c4c21f81ba84c04e2e4c4f329e14edbb186f81d7"
+      }
+    },
+    {
+      "actual_norm": 1.167496226145291,
+      "aliases": [
+        "agent-a100"
+      ],
+      "artifact_sha256": "ef615127fc6d4c30223afd0e0de22d33123bbd71e443e6d440772e04ae4bc55e",
+      "fn": 92,
+      "fp": 120,
+      "metrics": {
+        "balanced_step_accuracy": 0.6623832308042834,
+        "eligibility": {
+          "criteria": {
+            "ba_strictly_above_941_over_1463": true,
+            "fn_at_most_85": false,
+            "fp_at_most_143": true
+          },
+          "eligible": false,
+          "exact_ba": "14536/21945",
+          "fn": 92,
+          "fp": 120
+        },
+        "exact_ba": "14536/21945",
+        "false_negative": 92,
+        "false_positive": 120,
+        "fn": 92,
+        "fp": 120,
+        "groups": 200,
+        "groups_with_errors": 132,
+        "headroom": true,
+        "known_negative": 198,
+        "known_positive": 1330,
+        "metric_note": "known-label prefixes only, not official ProcessBench F1 or full post-error trajectory correctness",
+        "raw_step_accuracy": 0.8612565445026178,
+        "subsets": {
+          "olympiadbench": {
+            "balanced_step_accuracy": 0.6749459727819637,
+            "false_negative": 53,
+            "false_positive": 69,
+            "groups": 100,
+            "known_negative": 117,
+            "known_positive": 878,
+            "raw_step_accuracy": 0.8773869346733668,
+            "trajectories": 175,
+            "true_negative": 48,
+            "true_positive": 825
+          },
+          "omnimath": {
+            "balanced_step_accuracy": 0.6420435922648312,
+            "false_negative": 39,
+            "false_positive": 51,
+            "groups": 100,
+            "known_negative": 81,
+            "known_positive": 452,
+            "raw_step_accuracy": 0.8311444652908068,
+            "trajectories": 108,
+            "true_negative": 30,
+            "true_positive": 413
+          }
+        },
+        "trajectories": 283,
+        "true_negative": 78,
+        "true_positive": 1238,
+        "truncated_first_error": {
+          "n": 198,
+          "rate": 0.25252525252525254,
+          "successes": 50
+        },
+        "truncated_metric_macro_mean": 0.5380273321449792,
+        "wholly_correct_no_false_flag": {
+          "n": 85,
+          "rate": 0.8235294117647058,
+          "successes": 70
+        },
+        "wrong_known_steps": 212
+      },
+      "prediction_diagnostics": {
+        "agent-a100": {
+          "linearized": {
+            "max_abs": 0.07398031958526397,
+            "mean_signed": -0.0008125645051756336,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.0143944177443458,
+            "q90_abs": 0.03413371965464288,
+            "q99_abs": 0.05207428556092561,
+            "rms": 0.020853953559942996,
+            "sign_disagreements": 5
+          },
+          "nonlinear": {
+            "max_abs": 0.07389658329357274,
+            "mean_signed": -0.0007959978667033873,
+            "n": 1528,
+            "n_nonzero": 1528,
+            "q50_abs": 0.014440928212739235,
+            "q90_abs": 0.03413431034501026,
+            "q99_abs": 0.0520929806022252,
+            "rms": 0.020852625671998002,
+            "sign_disagreements": 5
+          }
+        }
+      },
+      "status": "materialized",
+      "valid": true,
+      "validation": {
+        "derived_manifest_sha256": "33b5c1e149e7839d37dd5f2912393f73f58471ac16257887bcee21420b7d85ca",
+        "development_run_sha256": "78c804ce6aaf180373b3b8cf7c9b4b588ff118a8685da9cdb6f1d82ddcc6c47a",
+        "receipt_sha256": "90600899e9f596982aabaa703e3b68a9cebf0b78c96c9c7795c83299e2639997",
+        "run_files": {
+          "development_primary.jsonl": "13eb956982b44db744534f96771c70cf33d0a650966df51adf75830a63a85046",
+          "development_repeat.jsonl": "b3e0aef3f14a303a672ba4a665b666031214a0bc219bf9ad3b3d48bd1f140bd6",
+          "observed_x.safetensors": "5b5c4cc7812d63ffd30120dca85b1bbb8a4656d505d556116f95188a1c0a9cad"
+        },
+        "validation_sha256": "d2e925bc238370606be5109cc8106a6fa7b9692b92a8ca5b30bb836d2bd7e815"
+      }
+    }
+  ],
+  "collection_sha256": "bcc312ffed1db3ebe7e500683e878fed35379e197c04ec73b6ad09171ad71a0e",
+  "companion_sha256": "d9ee38974ef4da3a5c22378a9dc4f218ea4bd88da68e758b7e75eb1a2b8edfca",
+  "created_unix": 1794049614.0514305,
+  "decision": {
+    "decision": "STOP_BEFORE_CONFIRMATION",
+    "final_program_manifest": false,
+    "reason": "agent family: FAMILY_CLOSED_NO_ELIGIBLE"
+  },
+  "identities": {
+    "agent-a025": {
+      "amplitude": 0.25,
+      "artifact_sha256": "c7c1c7b2d341d20bf421c37630eb6a0409fa3682159a7c40f01a261b85bccf91",
+      "fit_status": "ok",
+      "manifest_sha256": "6cfd9968712b89d760f46f4939efb27a56c7cd10dc0632b25c1dabe8b9a36e2e",
+      "method": "agent",
+      "shares_artifact_with": []
+    },
+    "agent-a050": {
+      "amplitude": 0.5,
+      "artifact_sha256": "3608c875481ba800413212df864c8d5570e87d114c502100c37a6ba6d1315e4d",
+      "fit_status": "ok",
+      "manifest_sha256": "7e1b44d06805a3949035902043478bbdd2c644ba7f896786ced7bcfb87c6dcb8",
+      "method": "agent",
+      "shares_artifact_with": []
+    },
+    "agent-a100": {
+      "amplitude": 1.0,
+      "artifact_sha256": "ef615127fc6d4c30223afd0e0de22d33123bbd71e443e6d440772e04ae4bc55e",
+      "fit_status": "ok",
+      "manifest_sha256": "04a2bfd228855638828288df1991a45eeae755a54b18a1264fc8f79f54a79a15",
+      "method": "agent",
+      "shares_artifact_with": []
+    },
+    "control-a025": {
+      "amplitude": 0.25,
+      "artifact_sha256": "d7c8153cf4593834f939430855de9c55560d37241d4ff73f6193fac34b4ff7d9",
+      "fit_status": "ok",
+      "manifest_sha256": "baa47a91397e6e5336a4809de1076dacac4b81d4aedbb29cfece0c89257101bd",
+      "method": "control",
+      "shares_artifact_with": []
+    },
+    "control-a050": {
+      "amplitude": 0.5,
+      "artifact_sha256": "9ebe59eaabda047b76da396a9b9c8cad38e2f007547e81b601c7aa6b574c07ca",
+      "fit_status": "ok",
+      "manifest_sha256": "0ba3793298f61edcc8ce661d283093d8324f3b6802d82c6e016933e9b77ddfe9",
+      "method": "control",
+      "shares_artifact_with": []
+    },
+    "control-a100": {
+      "amplitude": 1.0,
+      "artifact_sha256": "7d3fc940a75f8942e529ec53bcc4a874761a0cf2077dd080ecf4fab26b292a3b",
+      "fit_status": "ok",
+      "manifest_sha256": "ae4750a2c0eef7b1558437dc5a348f6724bce2e00ceb51cb6b0c352eec5a9bef",
+      "method": "control",
+      "shares_artifact_with": []
+    }
+  },
+  "integrity_failures_retained": [],
+  "kind": "native_dev_summary",
+  "license_note": "Internal research only. SPARE weight license is unverified; associated code Apache-2.0 does not license the weights. Do not redistribute original or derivative weights. SPARE: Rizvi, Zhu and Gurevych (AAAI 2026); ProcessBench: Qwen Team, Zheng et al. (2024). Subset separation does not prove pretraining-unseen data or absence of mathematical near-duplicates.",
+  "notes": [
+    "no threshold search; no new bootstrap (CONF uncertainty is a separate stage)",
+    "prediction_diagnostics are measured agreement only, never a criterion",
+    "aliases within a method count once; a shared artifact between methods is not independent evidence",
+    "CONF is not opened by this companion"
+  ],
+  "outcomes": {
+    "agent": {
+      "descriptive_best_valid": {
+        "actual_norm": 1.167496226145291,
+        "amplitude": 1.0,
+        "fn": 92,
+        "fp": 120,
+        "id": "ef615127fc6d4c30223afd0e0de22d33123bbd71e443e6d440772e04ae4bc55e",
+        "identities": [
+          "agent-a100"
+        ]
+      },
+      "failed_identities": [],
+      "failed_proposals": [],
+      "family_complete": true,
+      "integrity_failures_retained": [],
+      "n_candidates": 3,
+      "note": "descriptive only: not eligible, no matched-method claim, no automatic confirmation",
+      "selected": null,
+      "status": "FAMILY_CLOSED_NO_ELIGIBLE"
+    },
+    "control": {
+      "descriptive_best_valid": {
+        "actual_norm": 1.167496727565362,
+        "amplitude": 1.0,
+        "fn": 169,
+        "fp": 94,
+        "id": "7d3fc940a75f8942e529ec53bcc4a874761a0cf2077dd080ecf4fab26b292a3b",
+        "identities": [
+          "control-a100"
+        ]
+      },
+      "failed_identities": [],
+      "failed_proposals": [],
+      "family_complete": true,
+      "integrity_failures_retained": [],
+      "n_candidates": 3,
+      "note": "descriptive only: not eligible, no matched-method claim, no automatic confirmation",
+      "selected": null,
+      "status": "FAMILY_CLOSED_NO_ELIGIBLE"
+    }
+  },
+  "references": {
+    "eligibility": {
+      "ba_strictly_above": "941/1463",
+      "fn_max": 85,
+      "fp_max": 143
+    },
+    "frozen_threshold": {
+      "exact_ba": "941/1463",
+      "fn": 405,
+      "fp": 81,
+      "tau": 1.21875
+    },
+    "native_original": {
+      "fn": 85,
+      "fp": 143,
+      "matches_constants": true,
+      "note": "native original DEV at margin>0 (frozen eligibility constants; recomputed from the baseline rows in summarize)",
+      "recomputed_fn": 85,
+      "recomputed_fp": 143
+    }
+  },
+  "request_plan_sha256": "4d546fab84775c9723cef8d0d204935f27f02ee1dd2fff28fe44c2be6844de07",
+  "run_id": "process-edit-eval-001",
+  "spec_sha256": "79fbfb38858a0bd261041ce16dd3ce0a5d84f9896057506c9490405d226bd96f"
+}

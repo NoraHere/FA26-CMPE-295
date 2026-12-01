@@ -1,0 +1,16 @@
+model,condition,answer_type,n,agreement,agreement_wrong_items,agreement_correct_items
+qwen3-4b,tao_w8,ALL,34206,0.98872,0.98556,0.99175
+qwen3-4b,tao_w4,ALL,34206,0.85526,0.79883,0.90948
+qwen3-4b,gptq_w4,ALL,34206,0.93984,0.92781,0.95139
+qwen3-4b,gptaq_w4,ALL,34206,0.93799,0.92030,0.95500
+qwen3-4b,rtn_w4,ALL,34206,0.75238,0.75313,0.75166
+qwen3-8b,tao_w8,ALL,34206,0.99225,0.99183,0.99266
+qwen3-8b,tao_w4,ALL,34206,0.90376,0.86803,0.93809
+qwen3-8b,gptq_w4,ALL,34206,0.97009,0.96522,0.97478
+qwen3-8b,gptaq_w4,ALL,34206,0.97164,0.97291,0.97042
+qwen3-8b,rtn_w4,ALL,34206,0.90151,0.85891,0.94244
+phi-4-mini,tao_w8,ALL,34206,0.98793,0.98574,0.99003
+phi-4-mini,tao_w4,ALL,34206,0.89882,0.89858,0.89905
+phi-4-mini,gptq_w4,ALL,34206,0.96606,0.96194,0.97002
+phi-4-mini,gptaq_w4,ALL,34206,0.96811,0.96236,0.97363
+phi-4-mini,rtn_w4,ALL,34206,0.88920,0.90109,0.87778

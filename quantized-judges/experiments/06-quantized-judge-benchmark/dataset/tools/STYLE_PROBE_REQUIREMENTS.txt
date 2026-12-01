@@ -1,0 +1,11 @@
+style_probe needs scikit-learn (and numpy); the system python3 has neither.
+One-time setup (already done on this machine, Python 3.14; versions installed: scikit-learn 1.9.1, numpy 2.5.5, scipy 1.18.1):
+
+    cd datasets
+    python3 -m venv .venv_probe
+    .venv_probe/bin/pip install scikit-learn numpy
+
+Run (from datasets/):
+
+    .venv_probe/bin/python -m tools.style_probe --items v2/items/math_items.jsonl --out OUT.json
+    .venv_probe/bin/python -m tools.tests.test_style_probe

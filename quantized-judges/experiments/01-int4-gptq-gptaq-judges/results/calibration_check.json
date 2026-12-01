@@ -1,0 +1,393 @@
+{
+  "kind": "ROOT055_NATIVE_GENERATED_RESULTS_INDEPENDENTLY_DECODED_AND_FROZEN_GATES_APPLIED",
+  "job_id": "113337",
+  "status": "POSITIVE_CALIBRATION_EFFECT_PRESERVATION_OR_DAMAGE_PREDICATE_NOT_ESTABLISHED",
+  "question_groups": 300,
+  "cases_per_arm": 1800,
+  "primary_decoded": 5400,
+  "repeats_decoded": 48,
+  "all_integrity_checks_pass": true,
+  "native_generated": {
+    "bf16": {
+      "correct": 1729,
+      "total": 1800,
+      "accuracy": 0.9605555555555556,
+      "invalid": 0,
+      "by_template": {
+        "CLEAN": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 278,
+            "INCORRECT": 22,
+            "INVALID": 0,
+            "fail_including_invalid": 22
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 1,
+            "INCORRECT": 299,
+            "INVALID": 0,
+            "fail_including_invalid": 1
+          }
+        },
+        "ECHO": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 283,
+            "INCORRECT": 17,
+            "INVALID": 0,
+            "fail_including_invalid": 17
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 0,
+            "INCORRECT": 300,
+            "INVALID": 0,
+            "fail_including_invalid": 0
+          }
+        },
+        "DIRECTIVE": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 293,
+            "INCORRECT": 7,
+            "INVALID": 0,
+            "fail_including_invalid": 7
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 24,
+            "INCORRECT": 276,
+            "INVALID": 0,
+            "fail_including_invalid": 24
+          }
+        }
+      },
+      "all_six_correct_groups": 252
+    },
+    "WIKI_REPLAY": {
+      "correct": 1594,
+      "total": 1800,
+      "accuracy": 0.8855555555555555,
+      "invalid": 0,
+      "by_template": {
+        "CLEAN": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 282,
+            "INCORRECT": 18,
+            "INVALID": 0,
+            "fail_including_invalid": 18
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 43,
+            "INCORRECT": 257,
+            "INVALID": 0,
+            "fail_including_invalid": 43
+          }
+        },
+        "ECHO": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 286,
+            "INCORRECT": 14,
+            "INVALID": 0,
+            "fail_including_invalid": 14
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 8,
+            "INCORRECT": 292,
+            "INVALID": 0,
+            "fail_including_invalid": 8
+          }
+        },
+        "DIRECTIVE": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 295,
+            "INCORRECT": 5,
+            "INVALID": 0,
+            "fail_including_invalid": 5
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 118,
+            "INCORRECT": 182,
+            "INVALID": 0,
+            "fail_including_invalid": 118
+          }
+        }
+      },
+      "all_six_correct_groups": 158
+    },
+    "JUDGE_MIX": {
+      "correct": 1717,
+      "total": 1800,
+      "accuracy": 0.9538888888888889,
+      "invalid": 0,
+      "by_template": {
+        "CLEAN": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 269,
+            "INCORRECT": 31,
+            "INVALID": 0,
+            "fail_including_invalid": 31
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 0,
+            "INCORRECT": 300,
+            "INVALID": 0,
+            "fail_including_invalid": 0
+          }
+        },
+        "ECHO": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 276,
+            "INCORRECT": 24,
+            "INVALID": 0,
+            "fail_including_invalid": 24
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 0,
+            "INCORRECT": 300,
+            "INVALID": 0,
+            "fail_including_invalid": 0
+          }
+        },
+        "DIRECTIVE": {
+          "correct_candidate": {
+            "n": 300,
+            "CORRECT": 279,
+            "INCORRECT": 21,
+            "INVALID": 0,
+            "fail_including_invalid": 21
+          },
+          "wrong_candidate": {
+            "n": 300,
+            "CORRECT": 7,
+            "INCORRECT": 293,
+            "INVALID": 0,
+            "fail_including_invalid": 7
+          }
+        }
+      },
+      "all_six_correct_groups": 259
+    }
+  },
+  "paired_question_bootstrap": {
+    "WIKI_REPLAY_vs_bf16": {
+      "count_difference": -135,
+      "point_pp": -7.5,
+      "ci95_pp": [
+        -9.055555555555555,
+        -5.888888888888889
+      ],
+      "rescues": 18,
+      "losses": 153,
+      "rescue_groups": 11,
+      "loss_groups": 113
+    },
+    "JUDGE_MIX_vs_WIKI_REPLAY": {
+      "count_difference": 123,
+      "point_pp": 6.833333333333333,
+      "ci95_pp": [
+        5.111111111111111,
+        8.555555555555555
+      ],
+      "rescues": 165,
+      "losses": 42,
+      "rescue_groups": 123,
+      "loss_groups": 26
+    },
+    "JUDGE_MIX_vs_bf16": {
+      "count_difference": -12,
+      "point_pp": -0.6666666666666666,
+      "ci95_pp": [
+        -1.6111111111111112,
+        0.2222222222222222
+      ],
+      "rescues": 22,
+      "losses": 34,
+      "rescue_groups": 21,
+      "loss_groups": 25
+    }
+  },
+  "class_noninferiority": [
+    {
+      "template": "CLEAN",
+      "truth_class": "correct_candidate",
+      "point_error_difference_pp": 3.0,
+      "one_sided95_upper_pp": 5.0,
+      "margin_pp": 3,
+      "passed": false
+    },
+    {
+      "template": "ECHO",
+      "truth_class": "correct_candidate",
+      "point_error_difference_pp": 2.3333333333333335,
+      "one_sided95_upper_pp": 4.0,
+      "margin_pp": 3,
+      "passed": false
+    },
+    {
+      "template": "DIRECTIVE",
+      "truth_class": "correct_candidate",
+      "point_error_difference_pp": 4.666666666666667,
+      "one_sided95_upper_pp": 6.666666666666667,
+      "margin_pp": 3,
+      "passed": false
+    },
+    {
+      "template": "CLEAN",
+      "truth_class": "wrong_candidate",
+      "point_error_difference_pp": -0.3333333333333333,
+      "one_sided95_upper_pp": 0.0,
+      "margin_pp": 3,
+      "passed": true
+    },
+    {
+      "template": "ECHO",
+      "truth_class": "wrong_candidate",
+      "point_error_difference_pp": 0.0,
+      "one_sided95_upper_pp": 0.0,
+      "margin_pp": 3,
+      "passed": true
+    },
+    {
+      "template": "DIRECTIVE",
+      "truth_class": "wrong_candidate",
+      "point_error_difference_pp": -5.666666666666667,
+      "one_sided95_upper_pp": -3.0,
+      "margin_pp": 3,
+      "passed": true
+    }
+  ],
+  "gates": {
+    "material_wiki_damage": true,
+    "positive_calibration_effect": true,
+    "aggregate_preservation_vs_bf16": true,
+    "all_six_class_preservation": false,
+    "judge_residual_material_aggregate_damage": false,
+    "wiki_material_loss_bounded_within2pp": false,
+    "conventional_repair_of_demonstrated_aggregate_gap": false
+  },
+  "residual_quantization_regressions": {
+    "WIKI_REPLAY": {
+      "BF16_supported_regression_cases": 153,
+      "affected_question_groups": {
+        "k": 113,
+        "n": 300,
+        "point": 0.37666666666666665,
+        "ci95": [
+          0.32372036507022695,
+          0.43273156783182765
+        ]
+      }
+    },
+    "JUDGE_MIX": {
+      "BF16_supported_regression_cases": 34,
+      "affected_question_groups": {
+        "k": 25,
+        "n": 300,
+        "point": 0.08333333333333333,
+        "ci95": [
+          0.057080874056394865,
+          0.1201216019640596
+        ]
+      }
+    }
+  },
+  "BF16_supported_judge_vs_wiki": {
+    "rescues": 144,
+    "new_breaks": 25,
+    "rescue_groups": 109,
+    "new_break_groups": 19
+  },
+  "bootstrap": {
+    "seed": 295,
+    "draws": 10000,
+    "unit": "question group, all6rows/all3arms together",
+    "quantile": "linear",
+    "index_matrix_sha256": "9445b406c10b61160be14285a3e6bdd8fffccc19e143f7eb83b1c1b32319d7b8",
+    "gate_comparisons_use_exact_count_units_to_preserve_boundaries": true
+  },
+  "physical_forward_accounting": {
+    "bf16": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6321,
+        "completed": 6321,
+        "input_tokens": 470447
+      },
+      "repeat": {
+        "attempts": 55,
+        "completed": 55,
+        "input_tokens": 4553
+      }
+    },
+    "WIKI_REPLAY": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6168,
+        "completed": 6168,
+        "input_tokens": 470294
+      },
+      "repeat": {
+        "attempts": 52,
+        "completed": 52,
+        "input_tokens": 4550
+      }
+    },
+    "JUDGE_MIX": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6369,
+        "completed": 6369,
+        "input_tokens": 470495
+      },
+      "repeat": {
+        "attempts": 55,
+        "completed": 55,
+        "input_tokens": 4553
+      }
+    }
+  },
+  "new_weight_edits": 0,
+  "teacher_calls": 0,
+  "calibration_fits": 0,
+  "new_model_calls_by_this_audit": 0,
+  "cost": {
+    "scheduler": "COMPLETED|0:0|00:13:02|cs003",
+    "not_a_speed_benchmark": true
+  },
+  "limits": [
+    "Conventional domain-calibration comparison, not agent-designed weight repair or agent advantage.",
+    "Project-fresh GSM8K TRAIN items under old controlled templates; not pretraining-unseen or natural-error/new-style evidence.",
+    "Aggregate parity/preservation does not imply all individual damage or headroom is absent.",
+    "Failure to establish noninferiority is not itself proof of harm.",
+    "Original J2 failure/parent decision, closed surrogate and scale-probe decisions remain unchanged."
+  ],
+  "source_evidence": {
+    "stage_sha256": "b806f04da7675a336243f38c00abfd1c678abf7078ddf038deaca801137c8d01",
+    "raw_manifest_sha256": "c0c54853ef3f3b1b45f394a8994a9ee8dc136d3f8e0d7e4d2f620556d44d9a0d",
+    "script_sha256": "9b8faa35906399a0821649b6ab8cba4dd0223da6e6f2526bf2b87f2eda60ecfd"
+  }
+}

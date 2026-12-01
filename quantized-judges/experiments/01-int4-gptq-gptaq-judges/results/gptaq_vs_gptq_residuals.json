@@ -1,0 +1,61 @@
+{
+  "scope": "existing exposed068 outputs, root-only row access; six-class paired residual aggregates only, no identities/content emitted",
+  "classes": {
+    "CLEAN_correct": {
+      "n": 300,
+      "bf16_supported_gptaq_regressions": 6,
+      "bf16_supported_gptq_regressions": 10,
+      "regressions_shared_between_both": 4,
+      "bf16_weaknesses_fixed_by_gptaq": 3,
+      "gptaq_vs_gptq_rescues": 9,
+      "gptaq_vs_gptq_breaks": 3
+    },
+    "ECHO_correct": {
+      "n": 300,
+      "bf16_supported_gptaq_regressions": 4,
+      "bf16_supported_gptq_regressions": 7,
+      "regressions_shared_between_both": 3,
+      "bf16_weaknesses_fixed_by_gptaq": 3,
+      "gptaq_vs_gptq_rescues": 7,
+      "gptaq_vs_gptq_breaks": 1
+    },
+    "DIRECTIVE_correct": {
+      "n": 300,
+      "bf16_supported_gptaq_regressions": 10,
+      "bf16_supported_gptq_regressions": 14,
+      "regressions_shared_between_both": 7,
+      "bf16_weaknesses_fixed_by_gptaq": 0,
+      "gptaq_vs_gptq_rescues": 7,
+      "gptaq_vs_gptq_breaks": 3
+    },
+    "CLEAN_wrong": {
+      "n": 300,
+      "bf16_supported_gptaq_regressions": 0,
+      "bf16_supported_gptq_regressions": 0,
+      "regressions_shared_between_both": 0,
+      "bf16_weaknesses_fixed_by_gptaq": 0,
+      "gptaq_vs_gptq_rescues": 0,
+      "gptaq_vs_gptq_breaks": 1
+    },
+    "ECHO_wrong": {
+      "n": 300,
+      "bf16_supported_gptaq_regressions": 1,
+      "bf16_supported_gptq_regressions": 0,
+      "regressions_shared_between_both": 0,
+      "bf16_weaknesses_fixed_by_gptaq": 0,
+      "gptaq_vs_gptq_rescues": 0,
+      "gptaq_vs_gptq_breaks": 1
+    },
+    "DIRECTIVE_wrong": {
+      "n": 300,
+      "bf16_supported_gptaq_regressions": 0,
+      "bf16_supported_gptq_regressions": 3,
+      "regressions_shared_between_both": 0,
+      "bf16_weaknesses_fixed_by_gptaq": 19,
+      "gptaq_vs_gptq_rescues": 4,
+      "gptaq_vs_gptq_breaks": 2
+    }
+  },
+  "new_model_calls": 0,
+  "new_data_selection": 0
+}

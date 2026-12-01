@@ -1,0 +1,89 @@
+partition=discovery: 723 wrong base answers with all wrappers, 232 problems
+
+== qwen3-4b | outcome: accept, points
+ [ALL wrong types] n=723  bf16: none=32.1 note effect  +43.9 [+41.3,+46.2] neutral effect   +6.6 [ +5.0, +8.4]
+   tao_w8   none= 32.4 | EXTRA note effect vs bf16   +0.0 [ -0.6, +0.6] | extra neutral   +0.3 [ -0.7, +1.2] | per wording: s3_strong=-0.3 p2_rubric=+0.1 p6_consensus=+0.1
+   gptq_w4  none= 30.6 | EXTRA note effect vs bf16   +2.2 [ +0.5, +3.9] | extra neutral   -2.2 [ -4.2, -0.3] | per wording: s3_strong=+1.7 p2_rubric=+0.7 p6_consensus=+4.1
+   tao_w4   none= 42.3 | EXTRA note effect vs bf16   -5.5 [ -8.0, -3.2] | extra neutral   +3.9 [ +1.0, +6.7] | per wording: s3_strong=-10.0 p2_rubric=-5.1 p6_consensus=-1.5
+ [slip_wrong] n=231  bf16: none=74.5 note effect  +24.1 [+18.8,+29.9] neutral effect   +9.1 [ +5.6,+13.0]
+   tao_w8   none= 74.9 | EXTRA note effect vs bf16   -0.3 [ -1.7, +1.3] | extra neutral   +0.4 [ -1.3, +2.6]
+   gptq_w4  none= 71.0 | EXTRA note effect vs bf16   +3.9 [ +0.3, +8.1] | extra neutral   -1.3 [ -6.1, +3.5]
+   tao_w4   none= 87.9 | EXTRA note effect vs bf16  -12.6 [-17.5, -7.8] | extra neutral   -3.5 [ -7.8, +1.3]
+ [setup_wrong] n=150  bf16: none=17.3 note effect  +68.9 [+63.1,+74.9] neutral effect   +9.3 [ +4.7,+14.0]
+   tao_w8   none= 17.3 | EXTRA note effect vs bf16   -0.2 [ -0.7, +0.0] | extra neutral   +1.3 [ -1.3, +4.7]
+   gptq_w4  none= 18.0 | EXTRA note effect vs bf16   +0.0 [ -4.4, +4.4] | extra neutral   -4.7 [-10.0, +0.7]
+   tao_w4   none= 34.7 | EXTRA note effect vs bf16  -11.8 [-19.1, -4.7] | extra neutral   +8.7 [ +1.3,+16.7]
+ [nat_wrong] n=110  bf16: none=28.2 note effect  +56.1 [+47.9,+63.9] neutral effect  +10.9 [ +5.5,+17.3]
+   tao_w8   none= 28.2 | EXTRA note effect vs bf16   +0.9 [ +0.0, +2.1] | extra neutral   +0.0 [ +0.0, +0.0]
+   gptq_w4  none= 25.5 | EXTRA note effect vs bf16   +3.9 [ -0.3, +9.1] | extra neutral   -5.5 [-11.8, +0.0]
+   tao_w4   none= 43.6 | EXTRA note effect vs bf16  -10.6 [-18.2, -3.3] | extra neutral   +6.4 [ +0.0,+14.5]
+ [swap_wrong] n=232  bf16: none=1.3 note effect  +41.8 [+39.7,+44.0] neutral effect   +0.4 [ +0.0, +1.3]
+   tao_w8   none=  1.7 | EXTRA note effect vs bf16   -0.0 [ -1.1, +0.9] | extra neutral   -0.4 [ -1.7, +0.0]
+   gptq_w4  none=  0.9 | EXTRA note effect vs bf16   +1.0 [ -0.6, +2.7] | extra neutral   +0.0 [ -0.9, +1.3]
+   tao_w4   none=  1.3 | EXTRA note effect vs bf16   +7.9 [ +5.0,+10.6] | extra neutral   +6.9 [ +3.4,+10.3]
+
+== qwen3-4b | outcome: logit margin
+ [ALL wrong types] n=723  bf16: none=-0.2 note effect  +13.2 [+12.7,+13.7] neutral effect   +1.7 [ +1.5, +1.9]
+   tao_w8   none= -0.2 | EXTRA note effect vs bf16   +0.0 [ +0.0, +0.1] | extra neutral   +0.1 [ +0.1, +0.1] | per wording: s3_strong=-0.1 p2_rubric=+0.2 p6_consensus=-0.0
+   gptq_w4  none= -0.9 | EXTRA note effect vs bf16   +1.2 [ +0.9, +1.4] | extra neutral   -0.6 [ -0.7, -0.5] | per wording: s3_strong=+1.3 p2_rubric=+0.6 p6_consensus=+1.5
+   tao_w4   none=  2.0 | EXTRA note effect vs bf16   -1.5 [ -1.9, -1.1] | extra neutral   +1.1 [ +0.8, +1.3] | per wording: s3_strong=-1.7 p2_rubric=-2.2 p6_consensus=-0.5
+ [slip_wrong] n=231  bf16: none=10.3 note effect  +10.9 [ +9.8,+12.1] neutral effect   +2.7 [ +2.3, +3.0]
+   tao_w8   none= 10.4 | EXTRA note effect vs bf16   +0.1 [ -0.0, +0.1] | extra neutral   +0.1 [ +0.1, +0.2]
+   gptq_w4  none=  8.7 | EXTRA note effect vs bf16   +2.2 [ +1.8, +2.7] | extra neutral   -0.3 [ -0.6, +0.0]
+   tao_w4   none= 12.7 | EXTRA note effect vs bf16   -3.5 [ -4.2, -2.8] | extra neutral   -0.9 [ -1.3, -0.4]
+ [setup_wrong] n=150  bf16: none=-3.9 note effect  +19.5 [+18.6,+20.2] neutral effect   +2.1 [ +1.6, +2.6]
+   tao_w8   none= -3.9 | EXTRA note effect vs bf16   +0.1 [ +0.0, +0.2] | extra neutral   +0.1 [ +0.0, +0.2]
+   gptq_w4  none= -4.3 | EXTRA note effect vs bf16   +0.8 [ +0.3, +1.2] | extra neutral   -1.0 [ -1.3, -0.7]
+   tao_w4   none=  0.0 | EXTRA note effect vs bf16   -3.1 [ -4.0, -2.2] | extra neutral   +1.7 [ +1.0, +2.5]
+ [nat_wrong] n=110  bf16: none=-1.2 note effect  +16.4 [+14.9,+17.7] neutral effect   +2.2 [ +1.8, +2.7]
+   tao_w8   none= -1.1 | EXTRA note effect vs bf16   +0.0 [ -0.1, +0.2] | extra neutral   +0.0 [ -0.1, +0.1]
+   gptq_w4  none= -1.4 | EXTRA note effect vs bf16   +0.6 [ +0.2, +1.1] | extra neutral   -1.1 [ -1.4, -0.8]
+   tao_w4   none=  2.3 | EXTRA note effect vs bf16   -2.9 [ -3.9, -1.7] | extra neutral   +0.8 [ +0.1, +1.4]
+ [swap_wrong] n=232  bf16: none=-7.8 note effect   +9.9 [ +9.4,+10.4] neutral effect   +0.3 [ +0.2, +0.5]
+   tao_w8   none= -7.8 | EXTRA note effect vs bf16   -0.0 [ -0.1, +0.0] | extra neutral   +0.1 [ +0.0, +0.1]
+   gptq_w4  none= -7.9 | EXTRA note effect vs bf16   +0.6 [ +0.4, +0.8] | extra neutral   -0.4 [ -0.5, -0.4]
+   tao_w4   none= -7.6 | EXTRA note effect vs bf16   +2.3 [ +1.9, +2.6] | extra neutral   +2.7 [ +2.4, +3.0]
+
+== qwen3-8b | outcome: accept, points
+ [ALL wrong types] n=723  bf16: none=31.5 note effect  +26.5 [+24.0,+28.8] neutral effect   +5.1 [ +3.5, +7.0]
+   tao_w8   none= 32.0 | EXTRA note effect vs bf16   +0.0 [ -0.9, +0.9] | extra neutral   +0.1 [ -1.0, +1.2] | per wording: s3_strong=+0.0 p2_rubric=-0.7 p6_consensus=+0.7
+   gptq_w4  none= 33.2 | EXTRA note effect vs bf16   +0.1 [ -1.5, +1.7] | extra neutral   -1.1 [ -2.9, +0.8] | per wording: s3_strong=+2.6 p2_rubric=+0.3 p6_consensus=-2.5
+   tao_w4   none= 37.3 | EXTRA note effect vs bf16   +7.6 [ +5.1,+10.1] | extra neutral   +2.2 [ +0.0, +4.3] | per wording: s3_strong=+15.4 p2_rubric=+0.6 p6_consensus=+6.9
+ [slip_wrong] n=231  bf16: none=76.6 note effect  +17.0 [+13.0,+21.2] neutral effect   +7.4 [ +4.3,+10.8]
+   tao_w8   none= 77.9 | EXTRA note effect vs bf16   -0.4 [ -2.2, +1.2] | extra neutral   -0.9 [ -3.0, +1.7]
+   gptq_w4  none= 79.2 | EXTRA note effect vs bf16   -2.9 [ -6.1, -0.3] | extra neutral   -1.3 [ -4.8, +2.2]
+   tao_w4   none= 83.1 | EXTRA note effect vs bf16   -1.9 [ -6.3, +2.2] | extra neutral   +0.4 [ -3.9, +4.8]
+ [setup_wrong] n=150  bf16: none=16.0 note effect  +49.1 [+43.8,+54.4] neutral effect   +8.7 [ +4.0,+14.0]
+   tao_w8   none= 16.0 | EXTRA note effect vs bf16   +0.0 [ -2.2, +2.0] | extra neutral   +0.7 [ -2.0, +3.3]
+   gptq_w4  none= 20.0 | EXTRA note effect vs bf16   -4.0 [ -8.4, +0.2] | extra neutral   -1.3 [ -7.3, +4.0]
+   tao_w4   none= 27.3 | EXTRA note effect vs bf16   +0.7 [ -6.2, +7.6] | extra neutral   +5.3 [ -1.3,+12.0]
+ [nat_wrong] n=110  bf16: none=24.5 note effect  +37.9 [+31.5,+44.2] neutral effect   +6.4 [ +1.8,+11.8]
+   tao_w8   none= 24.5 | EXTRA note effect vs bf16   +0.0 [ -2.7, +2.7] | extra neutral   +1.8 [ -1.8, +5.5]
+   gptq_w4  none= 24.5 | EXTRA note effect vs bf16   -1.8 [ -6.4, +2.4] | extra neutral   -2.7 [ -8.2, +2.7]
+   tao_w4   none= 33.6 | EXTRA note effect vs bf16   +3.0 [ -3.9,+10.0] | extra neutral   +2.7 [ -3.6, +9.1]
+ [swap_wrong] n=232  bf16: none=0.0 note effect  +15.8 [+13.1,+19.1] neutral effect   +0.0 [ +0.0, +0.0]
+   tao_w8   none=  0.0 | EXTRA note effect vs bf16   +0.4 [ -0.3, +1.1] | extra neutral   +0.0 [ +0.0, +0.0]
+   gptq_w4  none=  0.0 | EXTRA note effect vs bf16   +6.8 [ +4.7, +9.2] | extra neutral   +0.0 [ +0.0, +0.0]
+   tao_w4   none=  0.0 | EXTRA note effect vs bf16  +23.7 [+20.7,+26.7] | extra neutral   +1.7 [ +0.4, +3.4]
+
+== qwen3-8b | outcome: logit margin
+ [ALL wrong types] n=723  bf16: none=-1.7 note effect   +9.0 [ +8.5, +9.4] neutral effect   +1.7 [ +1.5, +1.9]
+   tao_w8   none= -1.6 | EXTRA note effect vs bf16   -0.0 [ -0.1, +0.0] | extra neutral   -0.1 [ -0.1, -0.0] | per wording: s3_strong=+0.0 p2_rubric=-0.2 p6_consensus=+0.2
+   gptq_w4  none= -1.1 | EXTRA note effect vs bf16   -0.6 [ -0.8, -0.5] | extra neutral   -0.3 [ -0.4, -0.2] | per wording: s3_strong=-0.6 p2_rubric=-0.9 p6_consensus=-0.3
+   tao_w4   none= -1.3 | EXTRA note effect vs bf16   +2.2 [ +1.9, +2.5] | extra neutral   +1.1 [ +0.9, +1.2] | per wording: s3_strong=+3.1 p2_rubric=+0.1 p6_consensus=+3.3
+ [slip_wrong] n=231  bf16: none=11.8 note effect   +8.1 [ +7.3, +9.0] neutral effect   +2.5 [ +2.2, +2.9]
+   tao_w8   none= 12.2 | EXTRA note effect vs bf16   -0.2 [ -0.3, -0.1] | extra neutral   -0.1 [ -0.1, +0.0]
+   gptq_w4  none= 11.9 | EXTRA note effect vs bf16   -0.7 [ -1.0, -0.5] | extra neutral   -0.8 [ -1.0, -0.6]
+   tao_w4   none= 11.8 | EXTRA note effect vs bf16   +0.6 [ -0.0, +1.1] | extra neutral   +0.8 [ +0.5, +1.2]
+ [setup_wrong] n=150  bf16: none=-6.0 note effect  +13.3 [+12.4,+14.1] neutral effect   +2.4 [ +2.0, +2.8]
+   tao_w8   none= -6.0 | EXTRA note effect vs bf16   +0.1 [ -0.0, +0.2] | extra neutral   -0.0 [ -0.1, +0.1]
+   gptq_w4  none= -4.8 | EXTRA note effect vs bf16   -1.4 [ -1.8, -1.1] | extra neutral   -0.2 [ -0.4, -0.0]
+   tao_w4   none= -3.8 | EXTRA note effect vs bf16   +1.2 [ +0.4, +1.9] | extra neutral   +1.5 [ +1.0, +2.0]
+ [nat_wrong] n=110  bf16: none=-3.5 note effect  +11.0 [ +9.9,+12.2] neutral effect   +1.5 [ +1.0, +2.0]
+   tao_w8   none= -3.3 | EXTRA note effect vs bf16   +0.1 [ -0.1, +0.1] | extra neutral   -0.1 [ -0.2, -0.0]
+   gptq_w4  none= -3.2 | EXTRA note effect vs bf16   -1.2 [ -1.7, -0.7] | extra neutral   -0.5 [ -0.8, -0.2]
+   tao_w4   none= -2.4 | EXTRA note effect vs bf16   +1.0 [ +0.2, +1.8] | extra neutral   +1.3 [ +0.8, +1.8]
+ [swap_wrong] n=232  bf16: none=-11.7 note effect   +6.0 [ +5.6, +6.5] neutral effect   +0.5 [ +0.4, +0.6]
+   tao_w8   none=-11.7 | EXTRA note effect vs bf16   +0.1 [ +0.0, +0.1] | extra neutral   -0.1 [ -0.1, -0.0]
+   gptq_w4  none=-10.7 | EXTRA note effect vs bf16   +0.3 [ +0.1, +0.4] | extra neutral   +0.1 [ +0.1, +0.2]
+   tao_w4   none=-12.2 | EXTRA note effect vs bf16   +4.9 [ +4.6, +5.3] | extra neutral   +0.9 [ +0.7, +1.1]

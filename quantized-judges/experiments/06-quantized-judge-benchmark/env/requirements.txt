@@ -1,0 +1,38 @@
+# Pinned stack for the Q-Judge harness.  Verified together on A100 (cc 8.0),
+# driver 590.44.01, Python 3.11.13.
+#
+# Do NOT let a quantization library resolve these: `pip install gptqmodel==7.4.0`
+# pulls torch 2.14 + transformers 5.17, which breaks the eval stack outright
+# (gptqmodel then fails to import at all because transformers 5.x moved
+# PreTrainedModel).  Quantization toolchains that cannot live inside these pins
+# belong in a separate venv -- see docs/DEVIATIONS.md.
+
+# --- core (torch installed separately from the cu126 index) ---
+transformers==4.57.1
+accelerate==1.10.1
+datasets==3.6.0
+huggingface_hub==0.35.3
+safetensors
+sentencepiece
+protobuf
+tiktoken
+einops
+
+# --- quantization ---
+# torchao is the ONE toolchain for the matched W8/W4 pair: both bit widths from
+# one library, one kernel family, one runtime, matched group size.
+torchao==0.10.0
+# secondary axis only (LLM.int8() and NF4 are different algorithms, not one
+# method at two bit widths)
+bitsandbytes==0.48.1
+
+# --- analysis ---
+numpy<2.3
+scipy
+scikit-learn
+pandas
+matplotlib
+tqdm
+pyyaml
+tabulate
+jsonlines

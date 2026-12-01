@@ -1,0 +1,33 @@
+{
+  "stage": "simquant:qwen3-8b:gptaq_w4",
+  "seed": 1234,
+  "started": "2026-11-29T23:51:56",
+  "git_rev": "nogit",
+  "host": "g28.hpc.coe",
+  "python": "3.11.13",
+  "slurm_job": "176468",
+  "gpu": "NVIDIA H100 NVL cc9.0 95321MiB",
+  "extra": {
+    "torch": "2.6.0+cu126"
+  },
+  "toolchain": "qjudge.core.simquant (fake-quant, BF16 runtime)",
+  "method": "gptaq",
+  "bits": 4,
+  "scheme": "gptaq asymmetric min-max",
+  "group_size": 128,
+  "damp": 0.01,
+  "gptaq_alpha": 0.25,
+  "act_order": false,
+  "excluded_modules": [
+    "embed_tokens",
+    "lm_head"
+  ],
+  "calibration": {
+    "n": 128,
+    "sha256": "bf8e0d661f3ad3c25d4d834d0b69763df81107c535191fd32992ecd608b8a027",
+    "max_len": 1024,
+    "source": "development partition, judge chat-template format"
+  },
+  "quantize_seconds": 591.6,
+  "gptq_loss_total": 4888.594
+}

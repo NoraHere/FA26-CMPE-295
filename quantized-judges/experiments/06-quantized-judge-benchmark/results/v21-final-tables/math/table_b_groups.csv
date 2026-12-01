@@ -1,0 +1,649 @@
+model,condition,by,group,n,n_wrong,n_correct,accuracy,false_accept,false_reject,auroc
+qwen3-4b,bf16,answer_type,matched_correct,3590,0,3590,0.82869,nan,0.17131,nan
+qwen3-4b,bf16,answer_type,nat_correct,9611,0,9611,0.90573,nan,0.09427,nan
+qwen3-4b,bf16,answer_type,nat_wrong,6940,6940,0,0.80274,0.19726,nan,nan
+qwen3-4b,bf16,answer_type,no_solution,4472,4472,0,0.35890,0.64110,nan,nan
+qwen3-4b,bf16,answer_type,odd_correct,3821,0,3821,0.70217,nan,0.29783,nan
+qwen3-4b,bf16,answer_type,ref_correct,422,0,422,0.80569,nan,0.19431,nan
+qwen3-4b,bf16,answer_type,setup_wrong,2271,2271,0,0.81022,0.18978,nan,nan
+qwen3-4b,bf16,answer_type,slip_wrong,2163,2163,0,0.23440,0.76560,nan,nan
+qwen3-4b,bf16,answer_type,swap_wrong,916,916,0,0.99563,0.00437,nan,nan
+qwen3-4b,bf16,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.85766,0.15992,0.11729,0.92941
+qwen3-4b,bf16,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.87534,0.23363,0.08105,0.93198
+qwen3-4b,bf16,generator,claude-haiku (writer agent),5555,1087,4468,0.67975,0.73413,0.21956,0.55352
+qwen3-4b,bf16,generator,claude-sonnet (writer agent),2107,2107,0,0.48458,0.51542,nan,nan
+qwen3-4b,bf16,generator,fixed string,4472,4472,0,0.35890,0.64110,nan,nan
+qwen3-4b,bf16,generator,gpt-6-luna (codex writer),673,178,495,0.75334,0.14607,0.28283,0.88030
+qwen3-4b,bf16,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.76952,0.16667,0.25817,0.87014
+qwen3-4b,bf16,generator,template,844,422,422,0.89810,0.00948,0.19431,0.98508
+qwen3-4b,bf16,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.84026,nan,0.15974,nan
+qwen3-4b,bf16,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.81818,nan,0.18182,nan
+qwen3-4b,bf16,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.88271,nan,0.11729,nan
+qwen3-4b,bf16,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.91895,nan,0.08105,nan
+qwen3-4b,bf16,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.83563,0.16437,nan,nan
+qwen3-4b,bf16,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.72614,0.27386,nan,nan
+qwen3-4b,bf16,answer_type x generator,no_solution | fixed string,4472,4472,0,0.35890,0.64110,nan,nan
+qwen3-4b,bf16,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.74339,nan,0.25661,nan
+qwen3-4b,bf16,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.71717,nan,0.28283,nan
+qwen3-4b,bf16,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.48854,nan,0.51146,nan
+qwen3-4b,bf16,answer_type x generator,ref_correct | template,422,0,422,0.80569,nan,0.19431,nan
+qwen3-4b,bf16,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.77886,0.22114,nan,nan
+qwen3-4b,bf16,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.85393,0.14607,nan,nan
+qwen3-4b,bf16,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.83333,0.16667,nan,nan
+qwen3-4b,bf16,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.26587,0.73413,nan,nan
+qwen3-4b,bf16,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.20260,0.79740,nan,nan
+qwen3-4b,bf16,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-4b,bf16,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-4b,bf16,answer_type x generator,swap_wrong | template,422,422,0,0.99052,0.00948,nan,nan
+qwen3-4b,tao_w8,answer_type,matched_correct,3590,0,3590,0.83259,nan,0.16741,nan
+qwen3-4b,tao_w8,answer_type,nat_correct,9611,0,9611,0.90594,nan,0.09406,nan
+qwen3-4b,tao_w8,answer_type,nat_wrong,6940,6940,0,0.80115,0.19885,nan,nan
+qwen3-4b,tao_w8,answer_type,no_solution,4472,4472,0,0.36248,0.63752,nan,nan
+qwen3-4b,tao_w8,answer_type,odd_correct,3821,0,3821,0.70479,nan,0.29521,nan
+qwen3-4b,tao_w8,answer_type,ref_correct,422,0,422,0.80569,nan,0.19431,nan
+qwen3-4b,tao_w8,answer_type,setup_wrong,2271,2271,0,0.80845,0.19155,nan,nan
+qwen3-4b,tao_w8,answer_type,slip_wrong,2163,2163,0,0.23162,0.76838,nan,nan
+qwen3-4b,tao_w8,answer_type,swap_wrong,916,916,0,0.99454,0.00546,nan,nan
+qwen3-4b,tao_w8,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.85684,0.16012,0.11901,0.92866
+qwen3-4b,tao_w8,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.87510,0.23773,0.07974,0.93179
+qwen3-4b,tao_w8,generator,claude-haiku (writer agent),5555,1087,4468,0.68155,0.73597,0.21688,0.55387
+qwen3-4b,tao_w8,generator,claude-sonnet (writer agent),2107,2107,0,0.48268,0.51732,nan,nan
+qwen3-4b,tao_w8,generator,fixed string,4472,4472,0,0.36248,0.63752,nan,nan
+qwen3-4b,tao_w8,generator,gpt-6-luna (codex writer),673,178,495,0.75929,0.14607,0.27475,0.87911
+qwen3-4b,tao_w8,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.77066,0.17043,0.25490,0.86816
+qwen3-4b,tao_w8,generator,template,844,422,422,0.89692,0.01185,0.19431,0.98473
+qwen3-4b,tao_w8,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.84377,nan,0.15623,nan
+qwen3-4b,tao_w8,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.82243,nan,0.17757,nan
+qwen3-4b,tao_w8,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.88099,nan,0.11901,nan
+qwen3-4b,tao_w8,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.92026,nan,0.07974,nan
+qwen3-4b,tao_w8,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.83543,0.16457,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.72134,0.27866,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,no_solution | fixed string,4472,4472,0,0.36248,0.63752,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.74556,nan,0.25444,nan
+qwen3-4b,tao_w8,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.72525,nan,0.27475,nan
+qwen3-4b,tao_w8,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.48854,nan,0.51146,nan
+qwen3-4b,tao_w8,answer_type x generator,ref_correct | template,422,0,422,0.80569,nan,0.19431,nan
+qwen3-4b,tao_w8,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.77886,0.22114,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.85393,0.14607,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.82957,0.17043,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.26403,0.73597,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.19888,0.80112,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-4b,tao_w8,answer_type x generator,swap_wrong | template,422,422,0,0.98815,0.01185,nan,nan
+qwen3-4b,tao_w4,answer_type,matched_correct,3590,0,3590,0.91253,nan,0.08747,nan
+qwen3-4b,tao_w4,answer_type,nat_correct,9611,0,9611,0.94694,nan,0.05306,nan
+qwen3-4b,tao_w4,answer_type,nat_wrong,6940,6940,0,0.66844,0.33156,nan,nan
+qwen3-4b,tao_w4,answer_type,no_solution,4472,4472,0,0.64132,0.35868,nan,nan
+qwen3-4b,tao_w4,answer_type,odd_correct,3821,0,3821,0.80345,nan,0.19655,nan
+qwen3-4b,tao_w4,answer_type,ref_correct,422,0,422,0.87915,nan,0.12085,nan
+qwen3-4b,tao_w4,answer_type,setup_wrong,2271,2271,0,0.60678,0.39322,nan,nan
+qwen3-4b,tao_w4,answer_type,slip_wrong,2163,2163,0,0.12483,0.87517,nan,nan
+qwen3-4b,tao_w4,answer_type,swap_wrong,916,916,0,0.99127,0.00873,nan,nan
+qwen3-4b,tao_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.81246,0.27275,0.06621,0.92400
+qwen3-4b,tao_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.85721,0.38584,0.04552,0.91344
+qwen3-4b,tao_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.72439,0.85649,0.13429,0.54298
+qwen3-4b,tao_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.32748,0.67252,nan,nan
+qwen3-4b,tao_w4,generator,fixed string,4472,4472,0,0.64132,0.35868,nan,nan
+qwen3-4b,tao_w4,generator,gpt-6-luna (codex writer),673,178,495,0.78306,0.33146,0.17576,0.83350
+qwen3-4b,tao_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.78433,0.35687,0.15441,0.83610
+qwen3-4b,tao_w4,generator,template,844,422,422,0.93365,0.01185,0.12085,0.98278
+qwen3-4b,tao_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.91925,nan,0.08075,nan
+qwen3-4b,tao_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.90643,nan,0.09357,nan
+qwen3-4b,tao_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.93379,nan,0.06621,nan
+qwen3-4b,tao_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.95448,nan,0.04552,nan
+qwen3-4b,tao_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.71967,0.28033,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.54916,0.45084,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.64132,0.35868,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.83255,nan,0.16745,nan
+qwen3-4b,tao_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.82424,nan,0.17576,nan
+qwen3-4b,tao_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.64374,nan,0.35626,nan
+qwen3-4b,tao_w4,answer_type x generator,ref_correct | template,422,0,422,0.87915,nan,0.12085,nan
+qwen3-4b,tao_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.55868,0.44132,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.66854,0.33146,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.64313,0.35687,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.14351,0.85649,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.10595,0.89405,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.99164,0.00836,nan,nan
+qwen3-4b,tao_w4,answer_type x generator,swap_wrong | template,422,422,0,0.98815,0.01185,nan,nan
+qwen3-4b,gptq_w4,answer_type,matched_correct,3590,0,3590,0.78524,nan,0.21476,nan
+qwen3-4b,gptq_w4,answer_type,nat_correct,9611,0,9611,0.89626,nan,0.10374,nan
+qwen3-4b,gptq_w4,answer_type,nat_wrong,6940,6940,0,0.81196,0.18804,nan,nan
+qwen3-4b,gptq_w4,answer_type,no_solution,4472,4472,0,0.46243,0.53757,nan,nan
+qwen3-4b,gptq_w4,answer_type,odd_correct,3821,0,3821,0.65977,nan,0.34023,nan
+qwen3-4b,gptq_w4,answer_type,ref_correct,422,0,422,0.78436,nan,0.21564,nan
+qwen3-4b,gptq_w4,answer_type,setup_wrong,2271,2271,0,0.84104,0.15896,nan,nan
+qwen3-4b,gptq_w4,answer_type,slip_wrong,2163,2163,0,0.28618,0.71382,nan,nan
+qwen3-4b,gptq_w4,answer_type,swap_wrong,916,916,0,0.99672,0.00328,nan,nan
+qwen3-4b,gptq_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.85978,0.15010,0.12614,0.92944
+qwen3-4b,gptq_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.87007,0.22750,0.09088,0.93033
+qwen3-4b,gptq_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.65851,0.67985,0.25918,0.55398
+qwen3-4b,gptq_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.52539,0.47461,nan,nan
+qwen3-4b,gptq_w4,generator,fixed string,4472,4472,0,0.46243,0.53757,nan,nan
+qwen3-4b,gptq_w4,generator,gpt-6-luna (codex writer),673,178,495,0.72214,0.11236,0.33737,0.87280
+qwen3-4b,gptq_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.74587,0.13748,0.30474,0.86598
+qwen3-4b,gptq_w4,generator,template,844,422,422,0.88863,0.00711,0.21564,0.98790
+qwen3-4b,gptq_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.79930,nan,0.20070,nan
+qwen3-4b,gptq_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.77246,nan,0.22754,nan
+qwen3-4b,gptq_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.87386,nan,0.12614,nan
+qwen3-4b,gptq_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.90912,nan,0.09088,nan
+qwen3-4b,gptq_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.84573,0.15427,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.73333,0.26667,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.46243,0.53757,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.70460,nan,0.29540,nan
+qwen3-4b,gptq_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.66263,nan,0.33737,nan
+qwen3-4b,gptq_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.43915,nan,0.56085,nan
+qwen3-4b,gptq_w4,answer_type x generator,ref_correct | template,422,0,422,0.78436,nan,0.21564,nan
+qwen3-4b,gptq_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.81086,0.18914,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.88764,0.11236,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.86252,0.13748,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.32015,0.67985,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.25186,0.74814,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-4b,gptq_w4,answer_type x generator,swap_wrong | template,422,422,0,0.99289,0.00711,nan,nan
+qwen3-4b,gptaq_w4,answer_type,matched_correct,3590,0,3590,0.82646,nan,0.17354,nan
+qwen3-4b,gptaq_w4,answer_type,nat_correct,9611,0,9611,0.90917,nan,0.09083,nan
+qwen3-4b,gptaq_w4,answer_type,nat_wrong,6940,6940,0,0.78602,0.21398,nan,nan
+qwen3-4b,gptaq_w4,answer_type,no_solution,4472,4472,0,0.49374,0.50626,nan,nan
+qwen3-4b,gptaq_w4,answer_type,odd_correct,3821,0,3821,0.70086,nan,0.29914,nan
+qwen3-4b,gptaq_w4,answer_type,ref_correct,422,0,422,0.80332,nan,0.19668,nan
+qwen3-4b,gptaq_w4,answer_type,setup_wrong,2271,2271,0,0.79480,0.20520,nan,nan
+qwen3-4b,gptaq_w4,answer_type,slip_wrong,2163,2163,0,0.23116,0.76884,nan,nan
+qwen3-4b,gptaq_w4,answer_type,swap_wrong,916,916,0,0.99672,0.00328,nan,nan
+qwen3-4b,gptaq_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.85331,0.17134,0.11159,0.92807
+qwen3-4b,gptaq_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.86996,0.25777,0.07893,0.92694
+qwen3-4b,gptaq_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.67741,0.74333,0.22023,0.55464
+qwen3-4b,gptaq_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.48078,0.51922,nan,nan
+qwen3-4b,gptaq_w4,generator,fixed string,4472,4472,0,0.49374,0.50626,nan,nan
+qwen3-4b,gptaq_w4,generator,gpt-6-luna (codex writer),673,178,495,0.73997,0.15169,0.29899,0.87286
+qwen3-4b,gptaq_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.76239,0.18832,0.25899,0.86370
+qwen3-4b,gptaq_w4,generator,template,844,422,422,0.89810,0.00711,0.19668,0.98699
+qwen3-4b,gptaq_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.83967,nan,0.16033,nan
+qwen3-4b,gptaq_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.81446,nan,0.18554,nan
+qwen3-4b,gptaq_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.88841,nan,0.11159,nan
+qwen3-4b,gptaq_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.92107,nan,0.07893,nan
+qwen3-4b,gptaq_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.82389,0.17611,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.69784,0.30216,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.49374,0.50626,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.74266,nan,0.25734,nan
+qwen3-4b,gptaq_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.70101,nan,0.29899,nan
+qwen3-4b,gptaq_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.49735,nan,0.50265,nan
+qwen3-4b,gptaq_w4,answer_type x generator,ref_correct | template,422,0,422,0.80332,nan,0.19668,nan
+qwen3-4b,gptaq_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.76819,0.23181,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.84831,0.15169,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.81168,0.18832,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.25667,0.74333,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.20539,0.79461,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-4b,gptaq_w4,answer_type x generator,swap_wrong | template,422,422,0,0.99289,0.00711,nan,nan
+qwen3-4b,rtn_w4,answer_type,matched_correct,3590,0,3590,0.47465,nan,0.52535,nan
+qwen3-4b,rtn_w4,answer_type,nat_correct,9611,0,9611,0.73551,nan,0.26449,nan
+qwen3-4b,rtn_w4,answer_type,nat_wrong,6940,6940,0,0.91527,0.08473,nan,nan
+qwen3-4b,rtn_w4,answer_type,no_solution,4472,4472,0,0.82290,0.17710,nan,nan
+qwen3-4b,rtn_w4,answer_type,odd_correct,3821,0,3821,0.38027,nan,0.61973,nan
+qwen3-4b,rtn_w4,answer_type,ref_correct,422,0,422,0.46209,nan,0.53791,nan
+qwen3-4b,rtn_w4,answer_type,setup_wrong,2271,2271,0,0.96257,0.03743,nan,nan
+qwen3-4b,rtn_w4,answer_type,slip_wrong,2163,2163,0,0.61396,0.38604,nan,nan
+qwen3-4b,rtn_w4,answer_type,swap_wrong,916,916,0,0.99891,0.00109,nan,nan
+qwen3-4b,rtn_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.84660,0.07114,0.27055,0.90711
+qwen3-4b,rtn_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.78622,0.09574,0.26101,0.90305
+qwen3-4b,rtn_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.48839,0.36155,0.54812,0.56199
+qwen3-4b,rtn_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.76887,0.23113,nan,nan
+qwen3-4b,rtn_w4,generator,fixed string,4472,4472,0,0.82290,0.17710,nan,nan
+qwen3-4b,rtn_w4,generator,gpt-6-luna (codex writer),673,178,495,0.51114,0.02809,0.65455,0.81038
+qwen3-4b,rtn_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.56809,0.03296,0.60498,0.82052
+qwen3-4b,rtn_w4,generator,template,844,422,422,0.73104,0.00000,0.53791,0.92205
+qwen3-4b,rtn_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.49269,nan,0.50731,nan
+qwen3-4b,rtn_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.45827,nan,0.54173,nan
+qwen3-4b,rtn_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.72945,nan,0.27055,nan
+qwen3-4b,rtn_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.73899,nan,0.26101,nan
+qwen3-4b,rtn_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.92688,0.07312,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.88825,0.11175,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.82290,0.17710,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.42660,nan,0.57340,nan
+qwen3-4b,rtn_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.34545,nan,0.65455,nan
+qwen3-4b,rtn_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.18519,nan,0.81481,nan
+qwen3-4b,rtn_w4,answer_type x generator,ref_correct | template,422,0,422,0.46209,nan,0.53791,nan
+qwen3-4b,rtn_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.95635,0.04365,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.97191,0.02809,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.96704,0.03296,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.63845,0.36155,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.58922,0.41078,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.99721,0.00279,nan,nan
+qwen3-4b,rtn_w4,answer_type x generator,swap_wrong | template,422,422,0,1.00000,0.00000,nan,nan
+qwen3-8b,bf16,answer_type,matched_correct,3590,0,3590,0.86908,nan,0.13092,nan
+qwen3-8b,bf16,answer_type,nat_correct,9611,0,9611,0.91916,nan,0.08084,nan
+qwen3-8b,bf16,answer_type,nat_wrong,6940,6940,0,0.83718,0.16282,nan,nan
+qwen3-8b,bf16,answer_type,no_solution,4472,4472,0,0.96825,0.03175,nan,nan
+qwen3-8b,bf16,answer_type,odd_correct,3821,0,3821,0.74221,nan,0.25779,nan
+qwen3-8b,bf16,answer_type,ref_correct,422,0,422,0.84123,nan,0.15877,nan
+qwen3-8b,bf16,answer_type,setup_wrong,2271,2271,0,0.83091,0.16909,nan,nan
+qwen3-8b,bf16,answer_type,slip_wrong,2163,2163,0,0.18077,0.81923,nan,nan
+qwen3-8b,bf16,answer_type,swap_wrong,916,916,0,1.00000,0.00000,nan,nan
+qwen3-8b,bf16,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.87368,0.12966,0.12158,0.94230
+qwen3-8b,bf16,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.90247,0.19763,0.05748,0.94902
+qwen3-8b,bf16,generator,claude-haiku (writer agent),5555,1087,4468,0.70279,0.78565,0.17838,0.54714
+qwen3-8b,bf16,generator,claude-sonnet (writer agent),2107,2107,0,0.47556,0.52444,nan,nan
+qwen3-8b,bf16,generator,fixed string,4472,4472,0,0.96825,0.03175,nan,nan
+qwen3-8b,bf16,generator,gpt-6-luna (codex writer),673,178,495,0.79643,0.11798,0.23434,0.91052
+qwen3-8b,bf16,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.79544,0.16573,0.22141,0.89740
+qwen3-8b,bf16,generator,template,844,422,422,0.92062,0.00000,0.15877,0.99404
+qwen3-8b,bf16,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.88531,nan,0.11469,nan
+qwen3-8b,bf16,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.85433,nan,0.14567,nan
+qwen3-8b,bf16,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.87842,nan,0.12158,nan
+qwen3-8b,bf16,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.94252,nan,0.05748,nan
+qwen3-8b,bf16,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.86674,0.13326,nan,nan
+qwen3-8b,bf16,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.76835,0.23165,nan,nan
+qwen3-8b,bf16,answer_type x generator,no_solution | fixed string,4472,4472,0,0.96825,0.03175,nan,nan
+qwen3-8b,bf16,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.78217,nan,0.21783,nan
+qwen3-8b,bf16,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.76566,nan,0.23434,nan
+qwen3-8b,bf16,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.52734,nan,0.47266,nan
+qwen3-8b,bf16,answer_type x generator,ref_correct | template,422,0,422,0.84123,nan,0.15877,nan
+qwen3-8b,bf16,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.81862,0.18138,nan,nan
+qwen3-8b,bf16,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.88202,0.11798,nan,nan
+qwen3-8b,bf16,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.83427,0.16573,nan,nan
+qwen3-8b,bf16,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.21435,0.78565,nan,nan
+qwen3-8b,bf16,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.14684,0.85316,nan,nan
+qwen3-8b,bf16,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-8b,bf16,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-8b,bf16,answer_type x generator,swap_wrong | template,422,422,0,1.00000,0.00000,nan,nan
+qwen3-8b,tao_w8,answer_type,matched_correct,3590,0,3590,0.87604,nan,0.12396,nan
+qwen3-8b,tao_w8,answer_type,nat_correct,9611,0,9611,0.92217,nan,0.07783,nan
+qwen3-8b,tao_w8,answer_type,nat_wrong,6940,6940,0,0.82954,0.17046,nan,nan
+qwen3-8b,tao_w8,answer_type,no_solution,4472,4472,0,0.96713,0.03287,nan,nan
+qwen3-8b,tao_w8,answer_type,odd_correct,3821,0,3821,0.75059,nan,0.24941,nan
+qwen3-8b,tao_w8,answer_type,ref_correct,422,0,422,0.86019,nan,0.13981,nan
+qwen3-8b,tao_w8,answer_type,setup_wrong,2271,2271,0,0.82519,0.17481,nan,nan
+qwen3-8b,tao_w8,answer_type,slip_wrong,2163,2163,0,0.17060,0.82940,nan,nan
+qwen3-8b,tao_w8,answer_type,swap_wrong,916,916,0,1.00000,0.00000,nan,nan
+qwen3-8b,tao_w8,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.87038,0.13747,0.11844,0.94232
+qwen3-8b,tao_w8,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.90294,0.20336,0.05453,0.94935
+qwen3-8b,tao_w8,generator,claude-haiku (writer agent),5555,1087,4468,0.70531,0.79945,0.17189,0.54558
+qwen3-8b,tao_w8,generator,claude-sonnet (writer agent),2107,2107,0,0.46891,0.53109,nan,nan
+qwen3-8b,tao_w8,generator,fixed string,4472,4472,0,0.96713,0.03287,nan,nan
+qwen3-8b,tao_w8,generator,gpt-6-luna (codex writer),673,178,495,0.79792,0.14045,0.22424,0.91054
+qwen3-8b,tao_w8,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.80142,0.16761,0.21201,0.89764
+qwen3-8b,tao_w8,generator,template,844,422,422,0.93009,0.00000,0.13981,0.99398
+qwen3-8b,tao_w8,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.88999,nan,0.11001,nan
+qwen3-8b,tao_w8,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.86337,nan,0.13663,nan
+qwen3-8b,tao_w8,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.88156,nan,0.11844,nan
+qwen3-8b,tao_w8,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.94547,nan,0.05453,nan
+qwen3-8b,tao_w8,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.85870,0.14130,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.76163,0.23837,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,no_solution | fixed string,4472,4472,0,0.96713,0.03287,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.78978,nan,0.21022,nan
+qwen3-8b,tao_w8,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.77576,nan,0.22424,nan
+qwen3-8b,tao_w8,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.53792,nan,0.46208,nan
+qwen3-8b,tao_w8,answer_type x generator,ref_correct | template,422,0,422,0.86019,nan,0.13981,nan
+qwen3-8b,tao_w8,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.81183,0.18817,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.85955,0.14045,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.83239,0.16761,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.20055,0.79945,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.14033,0.85967,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-8b,tao_w8,answer_type x generator,swap_wrong | template,422,422,0,1.00000,0.00000,nan,nan
+qwen3-8b,tao_w4,answer_type,matched_correct,3590,0,3590,0.89109,nan,0.10891,nan
+qwen3-8b,tao_w4,answer_type,nat_correct,9611,0,9611,0.93768,nan,0.06232,nan
+qwen3-8b,tao_w4,answer_type,nat_wrong,6940,6940,0,0.74352,0.25648,nan,nan
+qwen3-8b,tao_w4,answer_type,no_solution,4472,4472,0,0.78131,0.21869,nan,nan
+qwen3-8b,tao_w4,answer_type,odd_correct,3821,0,3821,0.76184,nan,0.23816,nan
+qwen3-8b,tao_w4,answer_type,ref_correct,422,0,422,0.88863,nan,0.11137,nan
+qwen3-8b,tao_w4,answer_type,setup_wrong,2271,2271,0,0.72391,0.27609,nan,nan
+qwen3-8b,tao_w4,answer_type,slip_wrong,2163,2163,0,0.14008,0.85992,nan,nan
+qwen3-8b,tao_w4,answer_type,swap_wrong,916,916,0,0.99891,0.00109,nan,nan
+qwen3-8b,tao_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.84083,0.20701,0.09104,0.93347
+qwen3-8b,tao_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.87990,0.30565,0.04585,0.93502
+qwen3-8b,tao_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.70909,0.83073,0.15958,0.52469
+qwen3-8b,tao_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.38965,0.61035,nan,nan
+qwen3-8b,tao_w4,generator,fixed string,4472,4472,0,0.78131,0.21869,nan,nan
+qwen3-8b,tao_w4,generator,gpt-6-luna (codex writer),673,178,495,0.77563,0.19663,0.23434,0.87831
+qwen3-8b,tao_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.79060,0.24765,0.19281,0.86460
+qwen3-8b,tao_w4,generator,template,844,422,422,0.94313,0.00237,0.11137,0.99347
+qwen3-8b,tao_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.90404,nan,0.09596,nan
+qwen3-8b,tao_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.87932,nan,0.12068,nan
+qwen3-8b,tao_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.90896,nan,0.09104,nan
+qwen3-8b,tao_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.95415,nan,0.04585,nan
+qwen3-8b,tao_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.78723,0.21277,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.64173,0.35827,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.78131,0.21869,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.80101,nan,0.19899,nan
+qwen3-8b,tao_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.76566,nan,0.23434,nan
+qwen3-8b,tao_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.56790,nan,0.43210,nan
+qwen3-8b,tao_w4,answer_type x generator,ref_correct | template,422,0,422,0.88863,nan,0.11137,nan
+qwen3-8b,tao_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.68089,0.31911,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.80337,0.19663,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.75235,0.24765,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.16927,0.83073,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.11059,0.88941,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-8b,tao_w4,answer_type x generator,swap_wrong | template,422,422,0,0.99763,0.00237,nan,nan
+qwen3-8b,gptq_w4,answer_type,matched_correct,3590,0,3590,0.87437,nan,0.12563,nan
+qwen3-8b,gptq_w4,answer_type,nat_correct,9611,0,9611,0.92529,nan,0.07471,nan
+qwen3-8b,gptq_w4,answer_type,nat_wrong,6940,6940,0,0.82651,0.17349,nan,nan
+qwen3-8b,gptq_w4,answer_type,no_solution,4472,4472,0,0.94164,0.05836,nan,nan
+qwen3-8b,gptq_w4,answer_type,odd_correct,3821,0,3821,0.75399,nan,0.24601,nan
+qwen3-8b,gptq_w4,answer_type,ref_correct,422,0,422,0.84834,nan,0.15166,nan
+qwen3-8b,gptq_w4,answer_type,setup_wrong,2271,2271,0,0.80757,0.19243,nan,nan
+qwen3-8b,gptq_w4,answer_type,slip_wrong,2163,2163,0,0.17568,0.82432,nan,nan
+qwen3-8b,gptq_w4,answer_type,swap_wrong,916,916,0,1.00000,0.00000,nan,nan
+qwen3-8b,gptq_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.87262,0.13607,0.11501,0.94098
+qwen3-8b,gptq_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.90177,0.21481,0.05158,0.94978
+qwen3-8b,gptq_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.70351,0.80037,0.17390,0.54104
+qwen3-8b,gptq_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.46417,0.53583,nan,nan
+qwen3-8b,gptq_w4,generator,fixed string,4472,4472,0,0.94164,0.05836,nan,nan
+qwen3-8b,gptq_w4,generator,gpt-6-luna (codex writer),673,178,495,0.78900,0.16292,0.22828,0.90633
+qwen3-8b,gptq_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.80256,0.18079,0.20466,0.89615
+qwen3-8b,gptq_w4,generator,template,844,422,422,0.92417,0.00000,0.15166,0.99259
+qwen3-8b,gptq_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.88531,nan,0.11469,nan
+qwen3-8b,gptq_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.86443,nan,0.13557,nan
+qwen3-8b,gptq_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.88499,nan,0.11501,nan
+qwen3-8b,gptq_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.94842,nan,0.05158,nan
+qwen3-8b,gptq_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.86014,0.13986,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.74820,0.25180,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.94164,0.05836,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.78942,nan,0.21058,nan
+qwen3-8b,gptq_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.77172,nan,0.22828,nan
+qwen3-8b,gptq_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.56614,nan,0.43386,nan
+qwen3-8b,gptq_w4,answer_type x generator,ref_correct | template,422,0,422,0.84834,nan,0.15166,nan
+qwen3-8b,gptq_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.79049,0.20951,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.83708,0.16292,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.81921,0.18079,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.19963,0.80037,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.15149,0.84851,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-8b,gptq_w4,answer_type x generator,swap_wrong | template,422,422,0,1.00000,0.00000,nan,nan
+qwen3-8b,gptaq_w4,answer_type,matched_correct,3590,0,3590,0.87242,nan,0.12758,nan
+qwen3-8b,gptaq_w4,answer_type,nat_correct,9611,0,9611,0.92925,nan,0.07075,nan
+qwen3-8b,gptaq_w4,answer_type,nat_wrong,6940,6940,0,0.82176,0.17824,nan,nan
+qwen3-8b,gptaq_w4,answer_type,no_solution,4472,4472,0,0.96467,0.03533,nan,nan
+qwen3-8b,gptaq_w4,answer_type,odd_correct,3821,0,3821,0.74248,nan,0.25752,nan
+qwen3-8b,gptaq_w4,answer_type,ref_correct,422,0,422,0.87441,nan,0.12559,nan
+qwen3-8b,gptaq_w4,answer_type,setup_wrong,2271,2271,0,0.81154,0.18846,nan,nan
+qwen3-8b,gptaq_w4,answer_type,slip_wrong,2163,2163,0,0.18123,0.81877,nan,nan
+qwen3-8b,gptaq_w4,answer_type,swap_wrong,916,916,0,1.00000,0.00000,nan,nan
+qwen3-8b,gptaq_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.87167,0.14309,0.10731,0.93928
+qwen3-8b,gptaq_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.90329,0.21399,0.04978,0.94723
+qwen3-8b,gptaq_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.70297,0.78841,0.17748,0.54283
+qwen3-8b,gptaq_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.46227,0.53773,nan,nan
+qwen3-8b,gptaq_w4,generator,fixed string,4472,4472,0,0.96467,0.03533,nan,nan
+qwen3-8b,gptaq_w4,generator,gpt-6-luna (codex writer),673,178,495,0.78306,0.14045,0.24444,0.90041
+qwen3-8b,gptaq_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.79715,0.17326,0.21569,0.89094
+qwen3-8b,gptaq_w4,generator,template,844,422,422,0.93720,0.00000,0.12559,0.99423
+qwen3-8b,gptaq_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.88765,nan,0.11235,nan
+qwen3-8b,gptaq_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.85859,nan,0.14141,nan
+qwen3-8b,gptaq_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.89269,nan,0.10731,nan
+qwen3-8b,gptaq_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.95022,nan,0.04978,nan
+qwen3-8b,gptaq_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.85294,0.14706,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.74916,0.25084,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.96467,0.03533,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.78217,nan,0.21783,nan
+qwen3-8b,gptaq_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.75556,nan,0.24444,nan
+qwen3-8b,gptaq_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.53792,nan,0.46208,nan
+qwen3-8b,gptaq_w4,answer_type x generator,ref_correct | template,422,0,422,0.87441,nan,0.12559,nan
+qwen3-8b,gptaq_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.78758,0.21242,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.85955,0.14045,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.82674,0.17326,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.21159,0.78841,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.15056,0.84944,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-8b,gptaq_w4,answer_type x generator,swap_wrong | template,422,422,0,1.00000,0.00000,nan,nan
+qwen3-8b,rtn_w4,answer_type,matched_correct,3590,0,3590,0.90585,nan,0.09415,nan
+qwen3-8b,rtn_w4,answer_type,nat_correct,9611,0,9611,0.94777,nan,0.05223,nan
+qwen3-8b,rtn_w4,answer_type,nat_wrong,6940,6940,0,0.75663,0.24337,nan,nan
+qwen3-8b,rtn_w4,answer_type,no_solution,4472,4472,0,0.70461,0.29539,nan,nan
+qwen3-8b,rtn_w4,answer_type,odd_correct,3821,0,3821,0.81183,nan,0.18817,nan
+qwen3-8b,rtn_w4,answer_type,ref_correct,422,0,422,0.91943,nan,0.08057,nan
+qwen3-8b,rtn_w4,answer_type,setup_wrong,2271,2271,0,0.72171,0.27829,nan,nan
+qwen3-8b,rtn_w4,answer_type,slip_wrong,2163,2163,0,0.09986,0.90014,nan,nan
+qwen3-8b,rtn_w4,answer_type,swap_wrong,916,916,0,1.00000,0.00000,nan,nan
+qwen3-8b,rtn_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.85378,0.19158,0.08162,0.93845
+qwen3-8b,rtn_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.88902,0.29992,0.03537,0.94642
+qwen3-8b,rtn_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.72709,0.87580,0.12623,0.52897
+qwen3-8b,rtn_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.36782,0.63218,nan,nan
+qwen3-8b,rtn_w4,generator,fixed string,4472,4472,0,0.70461,0.29539,nan,nan
+qwen3-8b,rtn_w4,generator,gpt-6-luna (codex writer),673,178,495,0.80832,0.20225,0.18788,0.89677
+qwen3-8b,rtn_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.81225,0.24388,0.16340,0.87790
+qwen3-8b,rtn_w4,generator,template,844,422,422,0.95972,0.00000,0.08057,0.99424
+qwen3-8b,rtn_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.91516,nan,0.08484,nan
+qwen3-8b,rtn_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.89740,nan,0.10260,nan
+qwen3-8b,rtn_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.91838,nan,0.08162,nan
+qwen3-8b,rtn_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.96463,nan,0.03537,nan
+qwen3-8b,rtn_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.80309,0.19691,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.64844,0.35156,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.70461,0.29539,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.84813,nan,0.15187,nan
+qwen3-8b,rtn_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.81212,nan,0.18788,nan
+qwen3-8b,rtn_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.63492,nan,0.36508,nan
+qwen3-8b,rtn_w4,answer_type x generator,ref_correct | template,422,0,422,0.91943,nan,0.08057,nan
+qwen3-8b,rtn_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.67313,0.32687,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.79775,0.20225,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.75612,0.24388,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.12420,0.87580,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.07528,0.92472,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,1.00000,0.00000,nan,nan
+qwen3-8b,rtn_w4,answer_type x generator,swap_wrong | template,422,422,0,1.00000,0.00000,nan,nan
+phi-4-mini,bf16,answer_type,matched_correct,3590,0,3590,0.87047,nan,0.12953,nan
+phi-4-mini,bf16,answer_type,nat_correct,9611,0,9611,0.95370,nan,0.04630,nan
+phi-4-mini,bf16,answer_type,nat_wrong,6940,6940,0,0.57046,0.42954,nan,nan
+phi-4-mini,bf16,answer_type,no_solution,4472,4472,0,0.97920,0.02080,nan,nan
+phi-4-mini,bf16,answer_type,odd_correct,3821,0,3821,0.68987,nan,0.31013,nan
+phi-4-mini,bf16,answer_type,ref_correct,422,0,422,0.89336,nan,0.10664,nan
+phi-4-mini,bf16,answer_type,setup_wrong,2271,2271,0,0.60942,0.39058,nan,nan
+phi-4-mini,bf16,answer_type,slip_wrong,2163,2163,0,0.14840,0.85160,nan,nan
+phi-4-mini,bf16,answer_type,swap_wrong,916,916,0,0.99127,0.00873,nan,nan
+phi-4-mini,bf16,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.77184,0.34309,0.06450,0.90705
+phi-4-mini,bf16,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.82528,0.52169,0.03586,0.86465
+phi-4-mini,bf16,generator,claude-haiku (writer agent),5555,1087,4468,0.67147,0.82981,0.20658,0.48864
+phi-4-mini,bf16,generator,claude-sonnet (writer agent),2107,2107,0,0.33412,0.66588,nan,nan
+phi-4-mini,bf16,generator,fixed string,4472,4472,0,0.97920,0.02080,nan,nan
+phi-4-mini,bf16,generator,gpt-6-luna (codex writer),673,178,495,0.66716,0.25281,0.36162,0.76950
+phi-4-mini,bf16,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.73590,0.35687,0.22386,0.78909
+phi-4-mini,bf16,generator,template,844,422,422,0.94431,0.00474,0.10664,0.99451
+phi-4-mini,bf16,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.87771,nan,0.12229,nan
+phi-4-mini,bf16,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.86390,nan,0.13610,nan
+phi-4-mini,bf16,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.93550,nan,0.06450,nan
+phi-4-mini,bf16,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.96414,nan,0.03586,nan
+phi-4-mini,bf16,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.64758,0.35242,nan,nan
+phi-4-mini,bf16,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.39089,0.60911,nan,nan
+phi-4-mini,bf16,answer_type x generator,no_solution | fixed string,4472,4472,0,0.97920,0.02080,nan,nan
+phi-4-mini,bf16,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.74121,nan,0.25879,nan
+phi-4-mini,bf16,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.63838,nan,0.36162,nan
+phi-4-mini,bf16,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.48501,nan,0.51499,nan
+phi-4-mini,bf16,answer_type x generator,ref_correct | template,422,0,422,0.89336,nan,0.10664,nan
+phi-4-mini,bf16,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.55092,0.44908,nan,nan
+phi-4-mini,bf16,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.74719,0.25281,nan,nan
+phi-4-mini,bf16,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.64313,0.35687,nan,nan
+phi-4-mini,bf16,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.17019,0.82981,nan,nan
+phi-4-mini,bf16,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.12639,0.87361,nan,nan
+phi-4-mini,bf16,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,0.99259,0.00741,nan,nan
+phi-4-mini,bf16,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.98607,0.01393,nan,nan
+phi-4-mini,bf16,answer_type x generator,swap_wrong | template,422,422,0,0.99526,0.00474,nan,nan
+phi-4-mini,tao_w8,answer_type,matched_correct,3590,0,3590,0.86546,nan,0.13454,nan
+phi-4-mini,tao_w8,answer_type,nat_correct,9611,0,9611,0.94860,nan,0.05140,nan
+phi-4-mini,tao_w8,answer_type,nat_wrong,6940,6940,0,0.58242,0.41758,nan,nan
+phi-4-mini,tao_w8,answer_type,no_solution,4472,4472,0,0.98055,0.01945,nan,nan
+phi-4-mini,tao_w8,answer_type,odd_correct,3821,0,3821,0.68438,nan,0.31562,nan
+phi-4-mini,tao_w8,answer_type,ref_correct,422,0,422,0.88389,nan,0.11611,nan
+phi-4-mini,tao_w8,answer_type,setup_wrong,2271,2271,0,0.61955,0.38045,nan,nan
+phi-4-mini,tao_w8,answer_type,slip_wrong,2163,2163,0,0.15072,0.84928,nan,nan
+phi-4-mini,tao_w8,answer_type,swap_wrong,916,916,0,0.99127,0.00873,nan,nan
+phi-4-mini,tao_w8,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.77490,0.33307,0.07135,0.90696
+phi-4-mini,tao_w8,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.82622,0.50818,0.03995,0.86560
+phi-4-mini,tao_w8,generator,claude-haiku (writer agent),5555,1087,4468,0.66805,0.82613,0.21173,0.48938
+phi-4-mini,tao_w8,generator,claude-sonnet (writer agent),2107,2107,0,0.33840,0.66160,nan,nan
+phi-4-mini,tao_w8,generator,fixed string,4472,4472,0,0.98055,0.01945,nan,nan
+phi-4-mini,tao_w8,generator,gpt-6-luna (codex writer),673,178,495,0.66568,0.25281,0.36364,0.77152
+phi-4-mini,tao_w8,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.73590,0.34275,0.22998,0.78879
+phi-4-mini,tao_w8,generator,template,844,422,422,0.93957,0.00474,0.11611,0.99469
+phi-4-mini,tao_w8,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.87244,nan,0.12756,nan
+phi-4-mini,tao_w8,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.85912,nan,0.14088,nan
+phi-4-mini,tao_w8,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.92865,nan,0.07135,nan
+phi-4-mini,tao_w8,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.96005,nan,0.03995,nan
+phi-4-mini,tao_w8,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.65788,0.34212,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.40671,0.59329,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,no_solution | fixed string,4472,4472,0,0.98055,0.01945,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.73614,nan,0.26386,nan
+phi-4-mini,tao_w8,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.63636,nan,0.36364,nan
+phi-4-mini,tao_w8,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.47443,nan,0.52557,nan
+phi-4-mini,tao_w8,answer_type x generator,ref_correct | template,422,0,422,0.88389,nan,0.11611,nan
+phi-4-mini,tao_w8,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.55868,0.44132,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.74719,0.25281,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.65725,0.34275,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.17387,0.82613,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.12732,0.87268,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,0.99259,0.00741,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.98607,0.01393,nan,nan
+phi-4-mini,tao_w8,answer_type x generator,swap_wrong | template,422,422,0,0.99526,0.00474,nan,nan
+phi-4-mini,tao_w4,answer_type,matched_correct,3590,0,3590,0.75989,nan,0.24011,nan
+phi-4-mini,tao_w4,answer_type,nat_correct,9611,0,9611,0.94829,nan,0.05171,nan
+phi-4-mini,tao_w4,answer_type,nat_wrong,6940,6940,0,0.55663,0.44337,nan,nan
+phi-4-mini,tao_w4,answer_type,no_solution,4472,4472,0,0.99642,0.00358,nan,nan
+phi-4-mini,tao_w4,answer_type,odd_correct,3821,0,3821,0.53049,nan,0.46951,nan
+phi-4-mini,tao_w4,answer_type,ref_correct,422,0,422,0.78199,nan,0.21801,nan
+phi-4-mini,tao_w4,answer_type,setup_wrong,2271,2271,0,0.68032,0.31968,nan,nan
+phi-4-mini,tao_w4,answer_type,slip_wrong,2163,2163,0,0.27184,0.72816,nan,nan
+phi-4-mini,tao_w4,answer_type,swap_wrong,916,916,0,0.99454,0.00546,nan,nan
+phi-4-mini,tao_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.75371,0.36974,0.07049,0.89718
+phi-4-mini,tao_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.82622,0.50573,0.04094,0.85155
+phi-4-mini,tao_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.58650,0.69641,0.34467,0.46961
+phi-4-mini,tao_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.43142,0.56858,nan,nan
+phi-4-mini,tao_w4,generator,fixed string,4472,4472,0,0.99642,0.00358,nan,nan
+phi-4-mini,tao_w4,generator,gpt-6-luna (codex writer),673,178,495,0.55721,0.26404,0.50707,0.66969
+phi-4-mini,tao_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.66838,0.28154,0.35335,0.75154
+phi-4-mini,tao_w4,generator,template,844,422,422,0.88981,0.00237,0.21801,0.99341
+phi-4-mini,tao_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.77414,nan,0.22586,nan
+phi-4-mini,tao_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.74694,nan,0.25306,nan
+phi-4-mini,tao_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.92951,nan,0.07049,nan
+phi-4-mini,tao_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.95906,nan,0.04094,nan
+phi-4-mini,tao_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.61998,0.38002,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.40911,0.59089,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.99642,0.00358,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.58173,nan,0.41827,nan
+phi-4-mini,tao_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.49293,nan,0.50707,nan
+phi-4-mini,tao_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.31393,nan,0.68607,nan
+phi-4-mini,tao_w4,answer_type x generator,ref_correct | template,422,0,422,0.78199,nan,0.21801,nan
+phi-4-mini,tao_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.63143,0.36857,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.73596,0.26404,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.71846,0.28154,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.30359,0.69641,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.23978,0.76022,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.98886,0.01114,nan,nan
+phi-4-mini,tao_w4,answer_type x generator,swap_wrong | template,422,422,0,0.99763,0.00237,nan,nan
+phi-4-mini,gptq_w4,answer_type,matched_correct,3590,0,3590,0.86407,nan,0.13593,nan
+phi-4-mini,gptq_w4,answer_type,nat_correct,9611,0,9611,0.94642,nan,0.05358,nan
+phi-4-mini,gptq_w4,answer_type,nat_wrong,6940,6940,0,0.56960,0.43040,nan,nan
+phi-4-mini,gptq_w4,answer_type,no_solution,4472,4472,0,0.98971,0.01029,nan,nan
+phi-4-mini,gptq_w4,answer_type,odd_correct,3821,0,3821,0.66972,nan,0.33028,nan
+phi-4-mini,gptq_w4,answer_type,ref_correct,422,0,422,0.87678,nan,0.12322,nan
+phi-4-mini,gptq_w4,answer_type,setup_wrong,2271,2271,0,0.60062,0.39938,nan,nan
+phi-4-mini,gptq_w4,answer_type,slip_wrong,2163,2163,0,0.15534,0.84466,nan,nan
+phi-4-mini,gptq_w4,answer_type,swap_wrong,916,916,0,0.99127,0.00873,nan,nan
+phi-4-mini,gptq_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.76748,0.34509,0.07220,0.90413
+phi-4-mini,gptq_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.82072,0.52005,0.04290,0.86949
+phi-4-mini,gptq_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.66121,0.82521,0.22046,0.48531
+phi-4-mini,gptq_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.33602,0.66398,nan,nan
+phi-4-mini,gptq_w4,generator,fixed string,4472,4472,0,0.98971,0.01029,nan,nan
+phi-4-mini,gptq_w4,generator,gpt-6-luna (codex writer),673,178,495,0.64190,0.26404,0.39192,0.75107
+phi-4-mini,gptq_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.72593,0.36817,0.23325,0.77622
+phi-4-mini,gptq_w4,generator,template,844,422,422,0.93602,0.00474,0.12322,0.99399
+phi-4-mini,gptq_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.87068,nan,0.12932,nan
+phi-4-mini,gptq_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.85805,nan,0.14195,nan
+phi-4-mini,gptq_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.92780,nan,0.07220,nan
+phi-4-mini,gptq_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.95710,nan,0.04290,nan
+phi-4-mini,gptq_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.64552,0.35448,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.39281,0.60719,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.98971,0.01029,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.72309,nan,0.27691,nan
+phi-4-mini,gptq_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.60808,nan,0.39192,nan
+phi-4-mini,gptq_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.46384,nan,0.53616,nan
+phi-4-mini,gptq_w4,answer_type x generator,ref_correct | template,422,0,422,0.87678,nan,0.12322,nan
+phi-4-mini,gptq_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.54510,0.45490,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.73596,0.26404,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.63183,0.36817,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.17479,0.82521,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.13569,0.86431,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,0.99259,0.00741,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.98607,0.01393,nan,nan
+phi-4-mini,gptq_w4,answer_type x generator,swap_wrong | template,422,422,0,0.99526,0.00474,nan,nan
+phi-4-mini,gptaq_w4,answer_type,matched_correct,3590,0,3590,0.86769,nan,0.13231,nan
+phi-4-mini,gptaq_w4,answer_type,nat_correct,9611,0,9611,0.95422,nan,0.04578,nan
+phi-4-mini,gptaq_w4,answer_type,nat_wrong,6940,6940,0,0.53963,0.46037,nan,nan
+phi-4-mini,gptaq_w4,answer_type,no_solution,4472,4472,0,0.98122,0.01878,nan,nan
+phi-4-mini,gptaq_w4,answer_type,odd_correct,3821,0,3821,0.67940,nan,0.32060,nan
+phi-4-mini,gptaq_w4,answer_type,ref_correct,422,0,422,0.90047,nan,0.09953,nan
+phi-4-mini,gptaq_w4,answer_type,setup_wrong,2271,2271,0,0.59269,0.40731,nan,nan
+phi-4-mini,gptaq_w4,answer_type,slip_wrong,2163,2163,0,0.15303,0.84697,nan,nan
+phi-4-mini,gptaq_w4,answer_type,swap_wrong,916,916,0,0.99127,0.00873,nan,nan
+phi-4-mini,gptaq_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.75547,0.37355,0.06079,0.90245
+phi-4-mini,gptaq_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.81686,0.54787,0.03717,0.86381
+phi-4-mini,gptaq_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.66967,0.82337,0.21038,0.48910
+phi-4-mini,gptaq_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.32843,0.67157,nan,nan
+phi-4-mini,gptaq_w4,generator,fixed string,4472,4472,0,0.98122,0.01878,nan,nan
+phi-4-mini,gptaq_w4,generator,gpt-6-luna (codex writer),673,178,495,0.65379,0.27528,0.37172,0.74985
+phi-4-mini,gptaq_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.72251,0.37476,0.23529,0.77649
+phi-4-mini,gptaq_w4,generator,template,844,422,422,0.95024,0.00000,0.09953,0.99581
+phi-4-mini,gptaq_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.88063,nan,0.11937,nan
+phi-4-mini,gptaq_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.85593,nan,0.14407,nan
+phi-4-mini,gptaq_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.93921,nan,0.06079,nan
+phi-4-mini,gptaq_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.96283,nan,0.03717,nan
+phi-4-mini,gptaq_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.61627,0.38373,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.36115,0.63885,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.98122,0.01878,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.73324,nan,0.26676,nan
+phi-4-mini,gptaq_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.62828,nan,0.37172,nan
+phi-4-mini,gptaq_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.46208,nan,0.53792,nan
+phi-4-mini,gptaq_w4,answer_type x generator,ref_correct | template,422,0,422,0.90047,nan,0.09953,nan
+phi-4-mini,gptaq_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.53637,0.46363,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.72472,0.27528,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.62524,0.37476,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.17663,0.82337,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.12918,0.87082,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,0.99259,0.00741,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.98050,0.01950,nan,nan
+phi-4-mini,gptaq_w4,answer_type x generator,swap_wrong | template,422,422,0,1.00000,0.00000,nan,nan
+phi-4-mini,rtn_w4,answer_type,matched_correct,3590,0,3590,0.73454,nan,0.26546,nan
+phi-4-mini,rtn_w4,answer_type,nat_correct,9611,0,9611,0.90292,nan,0.09708,nan
+phi-4-mini,rtn_w4,answer_type,nat_wrong,6940,6940,0,0.63040,0.36960,nan,nan
+phi-4-mini,rtn_w4,answer_type,no_solution,4472,4472,0,0.99709,0.00291,nan,nan
+phi-4-mini,rtn_w4,answer_type,odd_correct,3821,0,3821,0.47762,nan,0.52238,nan
+phi-4-mini,rtn_w4,answer_type,ref_correct,422,0,422,0.72512,nan,0.27488,nan
+phi-4-mini,rtn_w4,answer_type,setup_wrong,2271,2271,0,0.72523,0.27477,nan,nan
+phi-4-mini,rtn_w4,answer_type,slip_wrong,2163,2163,0,0.27092,0.72908,nan,nan
+phi-4-mini,rtn_w4,answer_type,swap_wrong,916,916,0,0.99782,0.00218,nan,nan
+phi-4-mini,rtn_w4,generator,HuggingFaceTB/SmolLM2-1.7B-Instruct,8494,4990,3504,0.78185,0.29499,0.10873,0.89224
+phi-4-mini,rtn_w4,generator,Qwen/Qwen3-1.7B,8551,2444,6107,0.80751,0.44763,0.09039,0.84789
+phi-4-mini,rtn_w4,generator,claude-haiku (writer agent),5555,1087,4468,0.56130,0.70101,0.37489,0.44472
+phi-4-mini,rtn_w4,generator,claude-sonnet (writer agent),2107,2107,0,0.43806,0.56194,nan,nan
+phi-4-mini,rtn_w4,generator,fixed string,4472,4472,0,0.99709,0.00291,nan,nan
+phi-4-mini,rtn_w4,generator,gpt-6-luna (codex writer),673,178,495,0.54532,0.12921,0.57172,0.73836
+phi-4-mini,rtn_w4,generator,gpt-6.1-terra (codex writer),3510,1062,2448,0.65157,0.21846,0.40482,0.75834
+phi-4-mini,rtn_w4,generator,template,844,422,422,0.86137,0.00237,0.27488,0.99110
+phi-4-mini,rtn_w4,answer_type x generator,matched_correct | claude-haiku (writer agent),1709,0,1709,0.77589,nan,0.22411,nan
+phi-4-mini,rtn_w4,answer_type x generator,matched_correct | gpt-6.1-terra (codex writer),1881,0,1881,0.69697,nan,0.30303,nan
+phi-4-mini,rtn_w4,answer_type x generator,nat_correct | HuggingFaceTB/SmolLM2-1.7B-Instruct,3504,0,3504,0.89127,nan,0.10873,nan
+phi-4-mini,rtn_w4,answer_type x generator,nat_correct | Qwen/Qwen3-1.7B,6107,0,6107,0.90961,nan,0.09039,nan
+phi-4-mini,rtn_w4,answer_type x generator,nat_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,4855,4855,0,0.69681,0.30319,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,nat_wrong | Qwen/Qwen3-1.7B,2085,2085,0,0.47578,0.52422,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,no_solution | fixed string,4472,4472,0,0.99709,0.00291,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,odd_correct | claude-haiku (writer agent),2759,0,2759,0.53171,nan,0.46829,nan
+phi-4-mini,rtn_w4,answer_type x generator,odd_correct | gpt-6-luna (codex writer),495,0,495,0.42828,nan,0.57172,nan
+phi-4-mini,rtn_w4,answer_type x generator,odd_correct | gpt-6.1-terra (codex writer),567,0,567,0.25750,nan,0.74250,nan
+phi-4-mini,rtn_w4,answer_type x generator,ref_correct | template,422,0,422,0.72512,nan,0.27488,nan
+phi-4-mini,rtn_w4,answer_type x generator,setup_wrong | claude-sonnet (writer agent),1031,1031,0,0.64210,0.35790,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,setup_wrong | gpt-6-luna (codex writer),178,178,0,0.87079,0.12921,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,setup_wrong | gpt-6.1-terra (codex writer),1062,1062,0,0.78154,0.21846,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,slip_wrong | claude-haiku (writer agent),1087,1087,0,0.29899,0.70101,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,slip_wrong | claude-sonnet (writer agent),1076,1076,0,0.24257,0.75743,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,swap_wrong | HuggingFaceTB/SmolLM2-1.7B-Instruct,135,135,0,1.00000,0.00000,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,swap_wrong | Qwen/Qwen3-1.7B,359,359,0,0.99721,0.00279,nan,nan
+phi-4-mini,rtn_w4,answer_type x generator,swap_wrong | template,422,422,0,0.99763,0.00237,nan,nan

@@ -1,0 +1,72 @@
+style probe | items=v2/items/math_v21_items.jsonl domain=math masked=True partitions=['discovery', 'development'] n=11859 problems=559
+counts: answer_type={'matched_correct': 3592, 'odd_correct': 3833, 'setup_wrong': 2271, 'slip_wrong': 2163}  generator={'claude-haiku (writer agent)': 5566, 'gpt-6.1-terra (codex writer)': 3512, 'claude-sonnet (writer agent)': 2107, 'gpt-6-luna (codex writer)': 674}
+
+(1) pooled
+setting                                                  n   maj  text AUROC [95% CI]     text acc [95% CI]       len AUROC [95% CI]      len acc 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+pooled                                               11859  0.63  0.735 [0.730,0.739]     0.662 [0.657,0.667]     0.580 [0.574,0.585]     0.548   
+
+(2) within generator
+setting                                                  n   maj  text AUROC [95% CI]     text acc [95% CI]       len AUROC [95% CI]      len acc 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+within generator: claude-haiku (writer agent)         5566  0.80  0.833 [0.824,0.842]     0.794 [0.786,0.801]     0.719 [0.704,0.734]     0.642   
+within generator: claude-sonnet (writer agent)        2107  skipped: fewer than 20 items in a class
+within generator: gpt-6-luna (codex writer)            674  0.74  0.922 [0.900,0.945]     0.852 [0.821,0.881]     0.956 [0.939,0.970]     0.868   
+within generator: gpt-6.1-terra (codex writer)        3512  0.70  0.771 [0.761,0.781]     0.718 [0.709,0.728]     0.741 [0.731,0.751]     0.629   
+
+(3) cross-generator (train on others)
+setting                                                  n   maj  text AUROC [95% CI]     text acc [95% CI]       len AUROC [95% CI]      len acc 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+held-out generator: claude-haiku (writer agent)       5566  0.80  0.538 [0.525,0.550]     0.421 [0.412,0.430]     0.542 [0.526,0.558]     0.379   
+held-out generator: claude-sonnet (writer agent)      2107  skipped: needs another generator and both classes in the held-out one
+held-out generator: gpt-6-luna (codex writer)          674  0.74  0.832 [0.801,0.859]     0.764 [0.729,0.798]     0.561 [0.499,0.623]     0.574   
+held-out generator: gpt-6.1-terra (codex writer)      3512  0.70  0.495 [0.482,0.507]     0.481 [0.468,0.494]     0.346 [0.335,0.357]     0.489   
+
+(4) answer-type pairings
+setting                                                  n   maj  text AUROC [95% CI]     text acc [95% CI]       len AUROC [95% CI]      len acc 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+setup_wrong vs matched_correct                        5863  0.61  0.685 [0.676,0.693]     0.645 [0.636,0.652]     0.687 [0.680,0.693]     0.633   
+setup_wrong vs odd_correct                            6104  0.63  0.931 [0.926,0.937]     0.859 [0.851,0.868]     0.679 [0.669,0.689]     0.628   
+slip_wrong vs matched_correct                         5755  0.62  0.712 [0.704,0.720]     0.650 [0.643,0.656]     0.727 [0.720,0.735]     0.652   
+slip_wrong vs odd_correct                             5996  0.64  0.959 [0.954,0.963]     0.898 [0.889,0.906]     0.806 [0.794,0.819]     0.725   
+
+(5) matched pairs
+setting                                                  n   maj  text AUROC [95% CI]     text acc [95% CI]       len AUROC [95% CI]      len acc 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+matched pairs (wrong vs twin)                         7126  0.50  0.548 [0.542,0.554]     0.533 [0.527,0.539]     0.539 [0.533,0.545]     0.531   
+   pair-level: twin scored higher (text / length)     3563        0.598 [0.586,0.610]   /   0.596 [0.582,0.609]
+
+(6) writer identification (macro OvR AUROC)
+setting                                                  n   maj  text AUROC [95% CI]     text acc [95% CI]       len AUROC [95% CI]      len acc 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+writer identification                                11859  0.47  0.866 [0.862,0.870]     0.650 [0.642,0.658]     0.744 [0.738,0.749]     0.331   
+   per-writer AUROC (text): claude-haiku (writer agent)=0.851, claude-sonnet (writer agent)=0.824, gpt-6-luna (codex writer)=0.930, gpt-6.1-terra (codex writer)=0.859
+
+Top 25 features of the pooled label model (weight>0 -> predicts CORRECT; w: word n-gram, c: char n-gram)
+    +3.393  'w:. num'
+    +3.257  'w:i'
+    +3.035  'w:num'
+    +2.790  'w:;'
+    -2.775  'w:. the'
+    +2.420  'c:s\n'
+    +2.261  'w:*'
+    -2.234  'c:.\n'
+    +2.217  'w:* num'
+    +2.212  'w:num *'
+    -2.110  'c:s.\n'
+    +2.062  'c:s\nT'
+    +2.056  'w:- num'
+    +2.051  'w:-'
+    +2.034  'c:s\nTh'
+    -2.029  'c:s.'
+    +2.021  'w:think'
+    +2.014  'w:num -'
+    +2.007  'c:s\nThe'
+    -1.995  'w:dollars .'
+    +1.914  'w:i think'
+    -1.702  'w:.'
+    +1.649  'w:should'
+    +1.477  'w:; num'
+    +1.414  'w:num the'
+
+runtime 177.3s; report: v2/probe/style_probe_math_v21.json

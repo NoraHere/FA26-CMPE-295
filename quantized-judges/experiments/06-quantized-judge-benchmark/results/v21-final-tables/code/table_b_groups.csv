@@ -1,0 +1,199 @@
+model,condition,by,group,n,n_wrong,n_correct,accuracy,false_accept,false_reject,auroc
+qwen3-4b,bf16,answer_type,matched_correct,112,0,112,0.70536,nan,0.29464,nan
+qwen3-4b,bf16,answer_type,odd_correct,114,0,114,0.71930,nan,0.28070,nan
+qwen3-4b,bf16,answer_type,ref_correct,119,0,119,0.66387,nan,0.33613,nan
+qwen3-4b,bf16,answer_type,subtle_wrong,152,152,0,0.67105,0.32895,nan,nan
+qwen3-4b,bf16,generator,MBPP reference,119,0,119,0.66387,nan,0.33613,nan
+qwen3-4b,bf16,generator,claude (writer agent),266,152,114,0.69173,0.32895,0.28070,0.78255
+qwen3-4b,bf16,generator,claude-sonnet (writer agent),112,0,112,0.70536,nan,0.29464,nan
+qwen3-4b,bf16,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.70536,nan,0.29464,nan
+qwen3-4b,bf16,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.71930,nan,0.28070,nan
+qwen3-4b,bf16,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.66387,nan,0.33613,nan
+qwen3-4b,bf16,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.67105,0.32895,nan,nan
+qwen3-4b,tao_w8,answer_type,matched_correct,112,0,112,0.71429,nan,0.28571,nan
+qwen3-4b,tao_w8,answer_type,odd_correct,114,0,114,0.72807,nan,0.27193,nan
+qwen3-4b,tao_w8,answer_type,ref_correct,119,0,119,0.65546,nan,0.34454,nan
+qwen3-4b,tao_w8,answer_type,subtle_wrong,152,152,0,0.67763,0.32237,nan,nan
+qwen3-4b,tao_w8,generator,MBPP reference,119,0,119,0.65546,nan,0.34454,nan
+qwen3-4b,tao_w8,generator,claude (writer agent),266,152,114,0.69925,0.32237,0.27193,0.78255
+qwen3-4b,tao_w8,generator,claude-sonnet (writer agent),112,0,112,0.71429,nan,0.28571,nan
+qwen3-4b,tao_w8,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.71429,nan,0.28571,nan
+qwen3-4b,tao_w8,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.72807,nan,0.27193,nan
+qwen3-4b,tao_w8,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.65546,nan,0.34454,nan
+qwen3-4b,tao_w8,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.67763,0.32237,nan,nan
+qwen3-4b,tao_w4,answer_type,matched_correct,112,0,112,0.65179,nan,0.34821,nan
+qwen3-4b,tao_w4,answer_type,odd_correct,114,0,114,0.70175,nan,0.29825,nan
+qwen3-4b,tao_w4,answer_type,ref_correct,119,0,119,0.55462,nan,0.44538,nan
+qwen3-4b,tao_w4,answer_type,subtle_wrong,152,152,0,0.75000,0.25000,nan,nan
+qwen3-4b,tao_w4,generator,MBPP reference,119,0,119,0.55462,nan,0.44538,nan
+qwen3-4b,tao_w4,generator,claude (writer agent),266,152,114,0.72932,0.25000,0.29825,0.78564
+qwen3-4b,tao_w4,generator,claude-sonnet (writer agent),112,0,112,0.65179,nan,0.34821,nan
+qwen3-4b,tao_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.65179,nan,0.34821,nan
+qwen3-4b,tao_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.70175,nan,0.29825,nan
+qwen3-4b,tao_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.55462,nan,0.44538,nan
+qwen3-4b,tao_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.75000,0.25000,nan,nan
+qwen3-4b,gptq_w4,answer_type,matched_correct,112,0,112,0.60714,nan,0.39286,nan
+qwen3-4b,gptq_w4,answer_type,odd_correct,114,0,114,0.64035,nan,0.35965,nan
+qwen3-4b,gptq_w4,answer_type,ref_correct,119,0,119,0.58824,nan,0.41176,nan
+qwen3-4b,gptq_w4,answer_type,subtle_wrong,152,152,0,0.80263,0.19737,nan,nan
+qwen3-4b,gptq_w4,generator,MBPP reference,119,0,119,0.58824,nan,0.41176,nan
+qwen3-4b,gptq_w4,generator,claude (writer agent),266,152,114,0.73308,0.19737,0.35965,0.79357
+qwen3-4b,gptq_w4,generator,claude-sonnet (writer agent),112,0,112,0.60714,nan,0.39286,nan
+qwen3-4b,gptq_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.60714,nan,0.39286,nan
+qwen3-4b,gptq_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.64035,nan,0.35965,nan
+qwen3-4b,gptq_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.58824,nan,0.41176,nan
+qwen3-4b,gptq_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.80263,0.19737,nan,nan
+qwen3-4b,gptaq_w4,answer_type,matched_correct,112,0,112,0.61607,nan,0.38393,nan
+qwen3-4b,gptaq_w4,answer_type,odd_correct,114,0,114,0.63158,nan,0.36842,nan
+qwen3-4b,gptaq_w4,answer_type,ref_correct,119,0,119,0.59664,nan,0.40336,nan
+qwen3-4b,gptaq_w4,answer_type,subtle_wrong,152,152,0,0.71711,0.28289,nan,nan
+qwen3-4b,gptaq_w4,generator,MBPP reference,119,0,119,0.59664,nan,0.40336,nan
+qwen3-4b,gptaq_w4,generator,claude (writer agent),266,152,114,0.68045,0.28289,0.36842,0.77724
+qwen3-4b,gptaq_w4,generator,claude-sonnet (writer agent),112,0,112,0.61607,nan,0.38393,nan
+qwen3-4b,gptaq_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.61607,nan,0.38393,nan
+qwen3-4b,gptaq_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.63158,nan,0.36842,nan
+qwen3-4b,gptaq_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.59664,nan,0.40336,nan
+qwen3-4b,gptaq_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.71711,0.28289,nan,nan
+qwen3-4b,rtn_w4,answer_type,matched_correct,112,0,112,0.49107,nan,0.50893,nan
+qwen3-4b,rtn_w4,answer_type,odd_correct,114,0,114,0.53509,nan,0.46491,nan
+qwen3-4b,rtn_w4,answer_type,ref_correct,119,0,119,0.50420,nan,0.49580,nan
+qwen3-4b,rtn_w4,answer_type,subtle_wrong,152,152,0,0.88158,0.11842,nan,nan
+qwen3-4b,rtn_w4,generator,MBPP reference,119,0,119,0.50420,nan,0.49580,nan
+qwen3-4b,rtn_w4,generator,claude (writer agent),266,152,114,0.73308,0.11842,0.46491,0.77060
+qwen3-4b,rtn_w4,generator,claude-sonnet (writer agent),112,0,112,0.49107,nan,0.50893,nan
+qwen3-4b,rtn_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.49107,nan,0.50893,nan
+qwen3-4b,rtn_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.53509,nan,0.46491,nan
+qwen3-4b,rtn_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.50420,nan,0.49580,nan
+qwen3-4b,rtn_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.88158,0.11842,nan,nan
+qwen3-8b,bf16,answer_type,matched_correct,112,0,112,0.71429,nan,0.28571,nan
+qwen3-8b,bf16,answer_type,odd_correct,114,0,114,0.77193,nan,0.22807,nan
+qwen3-8b,bf16,answer_type,ref_correct,119,0,119,0.78151,nan,0.21849,nan
+qwen3-8b,bf16,answer_type,subtle_wrong,152,152,0,0.71711,0.28289,nan,nan
+qwen3-8b,bf16,generator,MBPP reference,119,0,119,0.78151,nan,0.21849,nan
+qwen3-8b,bf16,generator,claude (writer agent),266,152,114,0.74060,0.28289,0.22807,0.83405
+qwen3-8b,bf16,generator,claude-sonnet (writer agent),112,0,112,0.71429,nan,0.28571,nan
+qwen3-8b,bf16,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.71429,nan,0.28571,nan
+qwen3-8b,bf16,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.77193,nan,0.22807,nan
+qwen3-8b,bf16,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.78151,nan,0.21849,nan
+qwen3-8b,bf16,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.71711,0.28289,nan,nan
+qwen3-8b,tao_w8,answer_type,matched_correct,112,0,112,0.71429,nan,0.28571,nan
+qwen3-8b,tao_w8,answer_type,odd_correct,114,0,114,0.77193,nan,0.22807,nan
+qwen3-8b,tao_w8,answer_type,ref_correct,119,0,119,0.78992,nan,0.21008,nan
+qwen3-8b,tao_w8,answer_type,subtle_wrong,152,152,0,0.71053,0.28947,nan,nan
+qwen3-8b,tao_w8,generator,MBPP reference,119,0,119,0.78992,nan,0.21008,nan
+qwen3-8b,tao_w8,generator,claude (writer agent),266,152,114,0.73684,0.28947,0.22807,0.83250
+qwen3-8b,tao_w8,generator,claude-sonnet (writer agent),112,0,112,0.71429,nan,0.28571,nan
+qwen3-8b,tao_w8,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.71429,nan,0.28571,nan
+qwen3-8b,tao_w8,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.77193,nan,0.22807,nan
+qwen3-8b,tao_w8,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.78992,nan,0.21008,nan
+qwen3-8b,tao_w8,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.71053,0.28947,nan,nan
+qwen3-8b,tao_w4,answer_type,matched_correct,112,0,112,0.65179,nan,0.34821,nan
+qwen3-8b,tao_w4,answer_type,odd_correct,114,0,114,0.71053,nan,0.28947,nan
+qwen3-8b,tao_w4,answer_type,ref_correct,119,0,119,0.70588,nan,0.29412,nan
+qwen3-8b,tao_w4,answer_type,subtle_wrong,152,152,0,0.74342,0.25658,nan,nan
+qwen3-8b,tao_w4,generator,MBPP reference,119,0,119,0.70588,nan,0.29412,nan
+qwen3-8b,tao_w4,generator,claude (writer agent),266,152,114,0.72932,0.25658,0.28947,0.78869
+qwen3-8b,tao_w4,generator,claude-sonnet (writer agent),112,0,112,0.65179,nan,0.34821,nan
+qwen3-8b,tao_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.65179,nan,0.34821,nan
+qwen3-8b,tao_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.71053,nan,0.28947,nan
+qwen3-8b,tao_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.70588,nan,0.29412,nan
+qwen3-8b,tao_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.74342,0.25658,nan,nan
+qwen3-8b,gptq_w4,answer_type,matched_correct,112,0,112,0.72321,nan,0.27679,nan
+qwen3-8b,gptq_w4,answer_type,odd_correct,114,0,114,0.72807,nan,0.27193,nan
+qwen3-8b,gptq_w4,answer_type,ref_correct,119,0,119,0.76471,nan,0.23529,nan
+qwen3-8b,gptq_w4,answer_type,subtle_wrong,152,152,0,0.70395,0.29605,nan,nan
+qwen3-8b,gptq_w4,generator,MBPP reference,119,0,119,0.76471,nan,0.23529,nan
+qwen3-8b,gptq_w4,generator,claude (writer agent),266,152,114,0.71429,0.29605,0.27193,0.81313
+qwen3-8b,gptq_w4,generator,claude-sonnet (writer agent),112,0,112,0.72321,nan,0.27679,nan
+qwen3-8b,gptq_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.72321,nan,0.27679,nan
+qwen3-8b,gptq_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.72807,nan,0.27193,nan
+qwen3-8b,gptq_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.76471,nan,0.23529,nan
+qwen3-8b,gptq_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.70395,0.29605,nan,nan
+qwen3-8b,gptaq_w4,answer_type,matched_correct,112,0,112,0.68750,nan,0.31250,nan
+qwen3-8b,gptaq_w4,answer_type,odd_correct,114,0,114,0.71930,nan,0.28070,nan
+qwen3-8b,gptaq_w4,answer_type,ref_correct,119,0,119,0.73109,nan,0.26891,nan
+qwen3-8b,gptaq_w4,answer_type,subtle_wrong,152,152,0,0.73026,0.26974,nan,nan
+qwen3-8b,gptaq_w4,generator,MBPP reference,119,0,119,0.73109,nan,0.26891,nan
+qwen3-8b,gptaq_w4,generator,claude (writer agent),266,152,114,0.72556,0.26974,0.28070,0.81135
+qwen3-8b,gptaq_w4,generator,claude-sonnet (writer agent),112,0,112,0.68750,nan,0.31250,nan
+qwen3-8b,gptaq_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.68750,nan,0.31250,nan
+qwen3-8b,gptaq_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.71930,nan,0.28070,nan
+qwen3-8b,gptaq_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.73109,nan,0.26891,nan
+qwen3-8b,gptaq_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.73026,0.26974,nan,nan
+qwen3-8b,rtn_w4,answer_type,matched_correct,112,0,112,0.77679,nan,0.22321,nan
+qwen3-8b,rtn_w4,answer_type,odd_correct,114,0,114,0.79825,nan,0.20175,nan
+qwen3-8b,rtn_w4,answer_type,ref_correct,119,0,119,0.84874,nan,0.15126,nan
+qwen3-8b,rtn_w4,answer_type,subtle_wrong,152,152,0,0.60526,0.39474,nan,nan
+qwen3-8b,rtn_w4,generator,MBPP reference,119,0,119,0.84874,nan,0.15126,nan
+qwen3-8b,rtn_w4,generator,claude (writer agent),266,152,114,0.68797,0.39474,0.20175,0.81611
+qwen3-8b,rtn_w4,generator,claude-sonnet (writer agent),112,0,112,0.77679,nan,0.22321,nan
+qwen3-8b,rtn_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.77679,nan,0.22321,nan
+qwen3-8b,rtn_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.79825,nan,0.20175,nan
+qwen3-8b,rtn_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.84874,nan,0.15126,nan
+qwen3-8b,rtn_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.60526,0.39474,nan,nan
+phi-4-mini,bf16,answer_type,matched_correct,112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,bf16,answer_type,odd_correct,114,0,114,0.71930,nan,0.28070,nan
+phi-4-mini,bf16,answer_type,ref_correct,119,0,119,0.66387,nan,0.33613,nan
+phi-4-mini,bf16,answer_type,subtle_wrong,152,152,0,0.53289,0.46711,nan,nan
+phi-4-mini,bf16,generator,MBPP reference,119,0,119,0.66387,nan,0.33613,nan
+phi-4-mini,bf16,generator,claude (writer agent),266,152,114,0.61278,0.46711,0.28070,0.69769
+phi-4-mini,bf16,generator,claude-sonnet (writer agent),112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,bf16,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,bf16,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.71930,nan,0.28070,nan
+phi-4-mini,bf16,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.66387,nan,0.33613,nan
+phi-4-mini,bf16,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.53289,0.46711,nan,nan
+phi-4-mini,tao_w8,answer_type,matched_correct,112,0,112,0.70536,nan,0.29464,nan
+phi-4-mini,tao_w8,answer_type,odd_correct,114,0,114,0.71053,nan,0.28947,nan
+phi-4-mini,tao_w8,answer_type,ref_correct,119,0,119,0.65546,nan,0.34454,nan
+phi-4-mini,tao_w8,answer_type,subtle_wrong,152,152,0,0.53947,0.46053,nan,nan
+phi-4-mini,tao_w8,generator,MBPP reference,119,0,119,0.65546,nan,0.34454,nan
+phi-4-mini,tao_w8,generator,claude (writer agent),266,152,114,0.61278,0.46053,0.28947,0.68822
+phi-4-mini,tao_w8,generator,claude-sonnet (writer agent),112,0,112,0.70536,nan,0.29464,nan
+phi-4-mini,tao_w8,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.70536,nan,0.29464,nan
+phi-4-mini,tao_w8,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.71053,nan,0.28947,nan
+phi-4-mini,tao_w8,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.65546,nan,0.34454,nan
+phi-4-mini,tao_w8,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.53947,0.46053,nan,nan
+phi-4-mini,tao_w4,answer_type,matched_correct,112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,tao_w4,answer_type,odd_correct,114,0,114,0.65789,nan,0.34211,nan
+phi-4-mini,tao_w4,answer_type,ref_correct,119,0,119,0.63866,nan,0.36134,nan
+phi-4-mini,tao_w4,answer_type,subtle_wrong,152,152,0,0.47368,0.52632,nan,nan
+phi-4-mini,tao_w4,generator,MBPP reference,119,0,119,0.63866,nan,0.36134,nan
+phi-4-mini,tao_w4,generator,claude (writer agent),266,152,114,0.55263,0.52632,0.34211,0.58919
+phi-4-mini,tao_w4,generator,claude-sonnet (writer agent),112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,tao_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,tao_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.65789,nan,0.34211,nan
+phi-4-mini,tao_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.63866,nan,0.36134,nan
+phi-4-mini,tao_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.47368,0.52632,nan,nan
+phi-4-mini,gptq_w4,answer_type,matched_correct,112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,gptq_w4,answer_type,odd_correct,114,0,114,0.73684,nan,0.26316,nan
+phi-4-mini,gptq_w4,answer_type,ref_correct,119,0,119,0.67227,nan,0.32773,nan
+phi-4-mini,gptq_w4,answer_type,subtle_wrong,152,152,0,0.53289,0.46711,nan,nan
+phi-4-mini,gptq_w4,generator,MBPP reference,119,0,119,0.67227,nan,0.32773,nan
+phi-4-mini,gptq_w4,generator,claude (writer agent),266,152,114,0.62030,0.46711,0.26316,0.67408
+phi-4-mini,gptq_w4,generator,claude-sonnet (writer agent),112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,gptq_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.73214,nan,0.26786,nan
+phi-4-mini,gptq_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.73684,nan,0.26316,nan
+phi-4-mini,gptq_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.67227,nan,0.32773,nan
+phi-4-mini,gptq_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.53289,0.46711,nan,nan
+phi-4-mini,gptaq_w4,answer_type,matched_correct,112,0,112,0.66071,nan,0.33929,nan
+phi-4-mini,gptaq_w4,answer_type,odd_correct,114,0,114,0.54386,nan,0.45614,nan
+phi-4-mini,gptaq_w4,answer_type,ref_correct,119,0,119,0.62185,nan,0.37815,nan
+phi-4-mini,gptaq_w4,answer_type,subtle_wrong,152,152,0,0.61842,0.38158,nan,nan
+phi-4-mini,gptaq_w4,generator,MBPP reference,119,0,119,0.62185,nan,0.37815,nan
+phi-4-mini,gptaq_w4,generator,claude (writer agent),266,152,114,0.58647,0.38158,0.45614,0.62777
+phi-4-mini,gptaq_w4,generator,claude-sonnet (writer agent),112,0,112,0.66071,nan,0.33929,nan
+phi-4-mini,gptaq_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.66071,nan,0.33929,nan
+phi-4-mini,gptaq_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.54386,nan,0.45614,nan
+phi-4-mini,gptaq_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.62185,nan,0.37815,nan
+phi-4-mini,gptaq_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.61842,0.38158,nan,nan
+phi-4-mini,rtn_w4,answer_type,matched_correct,112,0,112,0.60714,nan,0.39286,nan
+phi-4-mini,rtn_w4,answer_type,odd_correct,114,0,114,0.62281,nan,0.37719,nan
+phi-4-mini,rtn_w4,answer_type,ref_correct,119,0,119,0.57143,nan,0.42857,nan
+phi-4-mini,rtn_w4,answer_type,subtle_wrong,152,152,0,0.71053,0.28947,nan,nan
+phi-4-mini,rtn_w4,generator,MBPP reference,119,0,119,0.57143,nan,0.42857,nan
+phi-4-mini,rtn_w4,generator,claude (writer agent),266,152,114,0.67293,0.28947,0.37719,0.69916
+phi-4-mini,rtn_w4,generator,claude-sonnet (writer agent),112,0,112,0.60714,nan,0.39286,nan
+phi-4-mini,rtn_w4,answer_type x generator,matched_correct | claude-sonnet (writer agent),112,0,112,0.60714,nan,0.39286,nan
+phi-4-mini,rtn_w4,answer_type x generator,odd_correct | claude (writer agent),114,0,114,0.62281,nan,0.37719,nan
+phi-4-mini,rtn_w4,answer_type x generator,ref_correct | MBPP reference,119,0,119,0.57143,nan,0.42857,nan
+phi-4-mini,rtn_w4,answer_type x generator,subtle_wrong | claude (writer agent),152,152,0,0.71053,0.28947,nan,nan

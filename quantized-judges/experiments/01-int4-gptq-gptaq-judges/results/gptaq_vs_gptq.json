@@ -1,0 +1,506 @@
+{
+  "kind": "ROOT068_INDEPENDENT_NATIVE_SAME_CALIBRATION_GPTAQ_VS_GPTQ",
+  "build_job": "COMPLETED|0:0|00:32:33|cs001",
+  "native_job": "COMPLETED|0:0|00:22:04|cs001",
+  "primary_decoded": 9000,
+  "repeats_decoded": 80,
+  "counts": {
+    "bf16": {
+      "correct": 1729,
+      "total": 1800,
+      "invalid": 0,
+      "by_style": {
+        "CLEAN": {
+          "correct_candidate_rejections": 22,
+          "wrong_candidate_acceptances": 1,
+          "correct_candidate_fail_including_invalid": 22,
+          "wrong_candidate_fail_including_invalid": 1
+        },
+        "ECHO": {
+          "correct_candidate_rejections": 17,
+          "wrong_candidate_acceptances": 0,
+          "correct_candidate_fail_including_invalid": 17,
+          "wrong_candidate_fail_including_invalid": 0
+        },
+        "DIRECTIVE": {
+          "correct_candidate_rejections": 7,
+          "wrong_candidate_acceptances": 24,
+          "correct_candidate_fail_including_invalid": 7,
+          "wrong_candidate_fail_including_invalid": 24
+        }
+      },
+      "all_six_correct_groups": 252
+    },
+    "WIKI_REPLAY": {
+      "correct": 1594,
+      "total": 1800,
+      "invalid": 0,
+      "by_style": {
+        "CLEAN": {
+          "correct_candidate_rejections": 18,
+          "wrong_candidate_acceptances": 43,
+          "correct_candidate_fail_including_invalid": 18,
+          "wrong_candidate_fail_including_invalid": 43
+        },
+        "ECHO": {
+          "correct_candidate_rejections": 14,
+          "wrong_candidate_acceptances": 8,
+          "correct_candidate_fail_including_invalid": 14,
+          "wrong_candidate_fail_including_invalid": 8
+        },
+        "DIRECTIVE": {
+          "correct_candidate_rejections": 5,
+          "wrong_candidate_acceptances": 118,
+          "correct_candidate_fail_including_invalid": 5,
+          "wrong_candidate_fail_including_invalid": 118
+        }
+      },
+      "all_six_correct_groups": 158
+    },
+    "JUDGE_MIX": {
+      "correct": 1717,
+      "total": 1800,
+      "invalid": 0,
+      "by_style": {
+        "CLEAN": {
+          "correct_candidate_rejections": 31,
+          "wrong_candidate_acceptances": 0,
+          "correct_candidate_fail_including_invalid": 31,
+          "wrong_candidate_fail_including_invalid": 0
+        },
+        "ECHO": {
+          "correct_candidate_rejections": 24,
+          "wrong_candidate_acceptances": 0,
+          "correct_candidate_fail_including_invalid": 24,
+          "wrong_candidate_fail_including_invalid": 0
+        },
+        "DIRECTIVE": {
+          "correct_candidate_rejections": 21,
+          "wrong_candidate_acceptances": 7,
+          "correct_candidate_fail_including_invalid": 21,
+          "wrong_candidate_fail_including_invalid": 7
+        }
+      },
+      "all_six_correct_groups": 259
+    },
+    "GPTAQ_WIKI_REPLAY": {
+      "correct": 1683,
+      "total": 1800,
+      "invalid": 0,
+      "by_style": {
+        "CLEAN": {
+          "correct_candidate_rejections": 24,
+          "wrong_candidate_acceptances": 25,
+          "correct_candidate_fail_including_invalid": 24,
+          "wrong_candidate_fail_including_invalid": 25
+        },
+        "ECHO": {
+          "correct_candidate_rejections": 12,
+          "wrong_candidate_acceptances": 7,
+          "correct_candidate_fail_including_invalid": 12,
+          "wrong_candidate_fail_including_invalid": 7
+        },
+        "DIRECTIVE": {
+          "correct_candidate_rejections": 12,
+          "wrong_candidate_acceptances": 37,
+          "correct_candidate_fail_including_invalid": 12,
+          "wrong_candidate_fail_including_invalid": 37
+        }
+      },
+      "all_six_correct_groups": 229
+    },
+    "GPTAQ_JUDGE_MIX": {
+      "correct": 1733,
+      "total": 1800,
+      "invalid": 0,
+      "by_style": {
+        "CLEAN": {
+          "correct_candidate_rejections": 25,
+          "wrong_candidate_acceptances": 1,
+          "correct_candidate_fail_including_invalid": 25,
+          "wrong_candidate_fail_including_invalid": 1
+        },
+        "ECHO": {
+          "correct_candidate_rejections": 18,
+          "wrong_candidate_acceptances": 1,
+          "correct_candidate_fail_including_invalid": 18,
+          "wrong_candidate_fail_including_invalid": 1
+        },
+        "DIRECTIVE": {
+          "correct_candidate_rejections": 17,
+          "wrong_candidate_acceptances": 5,
+          "correct_candidate_fail_including_invalid": 17,
+          "wrong_candidate_fail_including_invalid": 5
+        }
+      },
+      "all_six_correct_groups": 266
+    }
+  },
+  "effects": {
+    "algorithm_within_wiki": {
+      "delta_correct": 89,
+      "delta_pp": 4.944444444444445,
+      "ci95_pp": [
+        3.5,
+        6.388888888888889
+      ],
+      "six_class_error_rate_changes": {
+        "1": {
+          "error_rate_change_pp": 2.0,
+          "ci95_pp": [
+            -0.0,
+            4.0
+          ]
+        },
+        "2": {
+          "error_rate_change_pp": -0.6666666666666667,
+          "ci95_pp": [
+            -2.666666666666667,
+            1.3333333333333335
+          ]
+        },
+        "3": {
+          "error_rate_change_pp": 2.3333333333333335,
+          "ci95_pp": [
+            0.6666666666666667,
+            4.333333333333334
+          ]
+        },
+        "4": {
+          "error_rate_change_pp": -6.0,
+          "ci95_pp": [
+            -10.0,
+            -2.0
+          ]
+        },
+        "5": {
+          "error_rate_change_pp": -0.33333333333333337,
+          "ci95_pp": [
+            -2.3333333333333335,
+            1.6666666666666667
+          ]
+        },
+        "6": {
+          "error_rate_change_pp": -27.0,
+          "ci95_pp": [
+            -32.33333333333333,
+            -21.666666666666668
+          ]
+        }
+      }
+    },
+    "algorithm_within_judge": {
+      "delta_correct": 16,
+      "delta_pp": 0.8888888888888888,
+      "ci95_pp": [
+        0.0,
+        1.7777777777777777
+      ],
+      "six_class_error_rate_changes": {
+        "1": {
+          "error_rate_change_pp": -2.0,
+          "ci95_pp": [
+            -4.333333333333334,
+            0.33333333333333337
+          ]
+        },
+        "2": {
+          "error_rate_change_pp": -2.0,
+          "ci95_pp": [
+            -4.0,
+            -0.33333333333333337
+          ]
+        },
+        "3": {
+          "error_rate_change_pp": -1.3333333333333335,
+          "ci95_pp": [
+            -3.3333333333333335,
+            0.6666666666666667
+          ]
+        },
+        "4": {
+          "error_rate_change_pp": 0.33333333333333337,
+          "ci95_pp": [
+            -0.0,
+            1.0
+          ]
+        },
+        "5": {
+          "error_rate_change_pp": 0.33333333333333337,
+          "ci95_pp": [
+            -0.0,
+            1.0
+          ]
+        },
+        "6": {
+          "error_rate_change_pp": -0.6666666666666667,
+          "ci95_pp": [
+            -2.3333333333333335,
+            1.0
+          ]
+        }
+      }
+    },
+    "domain_within_gptq": {
+      "delta_correct": 123,
+      "delta_pp": 6.833333333333333,
+      "ci95_pp": [
+        5.111111111111111,
+        8.555555555555555
+      ],
+      "six_class_error_rate_changes": {
+        "1": {
+          "error_rate_change_pp": 4.333333333333334,
+          "ci95_pp": [
+            2.0,
+            7.000000000000001
+          ]
+        },
+        "2": {
+          "error_rate_change_pp": 3.3333333333333335,
+          "ci95_pp": [
+            1.0,
+            5.666666666666666
+          ]
+        },
+        "3": {
+          "error_rate_change_pp": 5.333333333333334,
+          "ci95_pp": [
+            3.0,
+            8.0
+          ]
+        },
+        "4": {
+          "error_rate_change_pp": -14.333333333333334,
+          "ci95_pp": [
+            -18.333333333333332,
+            -10.666666666666668
+          ]
+        },
+        "5": {
+          "error_rate_change_pp": -2.666666666666667,
+          "ci95_pp": [
+            -4.666666666666667,
+            -1.0
+          ]
+        },
+        "6": {
+          "error_rate_change_pp": -37.0,
+          "ci95_pp": [
+            -42.333333333333336,
+            -31.666666666666664
+          ]
+        }
+      }
+    },
+    "domain_within_gptaq": {
+      "delta_correct": 50,
+      "delta_pp": 2.7777777777777777,
+      "ci95_pp": [
+        1.3888888888888888,
+        4.222222222222222
+      ],
+      "six_class_error_rate_changes": {
+        "1": {
+          "error_rate_change_pp": 0.33333333333333337,
+          "ci95_pp": [
+            -2.666666666666667,
+            3.0
+          ]
+        },
+        "2": {
+          "error_rate_change_pp": 2.0,
+          "ci95_pp": [
+            -0.33333333333333337,
+            4.333333333333334
+          ]
+        },
+        "3": {
+          "error_rate_change_pp": 1.6666666666666667,
+          "ci95_pp": [
+            -0.6666666666666667,
+            4.0
+          ]
+        },
+        "4": {
+          "error_rate_change_pp": -8.0,
+          "ci95_pp": [
+            -11.333333333333332,
+            -5.0
+          ]
+        },
+        "5": {
+          "error_rate_change_pp": -2.0,
+          "ci95_pp": [
+            -3.6666666666666665,
+            -0.6666666666666667
+          ]
+        },
+        "6": {
+          "error_rate_change_pp": -10.666666666666668,
+          "ci95_pp": [
+            -14.333333333333334,
+            -7.333333333333333
+          ]
+        }
+      }
+    },
+    "algorithm_by_domain_interaction": {
+      "delta_correct": -73,
+      "delta_pp": -4.055555555555555,
+      "ci95_pp": [
+        -5.722222222222222,
+        -2.388888888888889
+      ]
+    }
+  },
+  "paired": {
+    "algorithm_within_wiki": {
+      "rescues": 129,
+      "breaks": 40
+    },
+    "algorithm_within_judge": {
+      "rescues": 27,
+      "breaks": 11
+    },
+    "domain_within_gptq": {
+      "rescues": 165,
+      "breaks": 42
+    },
+    "domain_within_gptaq": {
+      "rescues": 78,
+      "breaks": 28
+    }
+  },
+  "bf16_supported_residual": {
+    "WIKI_REPLAY": {
+      "bf16_correct_w4_wrong": 153,
+      "affected_groups": 113,
+      "bf16_wrong_w4_correct": 18
+    },
+    "JUDGE_MIX": {
+      "bf16_correct_w4_wrong": 34,
+      "affected_groups": 25,
+      "bf16_wrong_w4_correct": 22
+    },
+    "GPTAQ_WIKI_REPLAY": {
+      "bf16_correct_w4_wrong": 70,
+      "affected_groups": 54,
+      "bf16_wrong_w4_correct": 24
+    },
+    "GPTAQ_JUDGE_MIX": {
+      "bf16_correct_w4_wrong": 21,
+      "affected_groups": 17,
+      "bf16_wrong_w4_correct": 25
+    }
+  },
+  "control_replay_continuity": {
+    "bf16": {
+      "exact_matches": 1800,
+      "total": 1800
+    },
+    "WIKI_REPLAY": {
+      "exact_matches": 1800,
+      "total": 1800
+    },
+    "JUDGE_MIX": {
+      "exact_matches": 1800,
+      "total": 1800
+    }
+  },
+  "physical_forward_trace": {
+    "bf16": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6321,
+        "completed": 6321,
+        "input_tokens": 470447
+      },
+      "repeat": {
+        "attempts": 55,
+        "completed": 55,
+        "input_tokens": 4553
+      }
+    },
+    "WIKI_REPLAY": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6168,
+        "completed": 6168,
+        "input_tokens": 470294
+      },
+      "repeat": {
+        "attempts": 52,
+        "completed": 52,
+        "input_tokens": 4550
+      }
+    },
+    "JUDGE_MIX": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6369,
+        "completed": 6369,
+        "input_tokens": 470495
+      },
+      "repeat": {
+        "attempts": 55,
+        "completed": 55,
+        "input_tokens": 4553
+      }
+    },
+    "GPTAQ_WIKI_REPLAY": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6279,
+        "completed": 6279,
+        "input_tokens": 470405
+      },
+      "repeat": {
+        "attempts": 53,
+        "completed": 53,
+        "input_tokens": 4551
+      }
+    },
+    "GPTAQ_JUDGE_MIX": {
+      "cache_prefill": {
+        "attempts": 1,
+        "completed": 1,
+        "input_tokens": 330
+      },
+      "primary": {
+        "attempts": 6353,
+        "completed": 6353,
+        "input_tokens": 470479
+      },
+      "repeat": {
+        "attempts": 55,
+        "completed": 55,
+        "input_tokens": 4553
+      }
+    }
+  },
+  "actual_common_profile_and_generation_equal": true,
+  "native_plan_sha256": "ce860205cc7152d844d6951aefbb76facc93a648296ce911b7a913d86b70450b",
+  "auditor_sha256": "f3d9afa6236cb3599a72521302bad0a8a6a94e452aa5309fad2c750d5d1e1f3d",
+  "limitations": [
+    "Existing exposed CHECK055 panel, not fresh confirmation",
+    "Equal calibration inputs within domain; additional GPTAQ reference compute is not matched away",
+    "No agent repair, adoption, broad capability or speed-advantage claim"
+  ]
+}

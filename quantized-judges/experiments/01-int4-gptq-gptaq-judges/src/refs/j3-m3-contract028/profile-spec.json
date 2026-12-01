@@ -1,0 +1,156 @@
+{
+ "adoptable": false,
+ "expect": {
+  "attn_implementation": "sdpa",
+  "batch_size": 1,
+  "cache": {
+   "class": "DynamicCache",
+   "key_dtypes": [
+    "torch.bfloat16"
+   ],
+   "value_dtypes": [
+    "torch.bfloat16"
+   ]
+  },
+  "cudnn_version": 92400,
+  "dtype": "bfloat16",
+  "generation_config": {
+   "_from_model_config": null,
+   "assistant_confidence_threshold": null,
+   "assistant_early_exit": null,
+   "assistant_ensemble_weight": null,
+   "assistant_lookbehind": null,
+   "bad_words_ids": null,
+   "begin_suppress_tokens": null,
+   "bos_token_id": 151643,
+   "cache_config": null,
+   "cache_implementation": null,
+   "compile_config": null,
+   "constraints": null,
+   "continuous_batching_config": null,
+   "decoder_start_token_id": null,
+   "disable_compile": null,
+   "diversity_penalty": null,
+   "do_sample": false,
+   "dola_layers": null,
+   "early_stopping": null,
+   "encoder_no_repeat_ngram_size": null,
+   "encoder_repetition_penalty": null,
+   "eos_token_id": [
+    151645,
+    151643
+   ],
+   "epsilon_cutoff": null,
+   "eta_cutoff": null,
+   "exponential_decay_length_penalty": null,
+   "force_words_ids": null,
+   "forced_bos_token_id": null,
+   "forced_eos_token_id": null,
+   "guidance_scale": null,
+   "is_assistant": null,
+   "length_penalty": null,
+   "low_memory": null,
+   "max_cache_len": null,
+   "max_length": null,
+   "max_matching_ngram_size": null,
+   "max_time": null,
+   "min_length": 0,
+   "min_new_tokens": null,
+   "min_p": null,
+   "no_repeat_ngram_size": null,
+   "num_assistant_tokens": null,
+   "num_assistant_tokens_schedule": null,
+   "num_beam_groups": null,
+   "num_beams": 1,
+   "num_return_sequences": 1,
+   "output_attentions": null,
+   "output_hidden_states": null,
+   "output_logits": null,
+   "output_scores": false,
+   "pad_token_id": 151643,
+   "penalty_alpha": null,
+   "prefill_chunk_size": null,
+   "prompt_lookup_num_tokens": null,
+   "remove_invalid_values": null,
+   "renormalize_logits": null,
+   "repetition_penalty": 1.0,
+   "return_dict_in_generate": false,
+   "sequence_bias": null,
+   "speculation_type": null,
+   "stop_strings": null,
+   "suppress_tokens": null,
+   "target_lookbehind": null,
+   "temperature": null,
+   "token_healing": null,
+   "top_h": null,
+   "top_k": null,
+   "top_p": null,
+   "transformers_version": "5.20.2",
+   "typical_p": null,
+   "use_cache": true,
+   "use_mtp": null,
+   "watermarking_config": null
+  },
+  "gpu": [
+   {
+    "capability": [
+     8,
+     0
+    ],
+    "name": "NVIDIA A100-PCIE-40GB",
+    "total_memory_bytes": 42405855232
+   }
+  ],
+  "nvidia_smi": "590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB\n590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB\n590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB\n590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB",
+  "python": "3.11.13",
+  "sdpa_backend_flags": {
+   "cudnn_sdp_enabled": true,
+   "flash_sdp_enabled": true,
+   "math_sdp_enabled": true,
+   "mem_efficient_sdp_enabled": true
+  },
+  "seed": 295,
+  "tf32": {
+   "cuda_matmul_allow_tf32": false,
+   "cudnn_allow_tf32": true,
+   "float32_matmul_precision": "highest"
+  },
+  "tokenizer_chat_template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "tokenizer_files_sha256": {
+   "LICENSE": "ef52482bb785733093dc9a2e8edd8e764c77d12d8e9d8f10a80c9b547d32d0f9",
+   "README.md": "2c74693e6ae36ba878124d465195b4dad0f71035b54ece1c9fd1553cc497ef8c",
+   "config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+   "generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+   "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+   "model.safetensors.index.json": "bc8aaa0c87d4335177e01c765f1de0db81661c67c1a72fbfb0d521b09f5ddc56",
+   "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+   "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+   "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "torch": "2.14.1+cu130",
+  "torch_cuda": "13.0",
+  "torch_deterministic_algorithms": false,
+  "transformers": "5.20.2"
+ },
+ "name": "matched-w4",
+ "note": "Actual three accepted native execution receipts and CPU pre/post-import continuity; current Transformers GenerationConfig from frozen kwargs. Every BF16/W4 arm must independently measure and match this full profile before primary generation. Fresh six-arm replay; historical outcomes not adopted.",
+ "w4_expect": {
+  "w4_gptqmodel": "7.8.0",
+  "w4_kernel_build_sha256": [
+   "9755ce9528998ca0f0018e10fe31ca5517180e02b0c751f0fb96cad5c0902546"
+  ],
+  "w4_native_source_sha256": {
+   "nn_modules/qlinear/marlin.py": "058f409325213e0839e33480b81bb46ffd6d52bafbe2fa919508d27f0c2513c3"
+  },
+  "w4_package_sources_sha256": {
+   "looper/module_looper.py": "9eb176838a6c8045337c92d154f24e9d440640312edad553b642ae87d0fb7473",
+   "models/base.py": "d76beaf87f63dad671cb071e54e8165a05fe24f13acc513500450f98373990ea",
+   "models/definitions/llama.py": "2eb6cf9decf6710edb8a435f2b5a9c885a77d88f8d34f31a9b1d9497e9f8cc52",
+   "models/definitions/qwen2.py": "7736a45a1fb93a8279b90f907b74092c4290c4e3d8fb0c078cd045c460cc79da",
+   "nn_modules/qlinear/marlin.py": "058f409325213e0839e33480b81bb46ffd6d52bafbe2fa919508d27f0c2513c3",
+   "quantization/config.py": "b864c349cc87fff6daefc30cd2fbc172f6ea64e6708933881d36d7bb5225a15e",
+   "quantization/gptq.py": "e8bf1306248b8af1b17dfe3f44214cf01141b829dd3d3a038e4f8d9b32ee83cb",
+   "utils/calibration.py": "11cadf2acc35713099f1dcf996b891cafe905fd380172995ae32cb0f35b95bb3"
+  }
+ }
+}

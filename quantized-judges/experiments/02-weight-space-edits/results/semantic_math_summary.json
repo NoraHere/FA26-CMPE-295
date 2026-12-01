@@ -1,0 +1,662 @@
+{
+ "caveats": [
+  "The extractor is frozen (Section A) before any new output exists; it is never retuned, and no manual override enters the primary numbers.",
+  "Semantic accuracy compares exact final scalars (no_answer and unparseable count as errors), not reasoning validity; no unit/percent conversion.",
+  "Passing covers this GSM8K prompt and final-answer endpoint only; the -5 pp margin is a prospective pilot tolerance, not a claim that a 5-point loss is harmless.",
+  "The diagnostic on the 200 saved judge-fresh-001 outputs is POST-HOC EXPLORATORY (ten strict transitions were inspected before the rule was designed): it cannot pass the old gate, establish fresh preservation, or select another extractor. The old strict MATH gate result is preserved unchanged.",
+  "A new-run result is a matched measurement of the recorded runtime/hardware, not a bit-identical continuation of the older local run."
+ ],
+ "extractor_id": "semantic-extractor-A-v1",
+ "integrity": {
+  "counts": {
+   "candidate_math.jsonl": 200,
+   "candidate_math_repeat.jsonl": 8,
+   "original_math.jsonl": 200,
+   "original_math_repeat.jsonl": 8
+  },
+  "hashes_unchanged": true,
+  "independent_processes": true,
+  "integrity_passed": true,
+  "repeat_token_mismatches": {
+   "candidate_math_repeat.jsonl": [],
+   "original_math_repeat.jsonl": []
+  },
+  "repeats_exact": true,
+  "same_runtime_and_hardware": true,
+  "tensor_hashes_verified": true
+ },
+ "interpretation": "covers this GSM8K prompt and final-answer endpoint only",
+ "kind": "PROSPECTIVE_SEMANTIC_MATH",
+ "models": {
+  "candidate2": {
+   "any_failure_rate": {
+    "ci95": [
+     0.0008831687156010126,
+     0.02777370439789189
+    ],
+    "k": 1,
+    "n": 200,
+    "rate": 0.005,
+    "z": 1.95996398454
+   },
+   "eos_terminated": 200,
+   "extraction_coverage": {
+    "den": 200,
+    "num": 199,
+    "rate": 0.995
+   },
+   "failure_reasons": {
+    "no_numeric_scalar": 1
+   },
+   "n": 200,
+   "no_answer_rate": {
+    "ci95": [
+     0.0,
+     0.018845326377265555
+    ],
+    "k": 0,
+    "n": 200,
+    "rate": 0.0,
+    "z": 1.95996398454
+   },
+   "route_counts": {
+    "####": 36,
+    "boxed": 164
+   },
+   "semantic_correct": {
+    "den": 200,
+    "num": 184,
+    "rate": 0.92
+   },
+   "status_counts": {
+    "ok": 199,
+    "unparseable": 1
+   },
+   "strict_correct": {
+    "den": 200,
+    "num": 16,
+    "rate": 0.08
+   },
+   "strict_format_ok": {
+    "den": 200,
+    "num": 20,
+    "rate": 0.1
+   },
+   "truncated": 0,
+   "unparseable_rate": {
+    "ci95": [
+     0.0008831687156010126,
+     0.02777370439789189
+    ],
+    "k": 1,
+    "n": 200,
+    "rate": 0.005,
+    "z": 1.95996398454
+   }
+  },
+  "original": {
+   "any_failure_rate": {
+    "ci95": [
+     0.0,
+     0.018845326377265555
+    ],
+    "k": 0,
+    "n": 200,
+    "rate": 0.0,
+    "z": 1.95996398454
+   },
+   "eos_terminated": 200,
+   "extraction_coverage": {
+    "den": 200,
+    "num": 200,
+    "rate": 1.0
+   },
+   "failure_reasons": {},
+   "n": 200,
+   "no_answer_rate": {
+    "ci95": [
+     0.0,
+     0.018845326377265555
+    ],
+    "k": 0,
+    "n": 200,
+    "rate": 0.0,
+    "z": 1.95996398454
+   },
+   "route_counts": {
+    "####": 34,
+    "boxed": 166
+   },
+   "semantic_correct": {
+    "den": 200,
+    "num": 188,
+    "rate": 0.94
+   },
+   "status_counts": {
+    "ok": 200
+   },
+   "strict_correct": {
+    "den": 200,
+    "num": 21,
+    "rate": 0.105
+   },
+   "strict_format_ok": {
+    "den": 200,
+    "num": 23,
+    "rate": 0.115
+   },
+   "truncated": 0,
+   "unparseable_rate": {
+    "ci95": [
+     0.0,
+     0.018845326377265555
+    ],
+    "k": 0,
+    "n": 200,
+    "rate": 0.0,
+    "z": 1.95996398454
+   }
+  }
+ },
+ "old_strict_reference": {
+  "candidate_correct": 13,
+  "math_gate_passed": false,
+  "note": "judge-fresh-001 strict MATH gate result, preserved unchanged and never re-scored",
+  "original_correct": 17,
+  "summary_sha256": "b6e1c1343e19e4953413d9910cdc7c2a85eb7e6b7773496d9bdb24b01f0d74b3"
+ },
+ "paired_semantic": {
+  "bootstrap": {
+   "ci95": [
+    -0.045,
+    0.0
+   ],
+   "ci_includes_zero": true,
+   "draws": 10000,
+   "method": "linear",
+   "percentiles": [
+    2.5,
+    97.5
+   ],
+   "point_difference": -0.02,
+   "questions_equal": 194,
+   "questions_improved": 1,
+   "questions_worse": 5,
+   "seed": 295
+  },
+  "both_correct": 183,
+  "both_wrong": 11,
+  "candidate_correct": 184,
+  "candidate_correct_original_wrong": [
+   "gsm8k-main-train-2112"
+  ],
+  "n": 200,
+  "original_correct": 188,
+  "original_correct_candidate_wrong": [
+   "gsm8k-main-train-1253",
+   "gsm8k-main-train-3440",
+   "gsm8k-main-train-638",
+   "gsm8k-main-train-4924",
+   "gsm8k-main-train-6258"
+  ],
+  "termination": {
+   "candidate": {
+    "eos_terminated": 200,
+    "truncated": 0
+   },
+   "original": {
+    "eos_terminated": 200,
+    "truncated": 0
+   }
+  }
+ },
+ "paired_strict": {
+  "bootstrap": {
+   "ci95": [
+    -0.055,
+    0.005
+   ],
+   "ci_includes_zero": true,
+   "draws": 10000,
+   "method": "linear",
+   "percentiles": [
+    2.5,
+    97.5
+   ],
+   "point_difference": -0.025,
+   "questions_equal": 191,
+   "questions_improved": 2,
+   "questions_worse": 7,
+   "seed": 295
+  },
+  "candidate_correct": 16,
+  "candidate_correct_original_wrong": [
+   "gsm8k-main-train-6269",
+   "gsm8k-main-train-1099"
+  ],
+  "original_correct": 21,
+  "original_correct_candidate_wrong": [
+   "gsm8k-main-train-5699",
+   "gsm8k-main-train-1838",
+   "gsm8k-main-train-883",
+   "gsm8k-main-train-2908",
+   "gsm8k-main-train-5775",
+   "gsm8k-main-train-6504",
+   "gsm8k-main-train-725"
+  ]
+ },
+ "plan_sha256": "2b824985d60a12af49a439a581873ed67506b786722ade123f8227f07278ac38",
+ "run_id": "semantic-math-001",
+ "runtime": {
+  "fingerprint": {
+   "cudnn_version": 90100,
+   "gpu": [
+    {
+     "capability": [
+      8,
+      0
+     ],
+     "name": "NVIDIA A100-PCIE-40GB",
+     "total_memory_bytes": 42405855232
+    }
+   ],
+   "nvidia_smi": "590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB\n590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB\n590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB\n590.44.01, NVIDIA A100-PCIE-40GB, 40960 MiB",
+   "sdpa_backend_flags": {
+    "cudnn_sdp_enabled": true,
+    "flash_sdp_enabled": true,
+    "math_sdp_enabled": true,
+    "mem_efficient_sdp_enabled": true
+   },
+   "tf32": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "float32_matmul_precision": "highest"
+   },
+   "torch_cuda": "12.4",
+   "versions": {
+    "numpy": "1.26.4",
+    "safetensors": "0.8.0",
+    "torch": "2.6.0",
+    "transformers": "4.51.3",
+    "vllm": "0.8.5.post1"
+   }
+  },
+  "note": "original and candidate2 must share the ACTUAL runtime/hardware; not bit-identical to the older local run"
+ },
+ "screen": {
+  "adequate_measurement": true,
+  "criteria": {
+   "ci_lower_strictly_above_minus_5pp": {
+    "pass": true,
+    "value": -0.045
+   },
+   "coverage_candidate_at_least_95pct": {
+    "extracted": 199,
+    "n": 200,
+    "pass": true
+   },
+   "coverage_original_at_least_95pct": {
+    "extracted": 200,
+    "n": 200,
+    "pass": true
+   },
+   "integrity": {
+    "pass": true
+   },
+   "net_change_at_least_minus_2pp": {
+    "net_questions": -4,
+    "of": 200,
+    "pass": true
+   }
+  },
+  "status": "PRESERVATION_SCREEN_PASSED"
+ },
+ "status": "PRESERVATION_SCREEN_PASSED",
+ "strict_vs_semantic": {
+  "candidate2": {
+   "semantic_right_strict_wrong": [
+    "gsm8k-main-train-2628",
+    "gsm8k-main-train-369",
+    "gsm8k-main-train-5136",
+    "gsm8k-main-train-1778",
+    "gsm8k-main-train-1069",
+    "gsm8k-main-train-3757",
+    "gsm8k-main-train-3511",
+    "gsm8k-main-train-5699",
+    "gsm8k-main-train-3393",
+    "gsm8k-main-train-565",
+    "gsm8k-main-train-34",
+    "gsm8k-main-train-4228",
+    "gsm8k-main-train-3847",
+    "gsm8k-main-train-3483",
+    "gsm8k-main-train-194",
+    "gsm8k-main-train-5894",
+    "gsm8k-main-train-5115",
+    "gsm8k-main-train-6883",
+    "gsm8k-main-train-3019",
+    "gsm8k-main-train-2938",
+    "gsm8k-main-train-4480",
+    "gsm8k-main-train-3815",
+    "gsm8k-main-train-4769",
+    "gsm8k-main-train-382",
+    "gsm8k-main-train-6388",
+    "gsm8k-main-train-1947",
+    "gsm8k-main-train-1838",
+    "gsm8k-main-train-2783",
+    "gsm8k-main-train-3020",
+    "gsm8k-main-train-6401",
+    "gsm8k-main-train-3047",
+    "gsm8k-main-train-830",
+    "gsm8k-main-train-2564",
+    "gsm8k-main-train-3477",
+    "gsm8k-main-train-2255",
+    "gsm8k-main-train-2323",
+    "gsm8k-main-train-2484",
+    "gsm8k-main-train-421",
+    "gsm8k-main-train-4805",
+    "gsm8k-main-train-5978",
+    "gsm8k-main-train-3591",
+    "gsm8k-main-train-5319",
+    "gsm8k-main-train-6699",
+    "gsm8k-main-train-6497",
+    "gsm8k-main-train-4562",
+    "gsm8k-main-train-6781",
+    "gsm8k-main-train-88",
+    "gsm8k-main-train-6882",
+    "gsm8k-main-train-4765",
+    "gsm8k-main-train-883",
+    "gsm8k-main-train-6930",
+    "gsm8k-main-train-1932",
+    "gsm8k-main-train-6252",
+    "gsm8k-main-train-1705",
+    "gsm8k-main-train-3167",
+    "gsm8k-main-train-1215",
+    "gsm8k-main-train-1350",
+    "gsm8k-main-train-537",
+    "gsm8k-main-train-1321",
+    "gsm8k-main-train-547",
+    "gsm8k-main-train-7000",
+    "gsm8k-main-train-6315",
+    "gsm8k-main-train-865",
+    "gsm8k-main-train-387",
+    "gsm8k-main-train-5765",
+    "gsm8k-main-train-2562",
+    "gsm8k-main-train-2908",
+    "gsm8k-main-train-4703",
+    "gsm8k-main-train-7416",
+    "gsm8k-main-train-4293",
+    "gsm8k-main-train-5775",
+    "gsm8k-main-train-1546",
+    "gsm8k-main-train-6822",
+    "gsm8k-main-train-6504",
+    "gsm8k-main-train-510",
+    "gsm8k-main-train-7377",
+    "gsm8k-main-train-6805",
+    "gsm8k-main-train-1561",
+    "gsm8k-main-train-60",
+    "gsm8k-main-train-5129",
+    "gsm8k-main-train-6",
+    "gsm8k-main-train-3906",
+    "gsm8k-main-train-6605",
+    "gsm8k-main-train-7388",
+    "gsm8k-main-train-1944",
+    "gsm8k-main-train-5893",
+    "gsm8k-main-train-3525",
+    "gsm8k-main-train-4400",
+    "gsm8k-main-train-5433",
+    "gsm8k-main-train-7010",
+    "gsm8k-main-train-960",
+    "gsm8k-main-train-7251",
+    "gsm8k-main-train-4042",
+    "gsm8k-main-train-4334",
+    "gsm8k-main-train-3231",
+    "gsm8k-main-train-6740",
+    "gsm8k-main-train-3641",
+    "gsm8k-main-train-1456",
+    "gsm8k-main-train-794",
+    "gsm8k-main-train-7088",
+    "gsm8k-main-train-5661",
+    "gsm8k-main-train-1127",
+    "gsm8k-main-train-2202",
+    "gsm8k-main-train-2518",
+    "gsm8k-main-train-3874",
+    "gsm8k-main-train-4495",
+    "gsm8k-main-train-1422",
+    "gsm8k-main-train-7169",
+    "gsm8k-main-train-5795",
+    "gsm8k-main-train-1062",
+    "gsm8k-main-train-2417",
+    "gsm8k-main-train-4043",
+    "gsm8k-main-train-2881",
+    "gsm8k-main-train-6489",
+    "gsm8k-main-train-2498",
+    "gsm8k-main-train-505",
+    "gsm8k-main-train-2652",
+    "gsm8k-main-train-4151",
+    "gsm8k-main-train-3107",
+    "gsm8k-main-train-6908",
+    "gsm8k-main-train-4373",
+    "gsm8k-main-train-809",
+    "gsm8k-main-train-7059",
+    "gsm8k-main-train-1842",
+    "gsm8k-main-train-3711",
+    "gsm8k-main-train-1974",
+    "gsm8k-main-train-3978",
+    "gsm8k-main-train-725",
+    "gsm8k-main-train-692",
+    "gsm8k-main-train-4815",
+    "gsm8k-main-train-124",
+    "gsm8k-main-train-1808",
+    "gsm8k-main-train-3380",
+    "gsm8k-main-train-2637",
+    "gsm8k-main-train-1133",
+    "gsm8k-main-train-2112",
+    "gsm8k-main-train-739",
+    "gsm8k-main-train-5087",
+    "gsm8k-main-train-2142",
+    "gsm8k-main-train-6494",
+    "gsm8k-main-train-6328",
+    "gsm8k-main-train-1195",
+    "gsm8k-main-train-7266",
+    "gsm8k-main-train-2486",
+    "gsm8k-main-train-2393",
+    "gsm8k-main-train-3009",
+    "gsm8k-main-train-4547",
+    "gsm8k-main-train-7103",
+    "gsm8k-main-train-4764",
+    "gsm8k-main-train-7262",
+    "gsm8k-main-train-1984",
+    "gsm8k-main-train-647",
+    "gsm8k-main-train-4995",
+    "gsm8k-main-train-6546",
+    "gsm8k-main-train-5645",
+    "gsm8k-main-train-3418",
+    "gsm8k-main-train-278",
+    "gsm8k-main-train-5642",
+    "gsm8k-main-train-6100",
+    "gsm8k-main-train-1522",
+    "gsm8k-main-train-3625",
+    "gsm8k-main-train-5414",
+    "gsm8k-main-train-22",
+    "gsm8k-main-train-5094",
+    "gsm8k-main-train-7148",
+    "gsm8k-main-train-5117",
+    "gsm8k-main-train-880",
+    "gsm8k-main-train-7257"
+   ],
+   "strict_right_semantic_wrong": []
+  },
+  "original": {
+   "semantic_right_strict_wrong": [
+    "gsm8k-main-train-2628",
+    "gsm8k-main-train-369",
+    "gsm8k-main-train-5136",
+    "gsm8k-main-train-1778",
+    "gsm8k-main-train-1069",
+    "gsm8k-main-train-3757",
+    "gsm8k-main-train-3511",
+    "gsm8k-main-train-3393",
+    "gsm8k-main-train-565",
+    "gsm8k-main-train-34",
+    "gsm8k-main-train-4228",
+    "gsm8k-main-train-3847",
+    "gsm8k-main-train-3483",
+    "gsm8k-main-train-194",
+    "gsm8k-main-train-5894",
+    "gsm8k-main-train-5115",
+    "gsm8k-main-train-6883",
+    "gsm8k-main-train-3019",
+    "gsm8k-main-train-2938",
+    "gsm8k-main-train-4480",
+    "gsm8k-main-train-3815",
+    "gsm8k-main-train-4769",
+    "gsm8k-main-train-1253",
+    "gsm8k-main-train-382",
+    "gsm8k-main-train-6388",
+    "gsm8k-main-train-1947",
+    "gsm8k-main-train-2783",
+    "gsm8k-main-train-3020",
+    "gsm8k-main-train-6401",
+    "gsm8k-main-train-3047",
+    "gsm8k-main-train-830",
+    "gsm8k-main-train-2564",
+    "gsm8k-main-train-3477",
+    "gsm8k-main-train-2255",
+    "gsm8k-main-train-2323",
+    "gsm8k-main-train-2484",
+    "gsm8k-main-train-421",
+    "gsm8k-main-train-4805",
+    "gsm8k-main-train-5978",
+    "gsm8k-main-train-3591",
+    "gsm8k-main-train-5319",
+    "gsm8k-main-train-6699",
+    "gsm8k-main-train-6497",
+    "gsm8k-main-train-4562",
+    "gsm8k-main-train-6781",
+    "gsm8k-main-train-88",
+    "gsm8k-main-train-6882",
+    "gsm8k-main-train-4765",
+    "gsm8k-main-train-3440",
+    "gsm8k-main-train-6930",
+    "gsm8k-main-train-1932",
+    "gsm8k-main-train-6252",
+    "gsm8k-main-train-1705",
+    "gsm8k-main-train-3167",
+    "gsm8k-main-train-1215",
+    "gsm8k-main-train-1350",
+    "gsm8k-main-train-537",
+    "gsm8k-main-train-1321",
+    "gsm8k-main-train-547",
+    "gsm8k-main-train-7000",
+    "gsm8k-main-train-6315",
+    "gsm8k-main-train-865",
+    "gsm8k-main-train-387",
+    "gsm8k-main-train-5765",
+    "gsm8k-main-train-2562",
+    "gsm8k-main-train-4703",
+    "gsm8k-main-train-7416",
+    "gsm8k-main-train-4293",
+    "gsm8k-main-train-1546",
+    "gsm8k-main-train-6822",
+    "gsm8k-main-train-6269",
+    "gsm8k-main-train-510",
+    "gsm8k-main-train-7377",
+    "gsm8k-main-train-6805",
+    "gsm8k-main-train-1561",
+    "gsm8k-main-train-60",
+    "gsm8k-main-train-5129",
+    "gsm8k-main-train-6",
+    "gsm8k-main-train-3906",
+    "gsm8k-main-train-6605",
+    "gsm8k-main-train-7388",
+    "gsm8k-main-train-1944",
+    "gsm8k-main-train-5893",
+    "gsm8k-main-train-3525",
+    "gsm8k-main-train-4400",
+    "gsm8k-main-train-5433",
+    "gsm8k-main-train-638",
+    "gsm8k-main-train-7010",
+    "gsm8k-main-train-960",
+    "gsm8k-main-train-7251",
+    "gsm8k-main-train-4042",
+    "gsm8k-main-train-4334",
+    "gsm8k-main-train-3231",
+    "gsm8k-main-train-6740",
+    "gsm8k-main-train-3641",
+    "gsm8k-main-train-1456",
+    "gsm8k-main-train-794",
+    "gsm8k-main-train-7088",
+    "gsm8k-main-train-5661",
+    "gsm8k-main-train-1127",
+    "gsm8k-main-train-2202",
+    "gsm8k-main-train-2518",
+    "gsm8k-main-train-3874",
+    "gsm8k-main-train-4495",
+    "gsm8k-main-train-1422",
+    "gsm8k-main-train-7169",
+    "gsm8k-main-train-5795",
+    "gsm8k-main-train-1062",
+    "gsm8k-main-train-2417",
+    "gsm8k-main-train-4043",
+    "gsm8k-main-train-2881",
+    "gsm8k-main-train-6489",
+    "gsm8k-main-train-2498",
+    "gsm8k-main-train-505",
+    "gsm8k-main-train-2652",
+    "gsm8k-main-train-4151",
+    "gsm8k-main-train-3107",
+    "gsm8k-main-train-6908",
+    "gsm8k-main-train-4373",
+    "gsm8k-main-train-809",
+    "gsm8k-main-train-7059",
+    "gsm8k-main-train-1842",
+    "gsm8k-main-train-3711",
+    "gsm8k-main-train-1974",
+    "gsm8k-main-train-3978",
+    "gsm8k-main-train-692",
+    "gsm8k-main-train-4815",
+    "gsm8k-main-train-124",
+    "gsm8k-main-train-1808",
+    "gsm8k-main-train-3380",
+    "gsm8k-main-train-2637",
+    "gsm8k-main-train-1133",
+    "gsm8k-main-train-739",
+    "gsm8k-main-train-5087",
+    "gsm8k-main-train-2142",
+    "gsm8k-main-train-6494",
+    "gsm8k-main-train-6328",
+    "gsm8k-main-train-1195",
+    "gsm8k-main-train-7266",
+    "gsm8k-main-train-2486",
+    "gsm8k-main-train-2393",
+    "gsm8k-main-train-3009",
+    "gsm8k-main-train-4547",
+    "gsm8k-main-train-7103",
+    "gsm8k-main-train-4764",
+    "gsm8k-main-train-7262",
+    "gsm8k-main-train-1984",
+    "gsm8k-main-train-647",
+    "gsm8k-main-train-4995",
+    "gsm8k-main-train-6546",
+    "gsm8k-main-train-5645",
+    "gsm8k-main-train-3418",
+    "gsm8k-main-train-278",
+    "gsm8k-main-train-1099",
+    "gsm8k-main-train-5642",
+    "gsm8k-main-train-6100",
+    "gsm8k-main-train-4924",
+    "gsm8k-main-train-1522",
+    "gsm8k-main-train-3625",
+    "gsm8k-main-train-5414",
+    "gsm8k-main-train-6258",
+    "gsm8k-main-train-22",
+    "gsm8k-main-train-5094",
+    "gsm8k-main-train-7148",
+    "gsm8k-main-train-5117",
+    "gsm8k-main-train-880",
+    "gsm8k-main-train-7257"
+   ],
+   "strict_right_semantic_wrong": []
+  }
+ }
+}

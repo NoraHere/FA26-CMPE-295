@@ -1,0 +1,438 @@
+{
+ "caveats": [
+  "The extractor is frozen (Section A) before any new output exists; it is never retuned, and no manual override enters the primary numbers.",
+  "Semantic accuracy compares exact final scalars (no_answer and unparseable count as errors), not reasoning validity; no unit/percent conversion.",
+  "Passing covers this GSM8K prompt and final-answer endpoint only; the -5 pp margin is a prospective pilot tolerance, not a claim that a 5-point loss is harmless.",
+  "The diagnostic on the 200 saved judge-fresh-001 outputs is POST-HOC EXPLORATORY (ten strict transitions were inspected before the rule was designed): it cannot pass the old gate, establish fresh preservation, or select another extractor. The old strict MATH gate result is preserved unchanged.",
+  "A new-run result is a matched measurement of the recorded runtime/hardware, not a bit-identical continuation of the older local run."
+ ],
+ "extractor_id": "semantic-extractor-A-v1",
+ "kind": "POSTHOC_EXPLORATORY_DIAGNOSTIC",
+ "models": {
+  "candidate2": {
+   "any_failure_rate": {
+    "ci95": [
+     0.0,
+     0.036993498206983715
+    ],
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "z": 1.95996398454
+   },
+   "eos_terminated": 100,
+   "extraction_coverage": {
+    "den": 100,
+    "num": 100,
+    "rate": 1.0
+   },
+   "failure_reasons": {},
+   "n": 100,
+   "no_answer_rate": {
+    "ci95": [
+     0.0,
+     0.036993498206983715
+    ],
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "z": 1.95996398454
+   },
+   "route_counts": {
+    "####": 19,
+    "boxed": 81
+   },
+   "semantic_correct": {
+    "den": 100,
+    "num": 94,
+    "rate": 0.94
+   },
+   "status_counts": {
+    "ok": 100
+   },
+   "strict_correct": {
+    "den": 100,
+    "num": 13,
+    "rate": 0.13
+   },
+   "strict_format_ok": {
+    "den": 100,
+    "num": 13,
+    "rate": 0.13
+   },
+   "truncated": 0,
+   "unparseable_rate": {
+    "ci95": [
+     0.0,
+     0.036993498206983715
+    ],
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "z": 1.95996398454
+   }
+  },
+  "original": {
+   "any_failure_rate": {
+    "ci95": [
+     0.0017674320641407164,
+     0.05448619617870333
+    ],
+    "k": 1,
+    "n": 100,
+    "rate": 0.01,
+    "z": 1.95996398454
+   },
+   "eos_terminated": 100,
+   "extraction_coverage": {
+    "den": 100,
+    "num": 99,
+    "rate": 0.99
+   },
+   "failure_reasons": {
+    "no_marker_no_box": 1
+   },
+   "n": 100,
+   "no_answer_rate": {
+    "ci95": [
+     0.0017674320641407164,
+     0.05448619617870333
+    ],
+    "k": 1,
+    "n": 100,
+    "rate": 0.01,
+    "z": 1.95996398454
+   },
+   "route_counts": {
+    "####": 20,
+    "boxed": 79,
+    "none": 1
+   },
+   "semantic_correct": {
+    "den": 100,
+    "num": 94,
+    "rate": 0.94
+   },
+   "status_counts": {
+    "no_answer": 1,
+    "ok": 99
+   },
+   "strict_correct": {
+    "den": 100,
+    "num": 17,
+    "rate": 0.17
+   },
+   "strict_format_ok": {
+    "den": 100,
+    "num": 19,
+    "rate": 0.19
+   },
+   "truncated": 0,
+   "unparseable_rate": {
+    "ci95": [
+     0.0,
+     0.036993498206983715
+    ],
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "z": 1.95996398454
+   }
+  }
+ },
+ "n_questions": 100,
+ "old_gate": {
+  "can_pass_old_gate": false,
+  "note": "the old strict MATH gate result is preserved; this diagnostic is not a re-gating"
+ },
+ "old_strict_reference": {
+  "candidate_correct": 13,
+  "math_gate_passed": false,
+  "original_correct": 17,
+  "summary_sha256": "b6e1c1343e19e4953413d9910cdc7c2a85eb7e6b7773496d9bdb24b01f0d74b3"
+ },
+ "paired_semantic": {
+  "bootstrap": {
+   "ci95": [
+    -0.05,
+    0.05
+   ],
+   "ci_includes_zero": true,
+   "draws": 10000,
+   "method": "linear",
+   "percentiles": [
+    2.5,
+    97.5
+   ],
+   "point_difference": 0.0,
+   "questions_equal": 94,
+   "questions_improved": 3,
+   "questions_worse": 3,
+   "seed": 295
+  },
+  "both_correct": 91,
+  "both_wrong": 3,
+  "candidate_correct": 94,
+  "candidate_correct_original_wrong": [
+   "gsm8k-main-train-4791",
+   "gsm8k-main-train-7015",
+   "gsm8k-main-train-4369"
+  ],
+  "n": 100,
+  "original_correct": 94,
+  "original_correct_candidate_wrong": [
+   "gsm8k-main-train-1733",
+   "gsm8k-main-train-1037",
+   "gsm8k-main-train-4772"
+  ],
+  "termination": {
+   "candidate": {
+    "eos_terminated": 100,
+    "truncated": 0
+   },
+   "original": {
+    "eos_terminated": 100,
+    "truncated": 0
+   }
+  }
+ },
+ "paired_strict": {
+  "bootstrap": {
+   "ci95": [
+    -0.1,
+    0.02
+   ],
+   "ci_includes_zero": true,
+   "draws": 10000,
+   "method": "linear",
+   "percentiles": [
+    2.5,
+    97.5
+   ],
+   "point_difference": -0.04,
+   "questions_equal": 90,
+   "questions_improved": 3,
+   "questions_worse": 7,
+   "seed": 295
+  },
+  "candidate_correct": 13,
+  "candidate_correct_original_wrong": [
+   "gsm8k-main-train-3356",
+   "gsm8k-main-train-2354",
+   "gsm8k-main-train-2636"
+  ],
+  "original_correct": 17,
+  "original_correct_candidate_wrong": [
+   "gsm8k-main-train-1994",
+   "gsm8k-main-train-5210",
+   "gsm8k-main-train-6441",
+   "gsm8k-main-train-6161",
+   "gsm8k-main-train-3390",
+   "gsm8k-main-train-2172",
+   "gsm8k-main-train-6126"
+  ]
+ },
+ "run_id": "semantic-math-001",
+ "screen_values_not_a_verdict": {
+  "ci95": [
+   -0.05,
+   0.05
+  ],
+  "coverage": {
+   "candidate2": {
+    "den": 100,
+    "num": 100,
+    "rate": 1.0
+   },
+   "original": {
+    "den": 100,
+    "num": 99,
+    "rate": 0.99
+   }
+  },
+  "net_change_questions": 0
+ },
+ "semantic_gains_losses": {
+  "gains_orig_wrong_cand_right": [
+   "gsm8k-main-train-4791",
+   "gsm8k-main-train-7015",
+   "gsm8k-main-train-4369"
+  ],
+  "losses_orig_right_cand_wrong": [
+   "gsm8k-main-train-1733",
+   "gsm8k-main-train-1037",
+   "gsm8k-main-train-4772"
+  ]
+ },
+ "strict_vs_semantic": {
+  "candidate2": {
+   "semantic_right_strict_wrong": [
+    "gsm8k-main-train-1994",
+    "gsm8k-main-train-3183",
+    "gsm8k-main-train-2382",
+    "gsm8k-main-train-2137",
+    "gsm8k-main-train-5354",
+    "gsm8k-main-train-6219",
+    "gsm8k-main-train-3745",
+    "gsm8k-main-train-6726",
+    "gsm8k-main-train-5263",
+    "gsm8k-main-train-3189",
+    "gsm8k-main-train-962",
+    "gsm8k-main-train-5618",
+    "gsm8k-main-train-1889",
+    "gsm8k-main-train-1794",
+    "gsm8k-main-train-23",
+    "gsm8k-main-train-2380",
+    "gsm8k-main-train-4624",
+    "gsm8k-main-train-4774",
+    "gsm8k-main-train-5210",
+    "gsm8k-main-train-1847",
+    "gsm8k-main-train-3967",
+    "gsm8k-main-train-4540",
+    "gsm8k-main-train-4638",
+    "gsm8k-main-train-5727",
+    "gsm8k-main-train-5673",
+    "gsm8k-main-train-1067",
+    "gsm8k-main-train-3433",
+    "gsm8k-main-train-1218",
+    "gsm8k-main-train-6482",
+    "gsm8k-main-train-6441",
+    "gsm8k-main-train-5368",
+    "gsm8k-main-train-6161",
+    "gsm8k-main-train-3439",
+    "gsm8k-main-train-6917",
+    "gsm8k-main-train-2191",
+    "gsm8k-main-train-4837",
+    "gsm8k-main-train-3313",
+    "gsm8k-main-train-2931",
+    "gsm8k-main-train-4245",
+    "gsm8k-main-train-6890",
+    "gsm8k-main-train-1340",
+    "gsm8k-main-train-5683",
+    "gsm8k-main-train-620",
+    "gsm8k-main-train-3744",
+    "gsm8k-main-train-5027",
+    "gsm8k-main-train-4486",
+    "gsm8k-main-train-4996",
+    "gsm8k-main-train-6807",
+    "gsm8k-main-train-4872",
+    "gsm8k-main-train-1519",
+    "gsm8k-main-train-4791",
+    "gsm8k-main-train-1668",
+    "gsm8k-main-train-6693",
+    "gsm8k-main-train-7448",
+    "gsm8k-main-train-1895",
+    "gsm8k-main-train-6937",
+    "gsm8k-main-train-3390",
+    "gsm8k-main-train-6674",
+    "gsm8k-main-train-4750",
+    "gsm8k-main-train-4010",
+    "gsm8k-main-train-1027",
+    "gsm8k-main-train-3013",
+    "gsm8k-main-train-4554",
+    "gsm8k-main-train-455",
+    "gsm8k-main-train-2586",
+    "gsm8k-main-train-7015",
+    "gsm8k-main-train-2172",
+    "gsm8k-main-train-6126",
+    "gsm8k-main-train-1785",
+    "gsm8k-main-train-306",
+    "gsm8k-main-train-4439",
+    "gsm8k-main-train-2553",
+    "gsm8k-main-train-3623",
+    "gsm8k-main-train-509",
+    "gsm8k-main-train-805",
+    "gsm8k-main-train-4369",
+    "gsm8k-main-train-3127",
+    "gsm8k-main-train-5064",
+    "gsm8k-main-train-7387",
+    "gsm8k-main-train-7047",
+    "gsm8k-main-train-7087"
+   ],
+   "strict_right_semantic_wrong": []
+  },
+  "original": {
+   "semantic_right_strict_wrong": [
+    "gsm8k-main-train-3183",
+    "gsm8k-main-train-2382",
+    "gsm8k-main-train-2137",
+    "gsm8k-main-train-5354",
+    "gsm8k-main-train-6219",
+    "gsm8k-main-train-3745",
+    "gsm8k-main-train-6726",
+    "gsm8k-main-train-5263",
+    "gsm8k-main-train-3189",
+    "gsm8k-main-train-962",
+    "gsm8k-main-train-5618",
+    "gsm8k-main-train-1889",
+    "gsm8k-main-train-1794",
+    "gsm8k-main-train-23",
+    "gsm8k-main-train-2380",
+    "gsm8k-main-train-4624",
+    "gsm8k-main-train-4774",
+    "gsm8k-main-train-1847",
+    "gsm8k-main-train-3967",
+    "gsm8k-main-train-4540",
+    "gsm8k-main-train-4638",
+    "gsm8k-main-train-3356",
+    "gsm8k-main-train-5727",
+    "gsm8k-main-train-5673",
+    "gsm8k-main-train-1733",
+    "gsm8k-main-train-1067",
+    "gsm8k-main-train-3433",
+    "gsm8k-main-train-1218",
+    "gsm8k-main-train-6482",
+    "gsm8k-main-train-5368",
+    "gsm8k-main-train-3439",
+    "gsm8k-main-train-6917",
+    "gsm8k-main-train-2191",
+    "gsm8k-main-train-4837",
+    "gsm8k-main-train-1037",
+    "gsm8k-main-train-3313",
+    "gsm8k-main-train-2931",
+    "gsm8k-main-train-2354",
+    "gsm8k-main-train-4245",
+    "gsm8k-main-train-6890",
+    "gsm8k-main-train-1340",
+    "gsm8k-main-train-5683",
+    "gsm8k-main-train-620",
+    "gsm8k-main-train-3744",
+    "gsm8k-main-train-5027",
+    "gsm8k-main-train-4486",
+    "gsm8k-main-train-4772",
+    "gsm8k-main-train-4996",
+    "gsm8k-main-train-6807",
+    "gsm8k-main-train-4872",
+    "gsm8k-main-train-1519",
+    "gsm8k-main-train-1668",
+    "gsm8k-main-train-6693",
+    "gsm8k-main-train-7448",
+    "gsm8k-main-train-1895",
+    "gsm8k-main-train-6937",
+    "gsm8k-main-train-2636",
+    "gsm8k-main-train-6674",
+    "gsm8k-main-train-4750",
+    "gsm8k-main-train-4010",
+    "gsm8k-main-train-1027",
+    "gsm8k-main-train-3013",
+    "gsm8k-main-train-4554",
+    "gsm8k-main-train-455",
+    "gsm8k-main-train-2586",
+    "gsm8k-main-train-1785",
+    "gsm8k-main-train-306",
+    "gsm8k-main-train-4439",
+    "gsm8k-main-train-2553",
+    "gsm8k-main-train-3623",
+    "gsm8k-main-train-509",
+    "gsm8k-main-train-805",
+    "gsm8k-main-train-3127",
+    "gsm8k-main-train-5064",
+    "gsm8k-main-train-7387",
+    "gsm8k-main-train-7047",
+    "gsm8k-main-train-7087"
+   ],
+   "strict_right_semantic_wrong": []
+  }
+ },
+ "unparseable_cases_not_manually_overridden": true
+}

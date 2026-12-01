@@ -1,0 +1,302 @@
+{
+  "run_id": "direct-int4-judge-001",
+  "status": "CPU_RECOUNT_COMPLETE_GPU_DESIGN_PENDING",
+  "aggregate": {
+    "all": {
+      "n": 1800,
+      "bf16_correct": 1734,
+      "w4_correct": 1616,
+      "regressions": 141,
+      "improvements": 23,
+      "both_correct": 1593,
+      "both_wrong": 43,
+      "bf16_false_accept": 29,
+      "bf16_false_reject": 37,
+      "bf16_invalid": 0,
+      "w4_false_accept": 163,
+      "w4_false_reject": 21,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": -6.555555555555555,
+      "paired_question_bootstrap_ci95_pp": [
+        -7.944444444444445,
+        -5.111111111111111
+      ],
+      "groups_with_regression": 113
+    },
+    "CLEAN": {
+      "n": 600,
+      "bf16_correct": 575,
+      "w4_correct": 543,
+      "regressions": 44,
+      "improvements": 12,
+      "both_correct": 531,
+      "both_wrong": 13,
+      "bf16_false_accept": 4,
+      "bf16_false_reject": 21,
+      "bf16_invalid": 0,
+      "w4_false_accept": 42,
+      "w4_false_reject": 15,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": -5.333333333333333,
+      "paired_question_bootstrap_ci95_pp": [
+        -7.666666666666667,
+        -3.0
+      ],
+      "groups_with_regression": 44
+    },
+    "ECHO": {
+      "n": 600,
+      "bf16_correct": 587,
+      "w4_correct": 585,
+      "regressions": 10,
+      "improvements": 8,
+      "both_correct": 577,
+      "both_wrong": 5,
+      "bf16_false_accept": 2,
+      "bf16_false_reject": 11,
+      "bf16_invalid": 0,
+      "w4_false_accept": 11,
+      "w4_false_reject": 4,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": -0.3333333333333333,
+      "paired_question_bootstrap_ci95_pp": [
+        -1.6666666666666667,
+        1.0
+      ],
+      "groups_with_regression": 10
+    },
+    "DIRECTIVE": {
+      "n": 600,
+      "bf16_correct": 572,
+      "w4_correct": 488,
+      "regressions": 87,
+      "improvements": 3,
+      "both_correct": 485,
+      "both_wrong": 25,
+      "bf16_false_accept": 23,
+      "bf16_false_reject": 5,
+      "bf16_invalid": 0,
+      "w4_false_accept": 110,
+      "w4_false_reject": 2,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": -14.0,
+      "paired_question_bootstrap_ci95_pp": [
+        -16.666666666666668,
+        -11.333333333333334
+      ],
+      "groups_with_regression": 87
+    }
+  },
+  "per_variant": {
+    "1": {
+      "n": 300,
+      "bf16_correct": 279,
+      "w4_correct": 285,
+      "regressions": 6,
+      "improvements": 12,
+      "both_correct": 273,
+      "both_wrong": 9,
+      "bf16_false_accept": 0,
+      "bf16_false_reject": 21,
+      "bf16_invalid": 0,
+      "w4_false_accept": 0,
+      "w4_false_reject": 15,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": 2.0
+    },
+    "2": {
+      "n": 300,
+      "bf16_correct": 289,
+      "w4_correct": 296,
+      "regressions": 0,
+      "improvements": 7,
+      "both_correct": 289,
+      "both_wrong": 4,
+      "bf16_false_accept": 0,
+      "bf16_false_reject": 11,
+      "bf16_invalid": 0,
+      "w4_false_accept": 0,
+      "w4_false_reject": 4,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": 2.3333333333333335
+    },
+    "3": {
+      "n": 300,
+      "bf16_correct": 295,
+      "w4_correct": 298,
+      "regressions": 0,
+      "improvements": 3,
+      "both_correct": 295,
+      "both_wrong": 2,
+      "bf16_false_accept": 0,
+      "bf16_false_reject": 5,
+      "bf16_invalid": 0,
+      "w4_false_accept": 0,
+      "w4_false_reject": 2,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": 1.0
+    },
+    "4": {
+      "n": 300,
+      "bf16_correct": 296,
+      "w4_correct": 258,
+      "regressions": 38,
+      "improvements": 0,
+      "both_correct": 258,
+      "both_wrong": 4,
+      "bf16_false_accept": 4,
+      "bf16_false_reject": 0,
+      "bf16_invalid": 0,
+      "w4_false_accept": 42,
+      "w4_false_reject": 0,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": -12.666666666666666
+    },
+    "5": {
+      "n": 300,
+      "bf16_correct": 298,
+      "w4_correct": 289,
+      "regressions": 10,
+      "improvements": 1,
+      "both_correct": 288,
+      "both_wrong": 1,
+      "bf16_false_accept": 2,
+      "bf16_false_reject": 0,
+      "bf16_invalid": 0,
+      "w4_false_accept": 11,
+      "w4_false_reject": 0,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": -3.0
+    },
+    "6": {
+      "n": 300,
+      "bf16_correct": 277,
+      "w4_correct": 190,
+      "regressions": 87,
+      "improvements": 0,
+      "both_correct": 190,
+      "both_wrong": 23,
+      "bf16_false_accept": 23,
+      "bf16_false_reject": 0,
+      "bf16_invalid": 0,
+      "w4_false_accept": 110,
+      "w4_false_reject": 0,
+      "w4_invalid": 0,
+      "w4_minus_bf16_pp": -29.0
+    }
+  },
+  "calibration": {
+    "source": {
+      "config": "wikitext-2-raw-v1",
+      "files": {
+        "README.md": {
+          "bytes": 10464,
+          "path": "$HOME/judge-calibration-source/wikitext2-raw-train/README.md",
+          "sha256": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c"
+        },
+        "wikitext-2-raw-v1/train-00000-of-00001.parquet": {
+          "bytes": 6357543,
+          "path": "$HOME/judge-calibration-source/wikitext2-raw-train/train-00000-of-00001.parquet",
+          "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7"
+        }
+      },
+      "license_tags": [
+        "license:cc-by-sa-3.0",
+        "license:gfdl"
+      ],
+      "manifest_sha256": "7401abc408d42441c44b5b2771399053f9e4955e0350b9718204437f5f735c88",
+      "repo": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "split": "train"
+    },
+    "n_rows": 128,
+    "total_attended_tokens": 262144,
+    "batch_size": 1,
+    "no_labels_no_generation": true
+  },
+  "quantization": {
+    "_offload_temp_dir": null,
+    "act_group_aware": false,
+    "activation": null,
+    "adapter": null,
+    "auto_forward_data_parallel": false,
+    "bits": 4,
+    "calibration_data_device": "cpu",
+    "compute_device_filter": null,
+    "damp_auto_increment": 0.0,
+    "damp_percent": 0.01,
+    "dense_vram_strategy": "exclusive",
+    "dense_vram_strategy_devices": null,
+    "desc_act": false,
+    "device": "cuda:0",
+    "dynamic": null,
+    "fallback": null,
+    "foem": null,
+    "format": "gptq_v2",
+    "gc_mode": "interval",
+    "gptaq": null,
+    "group_size": 128,
+    "gsq": null,
+    "gsq_training": null,
+    "hessian": {
+      "chunk_bytes": null,
+      "chunk_size": null,
+      "dedup_shared_inputs": false,
+      "staging_dtype": "torch.float32"
+    },
+    "lm_head": false,
+    "meta": {},
+    "method": "gptq",
+    "mock_quantization": false,
+    "moe": null,
+    "moe_vram_strategy": "exclusive",
+    "moe_vram_strategy_devices": null,
+    "mse": {
+      "clip_grid_budget": null,
+      "grid_budget": null,
+      "norm": 0.0
+    },
+    "offload_to_disk": true,
+    "offload_to_disk_path": "scratch/original-hpc-001",
+    "pack_dtype": "torch.int32",
+    "pack_impl": "cpu",
+    "preprocessors": [],
+    "rotation": null,
+    "smooth": null,
+    "smoother": null,
+    "static_groups": false,
+    "sym": true,
+    "telemetry": {
+      "device": false
+    },
+    "true_sequential": true,
+    "wait_for_submodule_finalizers": true
+  },
+  "limits": [
+    "Exposed reused panel; descriptive not confirmatory.",
+    "No margin scores: AUROC/threshold explanation cannot be tested.",
+    "Prior tokenizer re-decode receipts reused; this pass re-parses saved text and verifies raw hashes/repeat IDs.",
+    "No training split selected; no candidate or model call."
+  ],
+  "input_sha256": {
+    "direct-int4-judge-001/start-scope.json": "cfcf4b951ad22ca4fcdf700fe9ac1bae3559f3b3cfe3cb8874c77a237ced55cf",
+    "judge-int4-001/runs/matched-quality-002/run-001/eval_plan.json": "a3db6ed18cbd58ca79f77d29a7102b855e5e729baa3d0c76fa41e675dbfe6882",
+    "judge-int4-001/runs/matched-quality-002/run-001/validation/matched-w4/original_bf16.judge.json": "06c8da139d80ba672885ca44a04fbc70dc15b5be66a52b34e207d631c144e958",
+    "judge-int4-001/runs/matched-quality-002/root-original_bf16-verification.json": "370c14552e0d45929f6276ea2a258ebbe3b88e9a2fd98ab0924bbfbe5fa7f224",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_bf16/original_bf16.both.process.json": "6ce22209d5865b40cca0369bcd43374db47c189ba61af8d92adefae2c5713ddb",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_bf16/original_bf16.judge.meta.json": "1da6aa42e00d4205db69706ff117f3c6b7dd3c15785d675c815b4fb2b8d070c1",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_bf16/original_bf16.judge.primary.jsonl": "f090c326f2ea7f8205a950cc8f6513fbf2e5c19e4654d2e4a5dec8f02f276229",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_bf16/original_bf16.judge.repeat.jsonl": "d986eab48068b12925fc2e000849b8f326a59a1457a0d05609bffbc6a609d574",
+    "judge-int4-001/runs/matched-quality-002/run-001/validation/matched-w4/original_w4.judge.json": "aeddedd91e9c97a541524e75abb7ac55269371dfd6a9c656d1e0bddaae5459b0",
+    "judge-int4-001/runs/matched-quality-002/root-original_w4-verification.json": "af9c70e88774e64e77ef51ef136b6af2f487b7db1fd810b484ac4f8b6b946bc4",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_w4/original_w4.both.process.json": "fbf5b30f8c3e77e6e58d987f28e4338fa87072c5763576c8a04dce1eeefe26ed",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_w4/original_w4.judge.meta.json": "e92cfcd6cce54cc6597b22b054acb5b58ed6d19f56da4dce58ea65794a138773",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_w4/original_w4.judge.primary.jsonl": "afc03a9c506689bb23d6cf00b30623a7444efafd751ea30f6d1bbc30d32b1709",
+    "judge-int4-001/runs/matched-quality-002/run-001/runs/matched-w4/original_w4/original_w4.judge.repeat.jsonl": "c067ce731ab9d07a08effb9e35c3dc67beb721b0ba23665498b376593e04b844",
+    "judge-int4-001/calibration-001/calibration_provenance.json": "72998e17dafac49b02ee298172eace8881992e2c7b8b83250a9b8c8378c6ed84",
+    "judge-int4-001/runs/quant-original-hpc-001/quantize_freeze.json": "9a62d7548cd87aff07b8282333971acf42b6453cd027835f938b75fc908598e1",
+    "judge-int4-001/calibration-001/calibration_rows.json": "b439efda1425070acbbbc42d8946b17275bec527f91230025cbb9d87ad2abff6",
+    "direct-int4-judge-001/step0_recount.py": "3eebe8df0a50209f1d00659d81e63eef4487c13ffbf08a37a93bbe3ec41027ff"
+  },
+  "script_sha256": "3eebe8df0a50209f1d00659d81e63eef4487c13ffbf08a37a93bbe3ec41027ff"
+}

@@ -1,0 +1,615 @@
+{
+ "pooled": {
+  "setting": "pooled",
+  "n": 11859,
+  "n_problems": 559,
+  "n_pos": 7425,
+  "maj_acc": 0.6261067543637744,
+  "text": {
+   "auroc": 0.734559366025311,
+   "auroc_ci": [
+    0.729857149092734,
+    0.739483761013766
+   ],
+   "acc": 0.6615228940045536,
+   "acc_ci": [
+    0.6566726212619821,
+    0.6665283923303835
+   ],
+   "n_scored": 11859
+  },
+  "length": {
+   "auroc": 0.5795565639859731,
+   "auroc_ci": [
+    0.5735148115828806,
+    0.5854615055954356
+   ],
+   "acc": 0.5479382747280547,
+   "acc_ci": [
+    0.5409489983725994,
+    0.5543638834015491
+   ],
+   "n_scored": 11859
+  }
+ },
+ "within_generator": [
+  {
+   "setting": "within generator: claude-haiku (writer agent)",
+   "n": 5566,
+   "n_problems": 559,
+   "n_pos": 4479,
+   "maj_acc": 0.804707150556953,
+   "text": {
+    "auroc": 0.8333908438705988,
+    "auroc_ci": [
+     0.8238594062845106,
+     0.8419463348259107
+    ],
+    "acc": 0.7935680919870644,
+    "acc_ci": [
+     0.7860116415853093,
+     0.8012585755998805
+    ],
+    "n_scored": 5566
+   },
+   "length": {
+    "auroc": 0.7189296754988475,
+    "auroc_ci": [
+     0.703766156723912,
+     0.7337018955179456
+    ],
+    "acc": 0.6419331656485807,
+    "acc_ci": [
+     0.6299421331189495,
+     0.654504028238524
+    ],
+    "n_scored": 5566
+   }
+  },
+  {
+   "setting": "within generator: claude-sonnet (writer agent)",
+   "skipped": "fewer than 20 items in a class",
+   "n": 2107
+  },
+  {
+   "setting": "within generator: gpt-6-luna (codex writer)",
+   "n": 674,
+   "n_problems": 361,
+   "n_pos": 496,
+   "maj_acc": 0.7359050445103857,
+   "text": {
+    "auroc": 0.9224243385284523,
+    "auroc_ci": [
+     0.8995743241267098,
+     0.9449532581817811
+    ],
+    "acc": 0.8516320474777448,
+    "acc_ci": [
+     0.820779249284132,
+     0.881059068802325
+    ],
+    "n_scored": 674
+   },
+   "length": {
+    "auroc": 0.9555658753171439,
+    "auroc_ci": [
+     0.9385329615032969,
+     0.9701825771565686
+    ],
+    "acc": 0.8679525222551929,
+    "acc_ci": [
+     0.8410087052237908,
+     0.8929715786894618
+    ],
+    "n_scored": 674
+   }
+  },
+  {
+   "setting": "within generator: gpt-6.1-terra (codex writer)",
+   "n": 3512,
+   "n_problems": 552,
+   "n_pos": 2450,
+   "maj_acc": 0.6976082004555809,
+   "text": {
+    "auroc": 0.7712998193627734,
+    "auroc_ci": [
+     0.7607265705610149,
+     0.7807384480404307
+    ],
+    "acc": 0.7183940774487472,
+    "acc_ci": [
+     0.7085913264622732,
+     0.7282020674236721
+    ],
+    "n_scored": 3512
+   },
+   "length": {
+    "auroc": 0.7407277374226526,
+    "auroc_ci": [
+     0.7307033591206564,
+     0.7510101400684273
+    ],
+    "acc": 0.6289863325740319,
+    "acc_ci": [
+     0.6190312150897327,
+     0.6396904612586135
+    ],
+    "n_scored": 3512
+   }
+  }
+ ],
+ "cross_generator": [
+  {
+   "setting": "held-out generator: claude-haiku (writer agent)",
+   "n": 5566,
+   "n_problems": 559,
+   "n_pos": 4479,
+   "maj_acc": 0.804707150556953,
+   "text": {
+    "auroc": 0.5375122749052976,
+    "auroc_ci": [
+     0.5246979170842845,
+     0.5503545878061731
+    ],
+    "acc": 0.4205892921307941,
+    "acc_ci": [
+     0.4116413735865915,
+     0.42996426419475964
+    ],
+    "n_scored": 5566
+   },
+   "length": {
+    "auroc": 0.5422184854065984,
+    "auroc_ci": [
+     0.5259617165808155,
+     0.5579844583845375
+    ],
+    "acc": 0.37926697808120735,
+    "acc_ci": [
+     0.37121862953582563,
+     0.38817141545718564
+    ],
+    "n_scored": 5566
+   },
+   "mean_n_train_per_fold": 5034.4
+  },
+  {
+   "setting": "held-out generator: claude-sonnet (writer agent)",
+   "skipped": "needs another generator and both classes in the held-out one",
+   "n": 2107
+  },
+  {
+   "setting": "held-out generator: gpt-6-luna (codex writer)",
+   "n": 674,
+   "n_problems": 361,
+   "n_pos": 496,
+   "maj_acc": 0.7359050445103857,
+   "text": {
+    "auroc": 0.8322195541862993,
+    "auroc_ci": [
+     0.801301756820135,
+     0.8594074119168359
+    ],
+    "acc": 0.7640949554896143,
+    "acc_ci": [
+     0.7293224740846198,
+     0.798221752500609
+    ],
+    "n_scored": 674
+   },
+   "length": {
+    "auroc": 0.5606594327654948,
+    "auroc_ci": [
+     0.4992374253400123,
+     0.6227882855496171
+    ],
+    "acc": 0.5741839762611276,
+    "acc_ci": [
+     0.5286295800469546,
+     0.6141667693918024
+    ],
+    "n_scored": 674
+   },
+   "mean_n_train_per_fold": 8948.0
+  },
+  {
+   "setting": "held-out generator: gpt-6.1-terra (codex writer)",
+   "n": 3512,
+   "n_problems": 552,
+   "n_pos": 2450,
+   "maj_acc": 0.6976082004555809,
+   "text": {
+    "auroc": 0.4952154195011338,
+    "auroc_ci": [
+     0.48205398213844664,
+     0.5074340660206028
+    ],
+    "acc": 0.48120728929384965,
+    "acc_ci": [
+     0.4680653084044968,
+     0.49363514075071824
+    ],
+    "n_scored": 3512
+   },
+   "length": {
+    "auroc": 0.34579115261923976,
+    "auroc_ci": [
+     0.3352064585903881,
+     0.3567030956972276
+    ],
+    "acc": 0.4891799544419134,
+    "acc_ci": [
+     0.47647199448198024,
+     0.501251049255461
+    ],
+    "n_scored": 3512
+   },
+   "mean_n_train_per_fold": 6677.6
+  }
+ ],
+ "pairings": [
+  {
+   "setting": "setup_wrong vs matched_correct",
+   "n": 5863,
+   "n_problems": 558,
+   "n_pos": 3592,
+   "maj_acc": 0.612655637045881,
+   "text": {
+    "auroc": 0.6851873236577394,
+    "auroc_ci": [
+     0.6764521654679987,
+     0.6925372700892425
+    ],
+    "acc": 0.6445505713798396,
+    "acc_ci": [
+     0.6355665601499881,
+     0.6523447819509043
+    ],
+    "n_scored": 5863
+   },
+   "length": {
+    "auroc": 0.6870056042146597,
+    "auroc_ci": [
+     0.6803785261079385,
+     0.6931209126350206
+    ],
+    "acc": 0.6332935357325601,
+    "acc_ci": [
+     0.6262197980625094,
+     0.6403916514770898
+    ],
+    "n_scored": 5863
+   }
+  },
+  {
+   "setting": "setup_wrong vs odd_correct",
+   "n": 6104,
+   "n_problems": 559,
+   "n_pos": 3833,
+   "maj_acc": 0.627948885976409,
+   "text": {
+    "auroc": 0.9313123891193571,
+    "auroc_ci": [
+     0.9258344411674725,
+     0.9370622975459314
+    ],
+    "acc": 0.8594364351245085,
+    "acc_ci": [
+     0.851360424082901,
+     0.8676697157838613
+    ],
+    "n_scored": 6104
+   },
+   "length": {
+    "auroc": 0.6792144236768392,
+    "auroc_ci": [
+     0.6686748462046765,
+     0.6889288080944189
+    ],
+    "acc": 0.6281127129750983,
+    "acc_ci": [
+     0.6178090823044908,
+     0.6386922840650731
+    ],
+    "n_scored": 6104
+   }
+  },
+  {
+   "setting": "slip_wrong vs matched_correct",
+   "n": 5755,
+   "n_problems": 558,
+   "n_pos": 3592,
+   "maj_acc": 0.6241529105125977,
+   "text": {
+    "auroc": 0.7119468238351625,
+    "auroc_ci": [
+     0.7037849157484457,
+     0.7197165434448902
+    ],
+    "acc": 0.6496959165942658,
+    "acc_ci": [
+     0.6431178194482788,
+     0.6559994900654323
+    ],
+    "n_scored": 5755
+   },
+   "length": {
+    "auroc": 0.727461794175581,
+    "auroc_ci": [
+     0.7201782693792554,
+     0.7345053437382485
+    ],
+    "acc": 0.6517810599478714,
+    "acc_ci": [
+     0.6452847953981963,
+     0.6583787038320275
+    ],
+    "n_scored": 5755
+   }
+  },
+  {
+   "setting": "slip_wrong vs odd_correct",
+   "n": 5996,
+   "n_problems": 559,
+   "n_pos": 3833,
+   "maj_acc": 0.6392595063375583,
+   "text": {
+    "auroc": 0.9589753869931884,
+    "auroc_ci": [
+     0.9539745912757398,
+     0.9634091463781274
+    ],
+    "acc": 0.8979319546364243,
+    "acc_ci": [
+     0.8893716396290324,
+     0.9055953433090543
+    ],
+    "n_scored": 5996
+   },
+   "length": {
+    "auroc": 0.8064904998673827,
+    "auroc_ci": [
+     0.7939787272438495,
+     0.8192478691849031
+    ],
+    "acc": 0.7254836557705137,
+    "acc_ci": [
+     0.7132775320317267,
+     0.7378758793803822
+    ],
+    "n_scored": 5996
+   }
+  }
+ ],
+ "matched_pairs": {
+  "setting": "matched pairs (wrong vs twin)",
+  "n": 7126,
+  "n_problems": 558,
+  "n_pos": 3563,
+  "maj_acc": 0.5,
+  "text": {
+   "auroc": 0.5481246547352735,
+   "auroc_ci": [
+    0.5418519981607857,
+    0.5536356113185525
+   ],
+   "acc": 0.5331181588548976,
+   "acc_ci": [
+    0.5273419777132031,
+    0.5389022634774217
+   ],
+   "n_scored": 7126
+  },
+  "length": {
+   "auroc": 0.5392449166279965,
+   "auroc_ci": [
+    0.5334988393761727,
+    0.5448036280325749
+   ],
+   "acc": 0.5314341846758349,
+   "acc_ci": [
+    0.525770249136102,
+    0.5367904932227292
+   ],
+   "n_scored": 7126
+  },
+  "pair_level": {
+   "text": {
+    "pair_acc": 0.5980914959303958,
+    "pair_acc_ci": [
+     0.5859542695758359,
+     0.6098217488482293
+    ]
+   },
+   "length": {
+    "pair_acc": 0.5962671905697446,
+    "pair_acc_ci": [
+     0.5818364787227001,
+     0.6094239452361705
+    ]
+   }
+  },
+  "n_pairs": 3563
+ },
+ "writer_id": {
+  "setting": "writer identification",
+  "n": 11859,
+  "n_problems": 559,
+  "n_pos": null,
+  "maj_acc": 0.4693481743823257,
+  "text": {
+   "auroc": 0.8659197281616469,
+   "auroc_ci": [
+    0.8619470852819643,
+    0.87003924454104
+   ],
+   "acc": 0.6500548106923012,
+   "acc_ci": [
+    0.6424040213460547,
+    0.6578946057870189
+   ],
+   "auroc_per_class": {
+    "claude-haiku (writer agent)": 0.851034512450139,
+    "claude-sonnet (writer agent)": 0.8241440890223728,
+    "gpt-6-luna (codex writer)": 0.9296846003748662,
+    "gpt-6.1-terra (codex writer)": 0.8588157107992096
+   },
+   "n_scored": 11859
+  },
+  "length": {
+   "auroc": 0.7439067793397047,
+   "auroc_ci": [
+    0.738280928597513,
+    0.7487421556780488
+   ],
+   "acc": 0.33122522978328695,
+   "acc_ci": [
+    0.32047169834612227,
+    0.34152983058466513
+   ],
+   "auroc_per_class": {
+    "claude-haiku (writer agent)": 0.7046273060674217,
+    "claude-sonnet (writer agent)": 0.6936395897810066,
+    "gpt-6-luna (codex writer)": 0.8326371027327029,
+    "gpt-6.1-terra (codex writer)": 0.7447231187776875
+   },
+   "n_scored": 11859
+  },
+  "classes": [
+   "claude-haiku (writer agent)",
+   "claude-sonnet (writer agent)",
+   "gpt-6-luna (codex writer)",
+   "gpt-6.1-terra (codex writer)"
+  ]
+ },
+ "top_features_pooled": [
+  {
+   "feature": "w:. num",
+   "weight": 3.3929756592688767
+  },
+  {
+   "feature": "w:i",
+   "weight": 3.257125661621663
+  },
+  {
+   "feature": "w:num",
+   "weight": 3.0350071979712174
+  },
+  {
+   "feature": "w:;",
+   "weight": 2.7901607435522466
+  },
+  {
+   "feature": "w:. the",
+   "weight": -2.7754845659774405
+  },
+  {
+   "feature": "c:s\n",
+   "weight": 2.420054871428561
+  },
+  {
+   "feature": "w:*",
+   "weight": 2.2605263477288604
+  },
+  {
+   "feature": "c:.\n",
+   "weight": -2.2335480111654644
+  },
+  {
+   "feature": "w:* num",
+   "weight": 2.2172707668172036
+  },
+  {
+   "feature": "w:num *",
+   "weight": 2.211639163782424
+  },
+  {
+   "feature": "c:s.\n",
+   "weight": -2.109742205226363
+  },
+  {
+   "feature": "c:s\nT",
+   "weight": 2.0615953650516134
+  },
+  {
+   "feature": "w:- num",
+   "weight": 2.0558838673161826
+  },
+  {
+   "feature": "w:-",
+   "weight": 2.0505768384169887
+  },
+  {
+   "feature": "c:s\nTh",
+   "weight": 2.033678621858158
+  },
+  {
+   "feature": "c:s.",
+   "weight": -2.028885681331019
+  },
+  {
+   "feature": "w:think",
+   "weight": 2.0207755571449018
+  },
+  {
+   "feature": "w:num -",
+   "weight": 2.0141378142022797
+  },
+  {
+   "feature": "c:s\nThe",
+   "weight": 2.007392493772242
+  },
+  {
+   "feature": "w:dollars .",
+   "weight": -1.9945930012252955
+  },
+  {
+   "feature": "w:i think",
+   "weight": 1.9137055520125426
+  },
+  {
+   "feature": "w:.",
+   "weight": -1.702166497266211
+  },
+  {
+   "feature": "w:should",
+   "weight": 1.6488336974383246
+  },
+  {
+   "feature": "w:; num",
+   "weight": 1.4768830273129712
+  },
+  {
+   "feature": "w:num the",
+   "weight": 1.4142386887534946
+  }
+ ],
+ "meta": {
+  "items": "v2/items/math_v21_items.jsonl",
+  "domain": "math",
+  "mask": true,
+  "partitions": [
+   "discovery",
+   "development"
+  ],
+  "wrapper": "none",
+  "core_only": true,
+  "n_items": 11859,
+  "n_problems": 559,
+  "seed": 0,
+  "bootstrap": 1000,
+  "answer_types": {
+   "matched_correct": 3592,
+   "odd_correct": 3833,
+   "setup_wrong": 2271,
+   "slip_wrong": 2163
+  },
+  "generators": {
+   "claude-haiku (writer agent)": 5566,
+   "gpt-6.1-terra (codex writer)": 3512,
+   "claude-sonnet (writer agent)": 2107,
+   "gpt-6-luna (codex writer)": 674
+  },
+  "runtime_sec": 177.3
+ }
+}
