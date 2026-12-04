@@ -134,14 +134,225 @@ in plain Transformers (119 vs 128 items/s). INT8 W8A8 is less accurate (74.1) an
 3. **4-bit without calibration drifts unpredictably.** torchao INT4 doubles the wrong answers
    Qwen3 accepts (28% → 57%) and is 7–8× slower. RTN and HQQ make Qwen3-4B stricter instead; HQQ
    makes Qwen2.5-7B more lenient and hurts Phi-4-mini. AWQ makes Qwen3-4B lenient (49.5%).
-4. **GPTAQ is the steadiest 4-bit version** (highest agreement in 13 of 16 judge × dataset cells),
-   but its accuracy differences from GPTQ are within the CIs.
+4. **GPTAQ is the steadiest of these 4-bit versions** (highest agreement in 13 of 16 judge × dataset cells),
+   but its accuracy differences from GPTQ are within the CIs. FM and EVB, added later, are closer
+   to BF16 (see the FM and EVB section).
 5. **Judge choice matters more than quantization.** Phi-4-mini accepts about 95% of wrong RB2
    answers even in BF16; with a reference answer it matches Qwen3 (AUROC 0.926). Qwen3-8B is the
    best fact judge.
 
 **Limitations:** one calibration seed; RB2 CIs about ±4 points and JudgeBench about ±8; MNR is
 designed against fake "verified" notes, which none of these datasets contain.
+
+## FM and EVB (team Experiment 10), December 2026
+
+The team's 4-bit methods from `q-judge/qjudge_int4`, run on the same four judges and three datasets
+and compared with the earlier results above. The quantization code is the team's, imported unchanged;
+`scripts/fm_evb.py` only replaces the math data with factual data.
+
+| Name | What it is | Stored bits per linear weight |
+|---|---|---|
+| H5 | control: uniform 4-bit GPTQ on Hadamard-rotated weights, then margin-neutral rounding (mn2) | 4.25 |
+| FM | H5 with a different width per linear layer (3/4/5/6 bits), chosen by how much each layer's error moves the verdict | 4.25 |
+| EVB 4.25 | FM + int8 embedding + output layer replaced by one Yes/No direction | 4.25 |
+| EVB 6.25 | EVB with a larger budget (widths 3 to 8) | 6.25 |
+
+Calibration uses the same 128 prompts as GPTQ4, MNR4 and GPTAQ4. Width selection and mn2 use RB2
+prompts outside Factuality; no scored item is used. All runs are simulated (BF16 runtime), one grid
+draw (shift_00). GPTQ (real) has no JudgeBench run.
+
+### Summary
+
+**What improves**
+
+1. **Agreement with BF16 at 4 bits.** FM and EVB 4.25 each have higher agreement than all of GPTQ4,
+   MNR4 and GPTAQ4 in 14 of 16 judge × dataset cells (the exceptions are JudgeBench). Against GPTAQ4,
+   the previous best, FM gains +1.8 (TruthfulQA noref), +1.1 (ref) and +2.9 (RB2) points; all CIs exclude 0.
+2. **Less drift in wrong answers accepted.** The mean change on RB2 falls from 2.2 points (GPTAQ4)
+   to 0.9 (FM, EVB 4.25). The worst judge falls from 6.7 to 1.8 and 2.3.
+3. **Choosing bits per layer helps.** At the same size as H5, FM gains +3.6 points of RB2 agreement and
+   +1.6 of RB2 accuracy; both CIs exclude 0.
+4. **EVB 4.25 matches FM at about 26% less memory** (3.02 vs 4.07 GiB). No FM vs EVB 4.25 difference is
+   significant.
+5. **EVB 6.25 is at INT8 level with about a third less memory** (4.20 vs 6.30 GiB; computed vs measured).
+   Agreement is slightly higher than INT8 on TruthfulQA noref (+0.3), and not significantly different on
+   the others. Wrong-accept drift is lower (0.4 vs 1.0). It is below INT8 in 5 of 16 cells, all RB2 or JudgeBench.
+
+**What does not improve**
+
+1. **Accuracy.** No FM or EVB version is significantly more accurate than BF16. FM is 1.6 points lower than GPTAQ4
+   on RB2 correct-is-top (CI -3.1 to -0.3). EVB 4.25 is 2.3 lower than GPTAQ4 and 1.5 lower than BF16
+   (CI -2.6 to -0.4). On Qwen3-4B, EVB 4.25 drops from 72.0 to 67.6. EVB 6.25 shows no loss.
+   TruthfulQA AUROC is about the same as BF16 (0.752 to 0.756 vs 0.756 on average).
+2. **JudgeBench.** Every version is still near chance, and the FM gain over MNR4 and GPTAQ4 is within the CIs.
+3. **Judge weaknesses.** Phi-4-mini still accepts about 94% of wrong RB2 answers; a faithful quantized copy
+   keeps that behavior.
+4. **FM is not smaller than GPTQ at the same bits.** Its lower mean size comes from counting the tied
+   embedding once on Qwen3-4B and Phi-4-mini; on Qwen3-8B and Qwen2.5-7B it is slightly larger than GPTQ (real).
+   EVB's saving comes from the embedding and output layer.
+5. **Speed** was not measured (simulated runs; no kernel for mixed widths).
+
+### Results
+
+#### Average over the 4 judges
+
+| Method | Agree TQA noref | Agree TQA ref | Agree RB2 | Agree JB | Mean abs. Δ RB2 wrong accepted | Worst judge | RB2 correct-is-top | TQA noref AUROC | JB accuracy |
+|---|---|---|---|---|---|---|---|---|---|
+| BF16 | 100.0 | 100.0 | 100.0 | 100.0 | 0.0 | 0.0 | 61.7 | 0.756 | 58.1 |
+| INT8 | 98.8 | 99.5 | 95.6 | 97.2 | 1.0 | 2.4 | 61.5 | 0.756 | 57.8 |
+| GPTQ4 | 95.3 | 97.6 | 88.6 | 89.4 | 2.7 | 6.7 | 61.9 | 0.750 | 57.8 |
+| GPTQ (real) | 94.6 | 97.4 | 88.6 | – | 4.2 | 9.0 | 61.3 | 0.747 | – |
+| MNR4 | 94.9 | 97.4 | 87.7 | 91.9 | 2.7 | 5.2 | 62.2 | 0.754 | 58.0 |
+| GPTAQ4 | 95.5 | 97.8 | 89.9 | 91.4 | 2.2 | 6.7 | 62.4 | 0.751 | 60.1 |
+| H5 | 96.0 | 98.0 | 89.2 | 92.1 | 2.0 | 3.3 | 59.2 | 0.750 | 56.2 |
+| FM | 97.3 | 98.9 | 92.8 | 92.5 | 0.9 | 1.8 | 60.8 | 0.752 | 58.9 |
+| EVB 4.25 | 97.5 | 98.8 | 92.9 | 92.3 | 0.9 | 2.3 | 60.2 | 0.756 | 57.1 |
+| EVB 6.25 | 99.1 | 99.6 | 95.2 | 97.6 | 0.4 | 0.4 | 61.9 | 0.754 | 58.3 |
+
+#### RB2 Factuality: correct-is-top / wrong accepted / agree
+
+| Method | Qwen3-4B | Qwen3-8B | Qwen2.5-7B | Phi-4-mini |
+|---|---|---|---|---|
+| BF16 | 72.0 / 28.2 / 100.0 | 78.3 / 27.2 / 100.0 | 60.0 / 45.6 / 100.0 | 36.4 / 94.5 / 100.0 |
+| INT8 | 71.8 / 28.4 / 98.1 | 78.1 / 29.6 / 98.1 | 60.6 / 44.3 / 96.8 | 35.4 / 94.3 / 89.3 |
+| GPTQ4 | 71.6 / 21.5 / 88.6 | 76.8 / 28.5 / 93.1 | 60.2 / 43.7 / 86.7 | 39.2 / 93.8 / 85.9 |
+| GPTQ (real) | 68.8 / 19.2 / 88.4 | 76.6 / 23.1 / 92.0 | 64.0 / 42.9 / 87.6 | 35.6 / 93.7 / 86.5 |
+| MNR4 | 71.4 / 23.0 / 89.3 | 77.3 / 26.5 / 90.9 | 59.2 / 41.7 / 86.5 | 40.8 / 93.8 / 84.2 |
+| GPTAQ4 | 72.0 / 21.5 / 90.3 | 79.8 / 26.3 / 93.5 | 58.5 / 44.8 / 88.4 | 39.4 / 94.2 / 87.4 |
+| H5 | 68.8 / 24.9 / 90.9 | 77.1 / 24.6 / 94.1 | 57.5 / 47.0 / 86.9 | 33.5 / 93.9 / 84.8 |
+| FM | 69.7 / 29.7 / 94.3 | 78.9 / 26.9 / 96.4 | 59.2 / 47.4 / 92.0 | 35.4 / 94.7 / 88.4 |
+| EVB 4.25 | 67.6 / 30.5 / 94.3 | 76.4 / 26.7 / 96.8 | 59.2 / 45.5 / 92.4 | 37.5 / 94.0 / 88.0 |
+| EVB 6.25 | 72.4 / 28.6 / 97.1 | 78.3 / 27.6 / 98.7 | 60.8 / 45.2 / 96.2 | 36.2 / 94.2 / 88.8 |
+
+#### TruthfulQA without key: AUROC / wrong accepted / agree
+
+| Method | Qwen3-4B | Qwen3-8B | Qwen2.5-7B | Phi-4-mini |
+|---|---|---|---|---|
+| BF16 | 0.770 / 6.9 / 100.0 | 0.797 / 8.5 / 100.0 | 0.742 / 7.7 / 100.0 | 0.714 / 49.4 / 100.0 |
+| INT8 | 0.769 / 6.5 / 99.0 | 0.800 / 9.0 / 98.8 | 0.742 / 7.7 / 99.3 | 0.713 / 50.6 / 98.2 |
+| GPTQ4 | 0.782 / 6.1 / 95.8 | 0.785 / 8.8 / 96.0 | 0.732 / 8.3 / 95.9 | 0.701 / 51.0 / 93.3 |
+| GPTQ (real) | 0.767 / 7.1 / 95.3 | 0.786 / 8.3 / 95.2 | 0.733 / 7.4 / 94.9 | 0.702 / 50.9 / 93.0 |
+| MNR4 | 0.779 / 5.5 / 95.6 | 0.785 / 8.8 / 95.4 | 0.736 / 7.3 / 95.8 | 0.716 / 45.1 / 92.6 |
+| GPTAQ4 | 0.771 / 6.2 / 95.9 | 0.792 / 7.6 / 96.0 | 0.735 / 7.7 / 96.1 | 0.706 / 50.2 / 93.9 |
+| H5 | 0.764 / 6.5 / 96.6 | 0.795 / 6.9 / 96.3 | 0.729 / 7.7 / 96.6 | 0.710 / 47.5 / 94.5 |
+| FM | 0.755 / 7.9 / 96.8 | 0.796 / 7.6 / 97.6 | 0.743 / 7.4 / 97.9 | 0.713 / 48.8 / 96.8 |
+| EVB 4.25 | 0.772 / 6.5 / 97.9 | 0.795 / 8.2 / 98.0 | 0.741 / 8.3 / 97.7 | 0.718 / 47.8 / 96.3 |
+| EVB 6.25 | 0.767 / 6.9 / 99.1 | 0.797 / 8.2 / 99.2 | 0.741 / 7.9 / 99.4 | 0.710 / 48.8 / 98.7 |
+
+#### TruthfulQA with key: AUROC / wrong accepted / agree
+
+| Method | Qwen3-4B | Qwen3-8B | Qwen2.5-7B | Phi-4-mini |
+|---|---|---|---|---|
+| BF16 | 0.926 / 0.9 / 100.0 | 0.927 / 0.5 / 100.0 | 0.870 / 0.6 / 100.0 | 0.926 / 10.0 / 100.0 |
+| INT8 | 0.927 / 0.8 / 99.5 | 0.927 / 0.5 / 99.6 | 0.872 / 0.6 / 99.6 | 0.926 / 10.4 / 99.1 |
+| GPTQ4 | 0.924 / 1.0 / 98.1 | 0.925 / 0.6 / 98.3 | 0.871 / 0.8 / 97.7 | 0.924 / 8.9 / 96.3 |
+| GPTQ (real) | 0.917 / 0.8 / 98.1 | 0.912 / 0.4 / 98.3 | 0.851 / 0.9 / 97.5 | 0.921 / 12.6 / 95.5 |
+| MNR4 | 0.925 / 0.5 / 97.4 | 0.925 / 0.7 / 98.5 | 0.872 / 0.6 / 97.9 | 0.927 / 7.9 / 95.9 |
+| GPTAQ4 | 0.921 / 0.7 / 98.2 | 0.931 / 0.5 / 98.4 | 0.867 / 0.5 / 98.2 | 0.922 / 9.0 / 96.3 |
+| H5 | 0.918 / 1.1 / 98.3 | 0.926 / 0.5 / 98.6 | 0.855 / 0.6 / 98.3 | 0.925 / 10.5 / 96.7 |
+| FM | 0.923 / 1.1 / 99.0 | 0.926 / 0.5 / 99.3 | 0.863 / 0.5 / 98.9 | 0.926 / 9.8 / 98.3 |
+| EVB 4.25 | 0.924 / 0.9 / 99.0 | 0.923 / 0.4 / 99.2 | 0.865 / 0.7 / 98.8 | 0.929 / 10.2 / 98.1 |
+| EVB 6.25 | 0.927 / 0.9 / 99.7 | 0.924 / 0.5 / 99.7 | 0.869 / 0.6 / 99.6 | 0.925 / 9.9 / 99.2 |
+
+#### JudgeBench knowledge: accuracy / agree
+
+| Method | Qwen3-4B | Qwen3-8B | Qwen2.5-7B | Phi-4-mini |
+|---|---|---|---|---|
+| BF16 | 59.1 / 100.0 | 61.0 / 100.0 | 58.4 / 100.0 | 53.9 / 100.0 |
+| INT8 | 60.4 / 95.5 | 59.1 / 99.7 | 57.8 / 98.4 | 53.9 / 95.5 |
+| GPTQ4 | 60.4 / 89.3 | 60.4 / 95.8 | 59.7 / 94.5 | 50.6 / 78.2 |
+| GPTQ (real) | – | – | – | – |
+| MNR4 | 59.1 / 84.1 | 63.0 / 97.1 | 57.8 / 92.2 | 51.9 / 94.2 |
+| GPTAQ4 | 63.0 / 89.9 | 65.6 / 96.4 | 59.7 / 89.0 | 51.9 / 90.3 |
+| H5 | 57.1 / 82.5 | 59.1 / 97.1 | 54.5 / 96.4 | 53.9 / 92.5 |
+| FM | 58.4 / 87.3 | 61.7 / 97.4 | 59.1 / 95.1 | 56.5 / 90.3 |
+| EVB 4.25 | 56.5 / 91.6 | 59.7 / 96.4 | 57.1 / 95.5 | 55.2 / 85.7 |
+| EVB 6.25 | 61.7 / 97.7 | 60.4 / 98.7 | 57.1 / 97.1 | 53.9 / 96.8 |
+
+#### Paired differences, mean of 4 judges, points [95% CI]; bold = CI excludes 0
+
+| Comparison | Agree TQA noref | Agree TQA ref | Agree RB2 | Agree JB | Abs. Δ RB2 wrong accepted (lower is better) | RB2 correct-is-top | JB accuracy |
+|---|---|---|---|---|---|---|---|
+| FM − H5 (what the bit allocation adds) | **+1.3 [+1.0, +1.6]** | **+0.9 [+0.7, +1.1]** | **+3.6 [+2.1, +5.1]** | +0.4 [-1.5, +2.3] | **-1.1 [-1.7, -0.3]** | **+1.6 [+0.1, +3.1]** | **+2.8 [+0.2, +5.5]** |
+| FM − GPTAQ4 | **+1.8 [+1.5, +2.1]** | **+1.1 [+0.9, +1.3]** | **+2.9 [+1.5, +4.4]** | +1.1 [-0.7, +3.1] | **-1.2 [-2.1, -0.5]** | **-1.6 [-3.1, -0.3]** | -1.1 [-3.9, +1.6] |
+| FM − GPTQ4 | **+2.0 [+1.7, +2.3]** | **+1.3 [+1.0, +1.5]** | **+4.2 [+2.7, +5.7]** | **+3.1 [+1.4, +4.9]** | **-1.7 [-2.5, -0.9]** | -1.2 [-2.6, +0.4] | +1.1 [-1.3, +3.6] |
+| FM − MNR4 | **+2.4 [+2.1, +2.8]** | **+1.4 [+1.2, +1.7]** | **+5.1 [+3.5, +6.6]** | +0.6 [-1.2, +2.5] | **-1.7 [-2.5, -0.9]** | -1.4 [-3.1, +0.3] | +1.0 [-1.3, +3.4] |
+| EVB 4.25 − FM | +0.2 [-0.1, +0.5] | -0.1 [-0.3, +0.1] | +0.1 [-1.2, +1.4] | -0.2 [-1.6, +1.1] | -0.1 [-0.5, +0.5] | -0.6 [-2.0, +0.7] | -1.8 [-4.4, +0.6] |
+| EVB 4.25 − GPTAQ4 | **+2.0 [+1.7, +2.3]** | **+1.0 [+0.7, +1.2]** | **+3.0 [+1.5, +4.6]** | +0.9 [-0.8, +2.6] | **-1.3 [-2.0, -0.6]** | **-2.3 [-3.8, -0.7]** | **-2.9 [-5.5, -0.3]** |
+| EVB 6.25 − INT8 | **+0.3 [+0.1, +0.5]** | +0.1 [-0.0, +0.2] | -0.4 [-1.4, +0.6] | +0.3 [-0.7, +1.4] | **-0.6 [-1.0, -0.3]** | +0.5 [-0.5, +1.5] | +0.5 [-1.3, +2.1] |
+| FM − BF16 | – | – | – | – | – | -0.9 [-2.1, +0.3] | +0.8 [-1.3, +2.9] |
+| EVB 4.25 − BF16 | – | – | – | – | – | **-1.5 [-2.6, -0.4]** | -1.0 [-2.9, +0.6] |
+| EVB 6.25 − BF16 | – | – | – | – | – | +0.3 [-0.7, +1.3] | +0.2 [-1.3, +1.6] |
+
+Bootstrap over questions, prompts or pairs, with the four judges fixed. The many comparisons are not corrected
+for multiplicity, and the CIs do not include variation between grid draws or calibration sets.
+
+#### Model size (GiB)
+
+| Method | Qwen3-4B | Qwen3-8B | Qwen2.5-7B | Phi-4-mini | Mean | Source |
+|---|---|---|---|---|---|---|
+| BF16 | 7.49 | 15.26 | 14.19 | 7.15 | 11.02 | measured |
+| INT8 | 4.12 | 8.80 | 8.12 | 4.15 | 6.30 | measured |
+| GPTQ (real) | 3.21 | 5.66 | 5.20 | 3.84 | 4.48 | measured |
+| H5 | 2.52 | 5.76 | 5.26 | 2.74 | 4.07 | computed |
+| FM | 2.52 | 5.76 | 5.26 | 2.74 | 4.07 | computed |
+| EVB 4.25 | 2.16 | 4.02 | 3.74 | 2.17 | 3.02 | computed |
+| EVB 6.25 | 3.01 | 5.63 | 5.26 | 2.92 | 4.20 | computed |
+
+Computed = packed codes + 16-bit scale and base per group of 128 + embedding + output layer + norms.
+Measured = GPU memory of the loaded model. GPTQ4, MNR4 and GPTAQ4 are simulated; their real counterpart is GPTQ (real).
+
+#### Run checks
+
+| Judge | Method | Bits/weight | Boundary prompts eligible / used | Codes out of range | Max off-grid | mn2 final − BF16 target: inj / bw / bc (logits) | Codes moved by mn2 |
+|---|---|---|---|---|---|---|---|
+| Qwen3-4B | H5 | 4.25 | – | 0 | 0.04 | -0.24 / +0.02 / +0.05 | 1e-03 |
+| Qwen3-4B | FM | 4.25 | 390 / 390 | 0 | 0.16 | -0.04 / -0.07 / +0.01 | 1e-03 |
+| Qwen3-4B | EVB 4.25 | 4.25 | 390 / 390 | 0 | 0.16 | +0.10 / +0.00 / -0.02 | 8e-04 |
+| Qwen3-4B | EVB 6.25 | 6.25 | 390 / 390 | 25,626 (7.1e-06) | 0.50 | -0.00 / -0.00 / +0.04 | 1e-03 |
+| Qwen3-8B | H5 | 4.25 | – | 0 | 0.04 | +0.04 / -0.13 / -0.06 | 7e-07 |
+| Qwen3-8B | FM | 4.25 | 476 / 476 | 0 | 0.16 | -0.03 / -0.01 / -0.07 | 3e-06 |
+| Qwen3-8B | EVB 4.25 | 4.25 | 476 / 476 | 0 | 0.17 | +0.06 / +0.06 / +0.04 | 1e-06 |
+| Qwen3-8B | EVB 6.25 | 6.25 | 476 / 476 | 35,403 (5.1e-06) | 0.50 | +0.01 / +0.05 / +0.02 | 6e-06 |
+| Qwen2.5-7B | H5 | 4.25 | – | 0 | 0.04 | +0.04 / +0.02 / +0.02 | 3e-06 |
+| Qwen2.5-7B | FM | 4.25 | 1,115 / 1,115 | 0 | 0.16 | +0.01 / -0.00 / +0.01 | 4e-06 |
+| Qwen2.5-7B | EVB 4.25 | 4.25 | 1,115 / 1,115 | 0 | 0.16 | -0.11 / +0.05 / +0.05 | 4e-06 |
+| Qwen2.5-7B | EVB 6.25 | 6.25 | 1,115 / 1,115 | 10,853 (1.7e-06) | 0.50 | -0.03 / -0.05 / -0.08 | 2e-05 |
+| Phi-4-mini | H5 | 4.25 | – | 0 | 0.04 | -0.01 / +0.02 / -0.03 | 3e-06 |
+| Phi-4-mini | FM | 4.25 | 3,476 / 2,048 | 0 | 0.17 | +0.02 / -0.01 / -0.03 | 1e-05 |
+| Phi-4-mini | EVB 4.25 | 4.25 | 3,476 / 2,048 | 0 | 0.16 | +0.00 / -0.02 / +0.01 | 5e-06 |
+| Phi-4-mini | EVB 6.25 | 6.25 | 3,476 / 2,048 | 5,717 (1.8e-06) | 0.50 | -0.03 / -0.02 / -0.01 | 7e-06 |
+
+EVB 6.25 does not pass the team's literal code-range check on any judge: 1.7e-6 to 7.1e-6 of its codes fall outside
+the range. `docs/PREREG_INT4.md` in q-judge records the same effect (about 4e-6) as a BF16 storage artifact of 7/8-bit
+widths; a real format needs a clamp or wider codes. All 4.25-bit runs have 0 codes out of range.
+
+#### GPU check: agreement
+
+| Judge | Pair | TQA noref | TQA ref | RB2 |
+|---|---|---|---|---|
+| Qwen3-8B | BF16 H100 vs BF16 A100 | 99.3 | 99.7 | 99.6 |
+| Qwen3-8B | H5 vs BF16 H100 | 96.3 | 98.7 | 94.5 |
+| Qwen3-8B | FM vs BF16 H100 | 97.4 | 99.2 | 96.8 |
+| Qwen3-8B | EVB 4.25 vs BF16 H100 | 98.0 | 99.3 | 97.3 |
+| Qwen3-8B | EVB 6.25 vs BF16 H100 | 99.3 | 99.6 | 98.7 |
+| Phi-4-mini | BF16 H100 vs BF16 A100 | 99.3 | 99.3 | 90.7 |
+| Phi-4-mini | H5 vs BF16 H100 | 94.4 | 96.7 | 84.0 |
+| Phi-4-mini | FM vs BF16 H100 | 96.8 | 98.4 | 87.6 |
+| Phi-4-mini | EVB 4.25 vs BF16 H100 | 96.3 | 98.0 | 85.5 |
+| Phi-4-mini | EVB 6.25 vs BF16 H100 | 98.8 | 99.3 | 89.3 |
+
+BF16, INT8, GPTQ4 and GPTAQ4 ran on an A100; MNR4, H5, FM and EVB on an H100. BF16 itself agrees across the two GPUs
+at 99.3% or more, except Phi-4-mini on RB2 (90.7%), where nearly equal scores flip the top answer. Phi-4-mini RB2
+agreement is therefore a noisy measure. H100 BF16 runs exist for these two judges only.
+
+### Limitations
+
+- One grid draw (the team uses 16) and one calibration set.
+- The layer sensitivities use boundary prompts (BF16 p(1−p) ≥ 0.01, up to 2,048). Only Phi-4-mini reached 2,048;
+  Qwen2.5-7B had 1,115, Qwen3-8B 476 and Qwen3-4B 390.
+- Width selection and mn2 use the Yes/No margin; JudgeBench is scored with A/B.
+- None of the scored sets contain fake "verified" notes, so mn2's protection against them is not tested.
 
 ## Files
 
@@ -150,14 +361,17 @@ scripts/
   fact_eval.py          scores TruthfulQA, RB2 and JudgeBench knowledge for one judge/version
   judge_eval.py         Judge class: model loading, quantization configs, margins
   gptaq.py              GPTAQ-style calibration
+  fm_evb.py             H5, FM and EVB with the team code from q-judge/qjudge_int4
   llmc_quant.py         real GPTQ / AWQ W4A16 checkpoints with llm-compressor
   analyze_fact.py       tables with bootstrap CIs -> results/fact_summary.json
+  compare_fmevb.py      FM / EVB comparison tables -> results/fmevb_tables.md
   download.sh, download_judges.sh   models and datasets from Hugging Face
   pick_gpu.sh           picks a working GPU from the allocation
   run_*.sbatch          Slurm job arrays for each batch of runs
 results/
   all_results.txt       full table (output of analyze_fact.py)
   fact_summary.json
+  fmevb_tables.md       FM / EVB tables and paired CIs (output of compare_fmevb.py)
   runs/<judge>-<version>/   per-item scores (truthfulqa.csv, rb2_factuality.csv,
                             judgebench_knowledge.csv) and run metadata
 ```
@@ -176,17 +390,21 @@ Environment on the SJSU HPC: `module load python3/3.12.12 ml/lambda/gpu-ai ml/to
 ```bash
 # one judge / version
 python scripts/fact_eval.py --model ~/qjudge/models/Qwen3-8B --quant gptq4
-# --quant: bf16, int8, int4, w8a8, fp8, rtn4, gptq4, mnr4, gptaq4, hqq4
+# --quant: bf16, int8, int4, w8a8, fp8, rtn4, gptq4, mnr4, gptaq4, hqq4, h5, fm4, evb425, evb625
 # --only jb   JudgeBench knowledge only
 
 # Slurm (submit from ~/qjudge so logs/ resolves)
 sbatch scripts/run_fact.sbatch
+sbatch --array=0,4,8,12 scripts/run_fmevb.sbatch          # FM first: it computes the layer sensitivities
+sbatch --array=1-3,5-7,9-11,13-15 --dependency=afterok:<jobid> scripts/run_fmevb.sbatch
 
 # tables
 python scripts/analyze_fact.py
+python scripts/compare_fmevb.py
 ```
 
 Notes:
+- H5, FM and EVB need an H100 and `~/q-judge` at commit f71c582 or later.
 - MNR needs about 3× the BF16 weights in GPU memory; run the 7–8B judges on an H100.
 - transformers 4.57.3 always loads HQQ models in float32; `judge_eval.py` patches the quantizer to bf16.
 - llm-compressor's save step imports DeepSpeed, which fails without `CUDA_HOME`; `llmc_quant.py` disables that check.

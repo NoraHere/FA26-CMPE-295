@@ -9,7 +9,7 @@ import pandas as pd
 
 R = os.path.expanduser("~/qjudge/results")
 FAMS = ["Qwen3-4B", "Qwen3-8B", "Qwen2.5-7B-Instruct", "Phi-4-mini-instruct"]
-QUANTS = ["", "-int8", "-int4", "-rtn4", "-gptq4", "-w4a16", "-llmc-gptq-w4a16", "-llmc-awq-w4a16", "-hqq4", "-mnr4", "-gptaq4"]  # rtn4/gptq4: simquant; w4a16: Red Hat GPTQ checkpoint (Qwen3-4B only)
+QUANTS = ["", "-int8", "-int4", "-rtn4", "-gptq4", "-w4a16", "-llmc-gptq-w4a16", "-llmc-awq-w4a16", "-hqq4", "-mnr4", "-gptaq4", "-h5", "-fm4", "-evb425", "-evb625"]  # h5/fm4/evb: team Exp 10 via fm_evb.py; rtn4/gptq4: simquant; w4a16: Red Hat GPTQ checkpoint (Qwen3-4B only)
 # H100 runs (run_fact_h100.sbatch): compared with BF16 on the same GPU type
 H100 = [(f + "-h100", ["", "-int8", "-fp8", "-w8a8"]) for f in ("Qwen3-8B", "Phi-4-mini-instruct")]
 B = 2000

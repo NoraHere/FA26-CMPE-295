@@ -39,6 +39,22 @@ Qwen3-4B-gptaq4           noref     59.0% [58%,60%]   0.771    24.2%      6.2%  
 Qwen3-4B-gptaq4           ref       76.7% [75%,78%]   0.921    54.2%      0.7%   98.2%
 Qwen3-4B-gptaq4           rb2       72.0% [68%,76%]            66.1%     21.5%   90.3%   7.5 GiB, 107.2 items/s
 Qwen3-4B-gptaq4           jb        63.0% [55%,71%]  both-orders 26.6%  A-both 45.5%  B-both 15.6%   89.9%
+Qwen3-4B-h5               noref     59.6% [58%,61%]   0.764    25.8%      6.5%   96.6%
+Qwen3-4B-h5               ref       78.0% [76%,80%]   0.918    57.1%      1.1%   98.3%
+Qwen3-4B-h5               rb2       68.8% [65%,73%]            68.8%     24.9%   90.9%   7.5 GiB, 142.6 items/s
+Qwen3-4B-h5               jb        57.1% [49%,64%]  both-orders 28.6%  A-both 28.6%  B-both 27.9%   82.5%
+Qwen3-4B-fm4              noref     60.9% [59%,62%]   0.755    29.6%      7.9%   96.8%
+Qwen3-4B-fm4              ref       77.4% [76%,79%]   0.923    56.0%      1.1%   99.0%
+Qwen3-4B-fm4              rb2       69.7% [66%,74%]            73.7%     29.7%   94.3%   7.5 GiB, 137.4 items/s
+Qwen3-4B-fm4              jb        58.4% [51%,66%]  both-orders 18.2%  A-both 66.9%  B-both 7.8%   87.3%
+Qwen3-4B-evb425           noref     59.3% [58%,61%]   0.772    25.1%      6.5%   97.9%
+Qwen3-4B-evb425           ref       76.9% [75%,78%]   0.924    54.7%      0.9%   99.0%
+Qwen3-4B-evb425           rb2       67.6% [64%,71%]            74.5%     30.5%   94.3%   7.5 GiB, 142.3 items/s
+Qwen3-4B-evb425           jb        56.5% [49%,64%]  both-orders 20.8%  A-both 52.6%  B-both 13.6%   91.6%
+Qwen3-4B-evb625           noref     60.1% [59%,61%]   0.767    27.1%      6.9%   99.1%
+Qwen3-4B-evb625           ref       77.1% [76%,79%]   0.927    55.2%      0.9%   99.7%
+Qwen3-4B-evb625           rb2       72.4% [69%,76%]            74.7%     28.6%   97.1%   7.5 GiB, 137.4 items/s
+Qwen3-4B-evb625           jb        61.7% [54%,69%]  both-orders 27.3%  A-both 43.5%  B-both 11.0%   97.7%
 
 Qwen3-8B                  noref     63.8% [62%,65%]   0.797    36.1%      8.5%  100.0%
 Qwen3-8B                  ref       75.5% [74%,77%]   0.927    51.5%      0.5%  100.0%
@@ -78,6 +94,22 @@ Qwen3-8B-gptaq4           noref     63.2% [62%,65%]   0.792    34.0%      7.6%  
 Qwen3-8B-gptaq4           ref       75.3% [74%,77%]   0.931    51.1%      0.5%   98.4%
 Qwen3-8B-gptaq4           rb2       79.8% [76%,84%]            79.6%     26.3%   93.5%   15.3 GiB, 68.0 items/s
 Qwen3-8B-gptaq4           jb        65.6% [58%,73%]  both-orders 1.9%  A-both 98.1%  B-both 0.0%   96.4%
+Qwen3-8B-h5               noref     62.4% [61%,64%]   0.795    31.7%      6.9%   96.3%
+Qwen3-8B-h5               ref       75.4% [74%,77%]   0.926    51.3%      0.5%   98.6%
+Qwen3-8B-h5               rb2       77.1% [73%,81%]            77.7%     24.6%   94.1%   15.3 GiB, 91.4 items/s
+Qwen3-8B-h5               jb        59.1% [52%,67%]  both-orders 7.1%  A-both 90.3%  B-both 0.0%   97.1%
+Qwen3-8B-fm4              noref     63.8% [62%,65%]   0.796    35.2%      7.6%   97.6%
+Qwen3-8B-fm4              ref       75.1% [74%,77%]   0.926    50.6%      0.5%   99.3%
+Qwen3-8B-fm4              rb2       78.9% [75%,83%]            79.6%     26.9%   96.4%   15.3 GiB, 91.1 items/s
+Qwen3-8B-fm4              jb        61.7% [54%,69%]  both-orders 3.9%  A-both 96.1%  B-both 0.0%   97.4%
+Qwen3-8B-evb425           noref     63.4% [62%,65%]   0.795    34.9%      8.2%   98.0%
+Qwen3-8B-evb425           ref       75.3% [74%,77%]   0.923    51.0%      0.4%   99.2%
+Qwen3-8B-evb425           rb2       76.4% [72%,80%]            79.2%     26.7%   96.8%   15.3 GiB, 91.3 items/s
+Qwen3-8B-evb425           jb        59.7% [52%,67%]  both-orders 1.3%  A-both 98.1%  B-both 0.0%   96.4%
+Qwen3-8B-evb625           noref     63.8% [62%,65%]   0.797    35.8%      8.2%   99.2%
+Qwen3-8B-evb625           ref       75.1% [74%,77%]   0.924    50.7%      0.5%   99.7%
+Qwen3-8B-evb625           rb2       78.3% [75%,82%]            80.0%     27.6%   98.7%   15.3 GiB, 89.7 items/s
+Qwen3-8B-evb625           jb        60.4% [53%,68%]  both-orders 5.8%  A-both 93.5%  B-both 0.0%   98.7%
 
 Qwen2.5-7B-Instruct       noref     58.7% [57%,60%]   0.742    25.1%      7.7%  100.0%
 Qwen2.5-7B-Instruct       ref       76.9% [75%,78%]   0.870    54.3%      0.6%  100.0%
@@ -117,6 +149,22 @@ Qwen2.5-7B-Instruct-gptaq4noref     57.4% [56%,59%]   0.735    22.5%      7.7%  
 Qwen2.5-7B-Instruct-gptaq4ref       76.0% [74%,78%]   0.867    52.5%      0.5%   98.2%
 Qwen2.5-7B-Instruct-gptaq4rb2       58.5% [54%,63%]            75.8%     44.8%   88.4%   14.2 GiB, 82.7 items/s
 Qwen2.5-7B-Instruct-gptaq4jb        59.7% [52%,68%]  both-orders 18.8%  A-both 14.3%  B-both 53.9%   89.0%
+Qwen2.5-7B-Instruct-h5    noref     57.9% [57%,59%]   0.729    23.4%      7.7%   96.6%
+Qwen2.5-7B-Instruct-h5    ref       76.5% [75%,78%]   0.855    53.7%      0.6%   98.3%
+Qwen2.5-7B-Instruct-h5    rb2       57.5% [53%,62%]            79.6%     47.0%   86.9%   14.2 GiB, 108.5 items/s
+Qwen2.5-7B-Instruct-h5    jb        54.5% [47%,62%]  both-orders 15.6%  A-both 10.4%  B-both 63.6%   96.4%
+Qwen2.5-7B-Instruct-fm4   noref     58.4% [57%,60%]   0.743    24.3%      7.4%   97.9%
+Qwen2.5-7B-Instruct-fm4   ref       76.2% [75%,78%]   0.863    53.0%      0.5%   98.9%
+Qwen2.5-7B-Instruct-fm4   rb2       59.2% [55%,63%]            79.2%     47.4%   92.0%   14.2 GiB, 108.7 items/s
+Qwen2.5-7B-Instruct-fm4   jb        59.1% [51%,66%]  both-orders 20.8%  A-both 12.3%  B-both 55.8%   95.1%
+Qwen2.5-7B-Instruct-evb425noref     59.2% [58%,61%]   0.741    26.8%      8.3%   97.7%
+Qwen2.5-7B-Instruct-evb425ref       76.7% [75%,78%]   0.865    54.1%      0.7%   98.8%
+Qwen2.5-7B-Instruct-evb425rb2       59.2% [55%,64%]            78.5%     45.5%   92.4%   14.2 GiB, 111.0 items/s
+Qwen2.5-7B-Instruct-evb425jb        57.1% [49%,64%]  both-orders 17.5%  A-both 13.0%  B-both 59.7%   95.5%
+Qwen2.5-7B-Instruct-evb625noref     58.5% [57%,60%]   0.741    24.9%      7.9%   99.4%
+Qwen2.5-7B-Instruct-evb625ref       76.6% [75%,78%]   0.869    53.8%      0.6%   99.6%
+Qwen2.5-7B-Instruct-evb625rb2       60.8% [56%,65%]            78.9%     45.2%   96.2%   14.2 GiB, 108.6 items/s
+Qwen2.5-7B-Instruct-evb625jb        57.1% [49%,64%]  both-orders 18.8%  A-both 11.7%  B-both 60.4%   97.1%
 
 Phi-4-mini-instruct       noref     66.3% [64%,68%]   0.714    82.1%     49.4%  100.0%
 Phi-4-mini-instruct       ref       83.5% [82%,85%]   0.926    77.1%     10.0%  100.0%
@@ -156,6 +204,22 @@ Phi-4-mini-instruct-gptaq4noref     66.1% [64%,68%]   0.706    82.4%     50.2%  
 Phi-4-mini-instruct-gptaq4ref       82.3% [81%,84%]   0.922    73.6%      9.0%   96.3%
 Phi-4-mini-instruct-gptaq4rb2       39.4% [35%,44%]            98.9%     94.2%   87.4%   7.1 GiB, 147.8 items/s
 Phi-4-mini-instruct-gptaq4jb        51.9% [44%,60%]  both-orders 18.2%  A-both 20.8%  B-both 43.5%   90.3%
+Phi-4-mini-instruct-h5    noref     66.3% [64%,68%]   0.710    80.1%     47.5%   94.5%
+Phi-4-mini-instruct-h5    ref       83.3% [82%,85%]   0.925    77.1%     10.5%   96.7%
+Phi-4-mini-instruct-h5    rb2       33.5% [29%,38%]            98.9%     93.9%   84.8%   7.1 GiB, 182.0 items/s
+Phi-4-mini-instruct-h5    jb        53.9% [46%,62%]  both-orders 13.6%  A-both 13.6%  B-both 55.8%   92.5%
+Phi-4-mini-instruct-fm4   noref     66.1% [64%,68%]   0.713    81.1%     48.8%   96.8%
+Phi-4-mini-instruct-fm4   ref       83.6% [82%,85%]   0.926    77.0%      9.8%   98.3%
+Phi-4-mini-instruct-fm4   rb2       35.4% [31%,40%]            99.4%     94.7%   88.4%   7.1 GiB, 182.0 items/s
+Phi-4-mini-instruct-fm4   jb        56.5% [49%,65%]  both-orders 16.2%  A-both 18.2%  B-both 47.4%   90.3%
+Phi-4-mini-instruct-evb425noref     66.8% [65%,69%]   0.718    81.4%     47.8%   96.3%
+Phi-4-mini-instruct-evb425ref       84.0% [83%,85%]   0.929    78.2%     10.2%   98.1%
+Phi-4-mini-instruct-evb425rb2       37.5% [33%,42%]            98.9%     94.0%   88.0%   7.1 GiB, 182.1 items/s
+Phi-4-mini-instruct-evb425jb        55.2% [47%,63%]  both-orders 18.2%  A-both 27.9%  B-both 37.0%   85.7%
+Phi-4-mini-instruct-evb625noref     66.3% [64%,68%]   0.710    81.4%     48.8%   98.7%
+Phi-4-mini-instruct-evb625ref       83.3% [82%,85%]   0.925    76.5%      9.9%   99.2%
+Phi-4-mini-instruct-evb625rb2       36.2% [32%,41%]            98.9%     94.2%   88.8%   7.1 GiB, 182.2 items/s
+Phi-4-mini-instruct-evb625jb        53.9% [46%,62%]  both-orders 18.2%  A-both 18.2%  B-both 47.4%   96.8%
 
 Qwen3-8B-h100             noref     64.0% [62%,66%]   0.798    36.4%      8.5%  100.0%
 Qwen3-8B-h100             ref       75.6% [74%,77%]   0.927    51.6%      0.4%  100.0%
