@@ -1,0 +1,10 @@
+{
+ "model": "Qwen2.5-7B-Instruct-note",
+ "quant": "bf16",
+ "load_s": 17.97931957244873,
+ "weights_GiB": 14.185191631317139,
+ "gpu": "NVIDIA H100 PCIe",
+ "prompts": 21376,
+ "score_s": 172.8376545906067,
+ "peak_GiB": 20.210427284240723
+}

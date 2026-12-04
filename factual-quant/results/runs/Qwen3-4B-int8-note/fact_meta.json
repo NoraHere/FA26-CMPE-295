@@ -1,0 +1,10 @@
+{
+ "model": "Qwen3-4B-int8-note",
+ "quant": "int8",
+ "load_s": 2.855933427810669,
+ "weights_GiB": 4.118958950042725,
+ "gpu": "NVIDIA H100 PCIe",
+ "prompts": 21376,
+ "score_s": 163.50340914726257,
+ "peak_GiB": 10.93985652923584
+}

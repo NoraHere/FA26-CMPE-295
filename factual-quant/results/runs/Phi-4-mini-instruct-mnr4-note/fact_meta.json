@@ -1,0 +1,42 @@
+{
+ "model": "Phi-4-mini-instruct-mnr4-note",
+ "quant": "mnr4",
+ "load_s": 4.088443994522095,
+ "weights_GiB": 7.145147800445557,
+ "gpu": "NVIDIA H100 PCIe",
+ "sim_toolchain": "q-judge/qjudge/core/simquant.py (fake-quant, BF16 runtime)",
+ "sim_bits": 4,
+ "sim_group_size": 128,
+ "sim_excluded": [
+  "embed_tokens",
+  "lm_head"
+ ],
+ "mnr_dev_pairs": 128,
+ "mnr_bf16_dev_note_effect_mean": 2.064453125,
+ "mnr_gradient_s": 34.6,
+ "sim_method": "gptq+mnr",
+ "sim_damp": 0.01,
+ "sim_calib_n": 128,
+ "sim_calib_subsets": [
+  "Focus",
+  "Math",
+  "Precise IF",
+  "Safety",
+  "Ties"
+ ],
+ "sim_calib_tokens": 55731,
+ "sim_gptq_loss_total": 858.583,
+ "mnr": {
+  "T_before": -0.48713950283126906,
+  "T_after": 5.880615208297968e-05,
+  "tau": -358.17803955078125,
+  "reached": true,
+  "moved": 4464599,
+  "moved_frac": 0.001385993945101897,
+  "K": 524288
+ },
+ "sim_quantize_s": 231.2,
+ "prompts": 21376,
+ "score_s": 123.51702237129211,
+ "peak_GiB": 22.606460571289062
+}

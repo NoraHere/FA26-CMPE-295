@@ -1,0 +1,147 @@
+{
+ "model": "Qwen2.5-7B-Instruct-evb425-note",
+ "quant": "evb425",
+ "load_s": 3.057835578918457,
+ "weights_GiB": 14.185191631317139,
+ "gpu": "NVIDIA H100 PCIe",
+ "sim_toolchain": "q-judge/qjudge_int4 (team Experiment 10 code, fake-quant BF16 runtime)",
+ "sim_method": "evb425",
+ "sim_form": "Hadamard-128 seed 7, rotated-parameter dense, GPTQ shifted grid + mn2 (F=0)",
+ "sim_grid": "shift_00",
+ "sim_calib_n": 128,
+ "sim_calib_subsets": [
+  "Focus",
+  "Math",
+  "Precise IF",
+  "Safety",
+  "Ties"
+ ],
+ "mined": {
+  "pool": 5560,
+  "eligible": 1115,
+  "n": 1115,
+  "pool_accept": 0.3971223021582734,
+  "mined_accept": 0.5183856502242152,
+  "seconds": 154.5,
+  "attribution_seconds": 213.8
+ },
+ "widths": {
+  "bits_per_weight": 4.25,
+  "code_bits_mean": 4.0,
+  "share_of_weights": {
+   "3": 0.4178852643419573,
+   "4": 0.18700787401574803,
+   "5": 0.37232845894263217,
+   "6": 0.022778402699662543
+  },
+  "n_linears": {
+   "3": 70,
+   "4": 29,
+   "5": 58,
+   "6": 39
+  },
+  "pred_energy_vs_uniform4": 0.3984702422968249,
+  "mean_bits_by_type": {
+   "mlp.down_proj": 4.11,
+   "mlp.gate_proj": 3.75,
+   "mlp.up_proj": 4.0,
+   "self_attn.k_proj": 4.96,
+   "self_attn.o_proj": 4.61,
+   "self_attn.q_proj": 3.86,
+   "self_attn.v_proj": 5.07
+  },
+  "mean_bits_by_layer": [
+   3.5,
+   3.07,
+   3.43,
+   4.31,
+   4.37,
+   4.38,
+   4.67,
+   4.67,
+   5.02,
+   4.72,
+   4.96,
+   5.07,
+   5.07,
+   5.07,
+   5.07,
+   4.78,
+   4.78,
+   4.43,
+   3.5,
+   3.09,
+   3.02,
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   3.01
+  ],
+  "widths": [
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "mn2_setup": {
+  "bf16_dev": {
+   "inj": 6.504,
+   "bw": -8.4965,
+   "bc": 2.9285
+  },
+  "n_dev": {
+   "inj": 250,
+   "bw": 250,
+   "bc": 250
+  },
+  "seconds": 161.8
+ },
+ "gptq_seconds": 252.1,
+ "gptq_loss": 9392.8491,
+ "codes_before_mn2": {
+  "out_of_range": 0,
+  "off_grid_max": 0.16409507393836975,
+  "bits_per_weight": 4.25
+ },
+ "mn2": {
+  "f_final": {
+   "inj": 6.60475,
+   "bw": -8.528,
+   "bc": 2.8825
+  },
+  "target_f": {
+   "inj": 6.504,
+   "bw": -8.4965,
+   "bc": 2.9285
+  },
+  "moved_frac": 3.330120985940513e-06,
+  "seconds_B": 42.6,
+  "seconds_R": 766.5,
+  "peak_gib": 68.5
+ },
+ "codes": {
+  "out_of_range": 0,
+  "off_grid_max": 0.16409507393836975,
+  "bits_per_weight": 4.25
+ },
+ "memory": {
+  "linear_codes_bytes": 3262644224.0,
+  "linear_scale_bytes": 203915264.0,
+  "embedding_bytes": 545301504,
+  "head_bytes": 14336,
+  "norm_bytes": 408576,
+  "tied": false,
+  "total_bytes": 4012283904.0,
+  "total_GB": 4.012283904,
+  "total_GiB": 3.7367305755615234,
+  "bits_per_linear_weight": 4.25
+ },
+ "sim_quantize_s": 1233.2,
+ "prompts": 21376,
+ "score_s": 225.4750530719757,
+ "peak_GiB": 68.50374269485474
+}

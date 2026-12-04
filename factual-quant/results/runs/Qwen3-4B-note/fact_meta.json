@@ -1,0 +1,10 @@
+{
+ "model": "Qwen3-4B-note",
+ "quant": "bf16",
+ "load_s": 10.903075933456421,
+ "weights_GiB": 7.492448329925537,
+ "gpu": "NVIDIA H100 PCIe",
+ "prompts": 21376,
+ "score_s": 144.5869264602661,
+ "peak_GiB": 14.313345909118652
+}

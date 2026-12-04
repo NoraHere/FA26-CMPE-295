@@ -1,0 +1,10 @@
+{
+ "model": "Qwen2.5-7B-Instruct-int8-note",
+ "quant": "int8",
+ "load_s": 24.069589138031006,
+ "weights_GiB": 8.120994091033936,
+ "gpu": "NVIDIA H100 PCIe",
+ "prompts": 21376,
+ "score_s": 203.91434001922607,
+ "peak_GiB": 14.14622974395752
+}

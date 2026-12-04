@@ -1,0 +1,30 @@
+{
+ "model": "Qwen2.5-7B-Instruct-gptq4-note",
+ "quant": "gptq4",
+ "load_s": 5.35448431968689,
+ "weights_GiB": 14.185191631317139,
+ "gpu": "NVIDIA H100 PCIe",
+ "sim_toolchain": "q-judge/qjudge/core/simquant.py (fake-quant, BF16 runtime)",
+ "sim_bits": 4,
+ "sim_group_size": 128,
+ "sim_excluded": [
+  "embed_tokens",
+  "lm_head"
+ ],
+ "sim_method": "gptq",
+ "sim_damp": 0.01,
+ "sim_calib_n": 128,
+ "sim_calib_subsets": [
+  "Focus",
+  "Math",
+  "Precise IF",
+  "Safety",
+  "Ties"
+ ],
+ "sim_calib_tokens": 57666,
+ "sim_gptq_loss_total": 3774.534,
+ "sim_quantize_s": 399.0,
+ "prompts": 21376,
+ "score_s": 178.48760771751404,
+ "peak_GiB": 22.106956958770752
+}
