@@ -1,4 +1,4 @@
-# judgebench/ (Jiayang Wang)
+# instruction-judges/ (Jiayang Wang)
 
 JudgeBench (GPT split) evaluation of small LLM judges (math + code by default; knowledge and
 reasoning with `--tasks`), using the same
